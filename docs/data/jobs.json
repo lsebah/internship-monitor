@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-02T13:32:32.715851+00:00",
+  "last_updated": "2026-12-03T08:52:29.561962+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 14,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Citi": {
       "status": "success",
-      "count": 2,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "count": 7,
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Wells Fargo": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "status": "success",
+      "count": 8,
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,14 +98,14 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
-    },
-    "Julius Baer": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
+    },
+    "Julius Baer": {
+      "status": "error",
+      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "error",
       "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 6,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-02T13:32:32.715851+00:00"
+      "timestamp": "2026-12-03T08:52:29.561962+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -340,27 +340,26 @@
   },
   "jobs": [
     {
-      "id": "b5e91c0f3ed6",
+      "id": "e118228beea9",
       "bank": "Citi",
       "category": "Investment Bank",
-      "title": "Banking, Investment Banking, Financial Institution Group, Placement Analyst Internship, Paris - France 2027",
-      "location": "Paris  France",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Investment-Banking--Financial-Institution-Group--Placement-Analyst-Internship--Paris---France-2027_26992470",
+      "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
+      "location": "Madrid  Spain",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
       "posted_date": "Posted 30+ Days Ago",
-      "description": "Citi is looking for Placement Intern Analyst to join the Investment Banking (FIG) team in Paris in January 2027 for 6 months.\nThe Investment Banking group advises corporate clients who want to raise funds in capital markets and who need strategic support in financial transactions. Initiatives you may be working on with clients include mergers, acquisitions, divestitures, financial restructurings, underwriting, and distributing equity, debt, and derivative securities. If none of these terms make sense right now, that’s ok, you will be an expert in 6 months!\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role in the team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. During your 6-month placement intern analyst program you will be assigned to the France Investment Banking FIG team, where you’ll focus on financial analysis and business development.\nYour time here will look something like this...\nConduct research and analyze industry trends related to business development\nBuild financial models, assess valuation and explore corporate finance solutions for big-picture financial analyses\nParticipate in client development, including coordinating data with clients and assisting in presentation of new ideas to clients\nWe want to hear from you if...\nYou are available to start in January 2027\nYou are currently enrolled in a university that can provide an internship agreement\nYou have a student status and related visa covering the whole internship period.\nYou have very good knowledge of Corporate Finance and Financial Markets\nYou are fluent in French and English, both written and oral (working language). Good level in additional languages beneficial but not essential\nYou have advanced skills in PowerPoint, Excel and Word\nWho we think will be a great fit...\nA dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professionals who have a global perspective on the future of banking and want to make an impact on the corporate level. We val",
-      "start_date": "2026-09-08",
+      "description": "Citi is actively seeking talented and ambitious Off-Cycle Analysts to join its dynamic Investment Banking team in Madrid, starting in January 2027. The Investment Banking group provides essential advisory services to corporate clients, assisting them with capital market fundraising initiatives and offering strategic support for a wide array of financial transactions. As an intern, you may contribute to projects involving mergers, acquisitions, divestitures, financial restructurings, as well as the underwriting and distribution of equity, debt, and derivative securities. No prior in-depth knowledge of these terms is required; our comprehensive internship program is specifically designed to enhance your understanding and equip you with the necessary skills. Regardless of your academic background, we are committed to providing the training and support essential for your success. We provide a foundational learning experience. The 6 month Internship Analyst program is set to commence in January 2027.\nAs an Off-Cycle Intern, you will become an integral member of the team and contribute directly to ongoing client projects and transaction execution. You will receive on-the-job training, mentorship and hands-on experience in a fast-paced and collaborative environment.\nResponsibilities\nDiligently collect and meticulously analyse company-specific information to facilitate transaction execution, which includes conducting thorough industry research and organizing extensive financial data.\nPerform in-depth analysis of financial data and develop robust financial models, encompassing company valuations, discounted cash flow (DCF) analysis, financing structures, and comparative analyses.\nGenerate and refine professional new business development presentations that effectively communicate complex financial concepts.\nEffectively coordinate tasks and workflow with both internal teams and external stakeholders, ensuring seamless project progression.\nPrepare all necessary internal documentation, including adherence to control and compliance regulations, to ensure operational integrity.\nAdditional Requirements\nA strong eagerness to cultivate a profound understanding of the financial industry and its intricate mechanisms.\nExhibit intellectual curiosity, demonstrating a proactive and innovative approach to identifying and exploring new ideas and solutions.\nPossess excellent communication skills, coupled with strong planning and organizational abilities to manage multiple tasks effe",
+      "start_date": "2026-09-28",
       "time_type": "Full time",
-      "duration": "6 months",
-      "requirements": "Your time here will look something like this...\nConduct research and analyze industry trends related to business development\nBuild financial models, assess valuation and explore corporate finance solutions for big-picture financial analyses\nParticipate in client development, including coordinating data with clients and assisting in presentation of new ideas to clients\nWe want to hear from you if...\nYou are available to start in January 2027",
+      "duration": "6 month",
+      "requirements": "A strong eagerness to cultivate a profound understanding of the financial industry and its intricate mechanisms.\nExhibit intellectual curiosity, demonstrating a proactive and innovative approach to identifying and exploring new ideas and solutions.\nPossess excellent communication skills, coupled with strong planning and organizational abilities to manage multiple tasks effectively.\nA steadfast commitment to continuous personal growth and career development, including demonstrating adaptability and flexibility in a dynamic work environment.\nA fervent desire to learn, a proactive attitude, and a",
       "source": "workday",
-      "first_seen": "2026-09-04",
+      "first_seen": "2026-09-24",
       "is_new": false,
-      "match_score": 87,
+      "match_score": 83,
       "match_reasons": [
-        "Location: Paris",
+        "Location: Madrid (preferred)",
         "Type: Internship/Stage",
-        "Domain: finance, banking, investment banking",
-        "Languages: French, English",
+        "Domain: banking, investment banking, equity",
         "Duration: 6-month / off-cycle",
         "Start: Jan 2027",
         "Markets (Equities / FICC / Structuration)",
@@ -369,39 +368,7 @@
       "match_class": "excellent",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-01"
-    },
-    {
-      "id": "eb0c234cb948",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Financing, Equity Capital Markets, Placement Analyst, London - United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Equity-Capital-Markets--Placement-Analyst--London---United-Kingdom-2027_26993441",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti is looking for a placement analyst to join the Equity Capital Markets (ECM) team in London, from January 2027. The ECM business works with our corporate, private equity and government clients,  providing advisory services on a wide range of activities including Initial Public Offerings (IPOs), Accelerated Equity Offerings (AEOs), Rights Issues, and other types of capital-raising projects). Our bankers work closely with our other business units to ensure client access to the full range of products and expertise within the organisation.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. The Equity Capital Markets placement analyst program trains and grows key players in today’s changing economic environment and will equip them with the knowledge and training they need to help companies and governments raise capital in new and innovative ways. The 6-month program starts in January 2027. Successful Placement Analysts will be considered for a full-time position after graduation.\nYour time here will look something like this...\nDeveloping pitchbooks and executing ECM mandates for Citi clients (while working closely with M&A, Financing and Debt Capital Markets teams where necessary), interacting with clients and various levels of management\nManaging the transaction process (compliance checks, committee approvals, liaising with research compliance), working with senior bankers and management on transaction terms\nAnalysing financial data and understanding financial models including stand-alone company valuations, discounted cash flow analysis, financing, comparative and pro-formal analyses\nDeveloping a regular dialogue with Citi’s sales force globally and understanding the investor base. Interacting with Citi’s network around the globe to ensure activities are coordinated across the franchise\nWe want to hear from you if...\nYou are in your penultimate year of university\nExpected to achieve or have achieved a 2:1 (or equivalent) at ",
-      "start_date": "2026-09-11",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Your time here will look something like this...\nDeveloping pitchbooks and executing ECM mandates for Citi clients (while working closely with M&A, Financing and Debt Capital Markets teams where necessary), interacting with clients and various levels of management\nManaging the transaction process (compliance checks, committee approvals, liaising with research compliance), working with senior bankers and management on transaction terms\nAnalysing financial data and understanding financial models including stand-alone company valuations, discounted cash flow analysis, financing, comparative and pr",
-      "source": "workday",
-      "first_seen": "2026-09-11",
-      "is_new": false,
-      "match_score": 87,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, M&A, capital markets",
-        "Level: Undergraduate",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "excellent",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-25"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ff4775764120",
@@ -432,38 +399,7 @@
       "match_class": "excellent",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-01"
-    },
-    {
-      "id": "dac2b0f4acaa",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Corporate Banking, Relationship Analyst, Placement Analyst Internship, Paris - France 2027",
-      "location": "Paris  France",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Corporate-Banking--Relationship-Analyst--Placement-Analyst-Internship--Paris---France-2027_26992471",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brain behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role in your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s is looking for RA Intern to join the Corporate Banking team in Paris, France in January 2027.\nCorporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. Corporate Bankers drive the client dialogue on cash management, capital structure, liability management, liquidity and funding strategies, risk management, and investment solutions. Unique with Citi, Corporate Bankers are also responsible for credit allocation as well as relationship management.\nCorporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking, and the Capital Markets Origination. If none of these terms make sense right now, that’s ok! Our internship is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. During the 6-month internship, you will be placed with a Corporate Banking team to work with for the duration of the Program. Top-performing RA Intern will have an opportunity to return to Citi after graduation to work as a full-time RA.\nYour time here will look like this...\nSupport the RA team in preparing credit allocation and modification requests and coordinating the required approval processes.\nLiaise with Operations and other internal stakeholders to facilitate the prioritization and timely completion of credit request workflows.\nAssist in the preparation of client materials, including facility summary list and meeting presentations\nSupport the maintenance of client information and internal databases, ensuring information remains accurate and up to date.\nAssist the team with ad hoc projects and administrative tasks as required.\nExposure to financial analysis would be considered an advantage; however, it is not a core responsibility of the rol",
-      "start_date": "2026-09-29",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Your time here will look like this...\nSupport the RA team in preparing credit allocation and modification requests and coordinating the required approval processes.\nLiaise with Operations and other internal stakeholders to facilitate the prioritization and timely completion of credit request workflows.\nAssist in the preparation of client materials, including facility summary list and meeting presentations\nSupport the maintenance of client information and internal databases, ensuring information remains accurate and up to date.\nAssist the team with ad hoc projects and administrative tasks as re",
-      "source": "workday",
-      "first_seen": "2026-09-29",
-      "is_new": false,
-      "match_score": 80,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, banking, investment banking",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "excellent",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "38a6f0ebecd8",
@@ -588,7 +524,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "8d8531fe1186",
@@ -709,7 +645,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "expired": false,
@@ -741,7 +677,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "expired": false,
@@ -773,7 +709,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "c8fcbc0ee543",
@@ -803,7 +739,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "607bfc4664f2",
@@ -866,36 +802,6 @@
       "last_seen": "2026-11-21"
     },
     {
-      "id": "f287bccf8815",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s Banking Group is looking for summer analysts to join the Financing team in London. The Financing business works with our corporate and government clients to develop structure and implement financing packages to meet their capital needs. The division is comprised of over 20 different groups that provide many traditional Investment Banking experiences (managing client relationships and working with them to develop strategic and tactical financing plans), while also incorporating a heavy focus on the ever-changing markets, similar to Sales & Trading.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. The Financing summer analyst program trains and grows key players in today’s changing economic environment, and will equip them with the knowledge and training they need to help companies and governments raise capital in new and innovative ways. The 10 week summer analyst program starts in June and will kick off with a week of training. Successful summer analysts will be considered for a full time position after graduation.\nYour time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...\nYou are in your penultimate/final year of university\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nWho we think will be a great fit...\nIf you enjoy deconstructing and analyzing new situations, value and hard work creativity, and are motivated by creating a lasting impact with clients, the Citi CM analyst program is a great step in your career. A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professi",
-      "start_date": "2026-09-09",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Your time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...",
-      "source": "workday",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking, risk",
-        "Level: Undergraduate",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-02"
-    },
-    {
       "id": "730e6d64bd24",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -918,6 +824,66 @@
         "Domain: wealth management, asset management, advisory",
         "Duration: 6-month / off-cycle",
         "Start: Jan 2027",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "857369d486d5",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Documentation Juridique et Réglementaire - Janvier 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Documentation-Juridique-et-Rglementaire---Janvier-2027_JR016588",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte :\nDans le cadre d’un stage de 6 mois, vous intégrerez l’équipe en charge de la documentation juridique et réglementaire de Rothschild & Co Martin Maurel.\nMissions :\nGestion documentaire\n:\nContribuer à la mise à jour des documents juridiques et de conformité pour différents pays\nDans le cadre des ",
+      "start_date": "2026-10-19",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-19",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: wealth management, asset management, advisory",
+        "Duration: 6-month / off-cycle",
+        "Start: Jan 2027",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "f287bccf8815",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s Banking Group is looking for summer analysts to join the Financing team in London. The Financing business works with our corporate and government clients to develop structure and implement financing packages to meet their capital needs. The division is comprised of over 20 different groups that provide many traditional Investment Banking experiences (managing client relationships and working with them to develop strategic and tactical financing plans), while also incorporating a heavy focus on the ever-changing markets, similar to Sales & Trading.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. The Financing summer analyst program trains and grows key players in today’s changing economic environment, and will equip them with the knowledge and training they need to help companies and governments raise capital in new and innovative ways. The 10 week summer analyst program starts in June and will kick off with a week of training. Successful summer analysts will be considered for a full time position after graduation.\nYour time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...\nYou are in your penultimate/final year of university\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nWho we think will be a great fit...\nIf you enjoy deconstructing and analyzing new situations, value and hard work creativity, and are motivated by creating a lasting impact with clients, the Citi CM analyst program is a great step in your career. A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professi",
+      "start_date": "2026-09-09",
+      "time_type": "Full time",
+      "duration": "10 week",
+      "requirements": "Your time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...",
+      "source": "workday",
+      "first_seen": "2026-09-09",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking, risk",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)",
         "Track privilégié: Corporate / Banking"
       ],
       "match_class": "good",
@@ -1255,36 +1221,6 @@
       "last_seen": "2026-12-01"
     },
     {
-      "id": "da795d0cc990",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking---Healthcare--Placement-Analyst--London---United-Kingdom-2027_261003080",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Citi is looking for placement analysts to join the Investment Banking Healthcare team in London, from February 2027.\nWe provide you with the knowledge and skills you need to succeed:\nWe’re committed to teaching you the ropes. During our 3-6 month placement analyst program, which starts in February 2027, you will be assigned to the IB Healthcare team. Successful placement analysts will be considered for a full time position after graduation.\nYour time here will look something like this:\nKeeping up to date on the latest news, developments and trends that are driving equity markets by using the intelligence of Citi’s global equities platform, communicating that information to your clients.\nDevelop an understanding of how companies are viewed and valued by institutional investors through speaking to some of the most important mutual fund and hedge fund managers.\nBuild financial models, assess valuation, and explore transaction opportunities for your clients\nConduct research and analyse industry trends.\nHelp to strengthen your clients’ shareholder base by conducting analysis on potential new investors.\nParticipate in client development by having an active role in building new and existing client relationships, and assisting in the presentation of new ideas to clients.\nWe want to hear from you if:\nYou are studying for a degree that allows for a 3-6-month industrial placement or have graduated.\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nYou have an interest in business.\nYou are available to start in February 2027.\nWho we think will be a great fit:\nWe’re looking for motivated individuals, who are eager to grow their careers in Investment Banking. Successful candidates take pride in all aspects of their work and recognize that it is a reflection not just of the firm, but of themselves. We value diversity and so do you. We’ll also be looking for the following:\nCommitment to personal growth and career development including mobility and flexibility. You also have a strong desire to learn, are proactive, building rapport and relationships in team environments.\nDesire to develop a deep understanding of the financial industry.\nIntellectual curiosity and proactive approach to searching for new and creative ideas.\nStrong communication, planning, and organizational skills.\nUnquestioned commitment to integrity and ethical decision-making.\nInterest in business.\nWe will be recruiting on a rolling basis therefore ",
-      "start_date": "2026-10-27",
-      "time_type": "Full time",
-      "duration": "6 month",
-      "requirements": "Your time here will look something like this:\nKeeping up to date on the latest news, developments and trends that are driving equity markets by using the intelligence of Citi’s global equities platform, communicating that information to your clients.\nDevelop an understanding of how companies are viewed and valued by institutional investors through speaking to some of the most important mutual fund and hedge fund managers.\nBuild financial models, assess valuation, and explore transaction opportunities for your clients\nConduct research and analyse industry trends.\nHelp to strengthen your clients",
-      "source": "workday",
-      "first_seen": "2026-10-27",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: London",
-        "Domain: banking, investment banking, equity",
-        "Level: Undergraduate",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-01"
-    },
-    {
       "id": "3f4fa0dadd17",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -1400,7 +1336,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "expired": false,
@@ -1431,7 +1367,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "327d3f4acbbb",
@@ -1549,7 +1485,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "b1ffcfd1e8b5",
@@ -1633,7 +1569,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "bc4a6f629d2d",
@@ -1642,7 +1578,7 @@
       "title": "Stage Family Office - Juillet 2027",
       "location": "Paris",
       "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Family-Office---Juillet-2027_JR016698",
-      "posted_date": "Posted 19 Days Ago",
+      "posted_date": "Posted 20 Days Ago",
       "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel, recherche un(e) stagiaire de 6 mois à partir de Juillet 2027.\nLe poste s’articule principalement autour du suivi juridique des sociétés patrimoniales et de manière secondaire, sur la fiscalité des personnes physiques.\nMissions\nLes principales missions seront les suivante",
       "start_date": "2026-11-13",
       "time_type": "Full time",
@@ -1662,7 +1598,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a6f01e15d261",
@@ -1691,7 +1627,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a36937771934",
@@ -1807,7 +1743,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6c1011e407fd",
@@ -1976,7 +1912,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "98836783533b",
@@ -2005,7 +1941,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d23c22f2c608",
@@ -2034,7 +1970,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "0df08051c57b",
@@ -2092,7 +2028,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "3a506648372b",
@@ -2121,7 +2057,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ba58a05065e4",
@@ -2150,7 +2086,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "54fe2bb80d15",
@@ -2179,7 +2115,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "3384a9189adf",
@@ -2208,7 +2144,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "794fad16fec1",
@@ -2237,7 +2173,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "85db60a405c4",
@@ -2322,7 +2258,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "008f6ad9ee31",
@@ -2360,7 +2296,7 @@
       "title": "Stage – Analyste Développement Durable – Five Arrows – Mars 2027",
       "location": "Paris",
       "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage---Analyste-Dveloppement-Durable---Five-Arrows---Mars-2027_JR016142",
-      "posted_date": "Posted 20 Days Ago",
+      "posted_date": "Posted 21 Days Ago",
       "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\n:\nRothschild & Co Five Arrows, la branche capital investissement du groupe Rothschild & Co, actuellement en fort développement, recherche un(e) stagiaire dès mars 2027. Il ou elle aura pour mission d’assister l’équipe ESG sur l’ensemble des stratégies de Five Arrows.\nLa division Five Arrows du Groupe Rothschild & Co, un des plus importants conseils financiers indépendants dans le monde avec 3.500 personnes dans 40 pays, est avec les divisions Global Advisory et Wealth & Asset Management, l’une des trois activités de la banque.\nFive Arrows déploie le capital du groupe Rothschild & Co aux côtés d’investisseurs institutionnels et privés à travers le monde.\nFort de ses 200 ans d’histoire, Rothschild & Co accompagne des entrepreneurs talentueux dans le développement à moyen terme de leurs affaires.\nDepuis sa création en 2009, le volume d’actifs gérés par Five Arrows est passé de 1,1 milliard à plus de 30 milliards d’euros aujourd’hui grâce au lancement d’une série de fonds de capital-investissement et de dette privée.\nLa plateforme propose désormais une offre complète en Europe et aux Etats-Unis. Au total, la division Five Arrows emploie plus de 200 professionnels répartis entre cinq bureaux (Londres, Paris, New York, Los Angeles et Luxembourg).\nCorporate Private Equity : Investissement majoritaire en direct dans des PME dans les secteurs de la santé, des technologies et des services :\nFive Arrows Principal Investments (FAPI) : Mid-cap en Europe de l’ouest.\nFive Arrows Capital Partners (FACP) : Mid-cap aux Etats-Unis.\nFive Arrows Growt",
       "start_date": "2026-11-12",
       "time_type": "Full time",
@@ -2379,7 +2315,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "4afd6bda4507",
@@ -2408,7 +2344,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "09b65cc29b0d",
@@ -2436,7 +2372,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "743cd0164b30",
@@ -2579,7 +2515,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "9d8391b790ba",
@@ -2607,7 +2543,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "f27c1058affc",
@@ -2636,7 +2572,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e47eefd3a9f7",
@@ -2693,7 +2629,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6452a47abd58",
@@ -2721,7 +2657,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "afd7af9c4f3d",
@@ -2887,7 +2823,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "fcb2ac675a49",
@@ -2915,7 +2851,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "f913031e9a5a",
@@ -2971,7 +2907,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "64bddb75001a",
@@ -2980,7 +2916,7 @@
       "title": "Stage Compensation & Benefits - Janvier/ Février 2027",
       "location": "Paris",
       "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Compensation---Benefits---Janvier--Fvrier-2027_JR016723",
-      "posted_date": "Posted 12 Days Ago",
+      "posted_date": "Posted 13 Days Ago",
       "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nAu sein de la direction des Ressources Humaines France, vous serez impliqué(e) sur des missions diverses en lien avec les rémunérations et le reporting social. Sous la responsabilité du Responsable Compensation & Benefits, vous interviendrez notamment sur les sujets suivants :\n1/ Reporting social :\nAssist",
       "start_date": "2026-11-20",
       "time_type": "Full time",
@@ -2999,7 +2935,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d17d56d6485f",
@@ -3092,7 +3028,7 @@
       "title": "Stage Centre d'Excellence CRM - Février 2027",
       "location": "Paris",
       "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Centre-d-Excellence-CRM---Fvrier-2027_JR016761",
-      "posted_date": "Posted 5 Days Ago",
+      "posted_date": "Posted 6 Days Ago",
       "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions :\nCompréhension du besoin & cadrage méthodologique\n–\nComprendre les processus métier liés aux documents à générer\n–\nProposer une méthodologie de configuration de documents complexes : structuration des modèles, gestion des variantes et logique de pré-remplissage\nConfiguration complexe des documen",
       "start_date": "2026-11-27",
       "time_type": "Full time",
@@ -3111,7 +3047,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "1d446ccf62cd",
@@ -3167,7 +3103,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "8973da24c4b9",
@@ -3194,7 +3130,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "0557df9d2873",
@@ -3222,7 +3158,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "220a790a422a",
@@ -3250,7 +3186,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "7716a078e416",
@@ -3334,7 +3270,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "df964aa5f672",
@@ -3362,7 +3298,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a1d96770e86f",
@@ -3390,7 +3326,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "cca820f9645e",
@@ -3419,6 +3355,62 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-11-20"
+    },
+    {
+      "id": "dac2b0f4acaa",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Corporate Banking, Relationship Analyst, Placement Analyst Internship, Paris - France 2027",
+      "location": "Paris  France",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Corporate-Banking--Relationship-Analyst--Placement-Analyst-Internship--Paris---France-2027_26992471",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "26992471",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-29",
+      "is_new": false,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: banking, corporate banking",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-03"
+    },
+    {
+      "id": "b5e91c0f3ed6",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Investment Banking, Financial Institution Group, Placement Analyst Internship, Paris - France 2027",
+      "location": "Paris  France",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Investment-Banking--Financial-Institution-Group--Placement-Analyst-Internship--Paris---France-2027_26992470",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "26992470",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-04",
+      "is_new": false,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-03"
     },
     {
       "id": "cc8374be6a34",
@@ -3473,7 +3465,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "50d4b188d0a3",
@@ -3500,7 +3492,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "92f20208170d",
@@ -3527,7 +3519,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ae90a6b845a0",
@@ -3554,7 +3546,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a0c360ede3da",
@@ -3581,7 +3573,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d3c155e49b5d",
@@ -3609,7 +3601,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ff29e8b1e874",
@@ -3718,7 +3710,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "8ea868119967",
@@ -3745,7 +3737,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "966aeee2595b",
@@ -3772,7 +3764,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e8557452bff2",
@@ -3799,7 +3791,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "977c5832be3c",
@@ -3826,7 +3818,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "1cee6c365890",
@@ -3856,33 +3848,6 @@
       "last_seen": "2026-11-25"
     },
     {
-      "id": "857369d486d5",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Documentation Juridique et Réglementaire - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Documentation-Juridique-et-Rglementaire---Janvier-2027_JR016588",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016588",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-19",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Start: Jan 2027"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-02"
-    },
-    {
       "id": "dfdd1e6c413c",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -3907,7 +3872,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "918ec23296d2",
@@ -4261,7 +4226,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "0f2266177bf6",
@@ -4342,7 +4307,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "03c12d616be0",
@@ -4612,7 +4577,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "b6c923984536",
@@ -4639,7 +4604,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "eaec3716841c",
@@ -4667,7 +4632,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "d3aaf8beb0de",
@@ -4695,7 +4660,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "5a6ba218b535",
@@ -4722,7 +4687,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "7ace1a02f5ce",
@@ -4776,34 +4741,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
-      "id": "e118228beea9",
+      "id": "eb0c234cb948",
       "bank": "Citi",
       "category": "Investment Bank",
-      "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
-      "location": "Madrid  Spain",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
+      "title": "Banking, Financing, Equity Capital Markets, Placement Analyst, London - United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Equity-Capital-Markets--Placement-Analyst--London---United-Kingdom-2027_26993441",
       "posted_date": "Posted 30+ Days Ago",
-      "description": "26996278",
+      "description": "26993441",
       "start_date": "",
       "time_type": "",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-09-24",
+      "first_seen": "2026-09-11",
       "is_new": false,
       "match_score": 33,
       "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Domain: banking, investment banking",
-        "Track privilégié: Corporate / Banking"
+        "Location: London",
+        "Domain: banking, capital markets, equity",
+        "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "7a15baa37efc",
@@ -4909,7 +4874,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "a92510c0711e",
@@ -4936,7 +4901,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "61a8875c151c",
@@ -4962,7 +4927,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "bac21fa1e47f",
@@ -4988,7 +4953,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "ed698f6f6015",
@@ -5014,7 +4979,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "6f7768fd3ca8",
@@ -5040,7 +5005,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "9301267d5533",
@@ -5064,7 +5029,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "9f824c203698",
@@ -5090,7 +5055,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "00bb36974f42",
@@ -5117,6 +5082,33 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-11-22"
+    },
+    {
+      "id": "da795d0cc990",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking---Healthcare--Placement-Analyst--London---United-Kingdom-2027_261003080",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "261003080",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-27",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Domain: banking, investment banking",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-03"
     },
     {
       "id": "5c24d3d840ba",
@@ -5376,7 +5368,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "9856e5ea3dae",
@@ -5435,7 +5427,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "expired": true,
@@ -5468,7 +5460,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "expired": true,
@@ -5500,7 +5492,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e76b03b36a19",
@@ -5526,7 +5518,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -5551,7 +5543,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "781dcefbbb09",
@@ -5576,7 +5568,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-03"
     },
     {
       "id": "dc7e744df391",
@@ -6879,10 +6871,10 @@
   "stats": {
     "total_jobs": 188,
     "new_today": 0,
-    "high_match": 29,
-    "firms_scraped": 22,
-    "firms_failed": 10,
-    "firms_empty": 12,
+    "high_match": 28,
+    "firms_scraped": 21,
+    "firms_failed": 11,
+    "firms_empty": 11,
     "firms_total": 76
   }
 }
