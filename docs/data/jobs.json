@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-04T15:47:25.653690+00:00",
+  "last_updated": "2026-12-04T20:01:00.758043+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Wells Fargo": {
       "status": "error",
       "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Barclays": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "BBVA": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Santander": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Julius Baer": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -113,18 +113,18 @@
     },
     "BlackRock": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "count": 1,
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "State Street": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 6,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Invesco": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -207,8 +207,8 @@
     },
     "Blackstone": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "count": 1,
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "error",
-      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "status": "success",
+      "count": 3,
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-04T15:47:25.653690+00:00"
+      "timestamp": "2026-12-04T20:01:00.758043+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -1159,6 +1159,35 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-11-21"
+    },
+    {
+      "id": "0a0f022350d9",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
+      "posted_date": "",
+      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n2027 Blackstone Strategic Partners Off Cycle Intern (London)\nStrategic Partners\nBlackstone Strategic Partners is a global capital solutions provider, with $100B of investor capital under management. We offer a range of liquidity opportunities to both limited and general partners, including secondaries, GP Stakes and co-investments across private markets. Founded in 2000, we are one of the world’s largest and most established secondaries platforms.\nProgramme Description:\nBlackstone’s Off Cycle program offers a unique experience among financial firms, enabling participants to develop a well-rounded perspective on business and investing.  Strategic Partners provides the opportunity to join one of the most active and long-tenured investment teams in the secondary private equity industry. The Off Cycle Intern will be involved in extensive valuation analysis and financial modeling of portfolio companies and funds across all private equity asset classes. The Off Cycle Intern will gain valuable experience by working on secondary transactions, co-investments, primary commitments and other unique deals.  Additional responsibilities include preparing Investment Committee memos, structuring and executing investments, and conducting various research projects.\nQualifications:\nBlackstone seeks to hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have demonstrated excellence in prior endeavors.\nThe successful candidate must possess:\nStrong verbal and written communication skills\nA desire to work in a team environment with dynamic roles\nA basic knowledge of accounting and finance\nSelf-motivation to find solutions independently, and humility to acknowledge limits and uncertainties\nSincere commitment to personal and professional development\nExcellent attention to detail\nIntellectual curiosity\nGood judgement\nRequirements:\nTo be considered for the 2027 Off Cycle Intern",
+      "start_date": "2026-11-30",
+      "time_type": "Full time",
+      "duration": "6 months",
+      "requirements": "Blackstone seeks to hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have demonstrated excellence in prior endeavors.\nThe successful candidate must possess:\nStrong verbal and written communication skills\nA desire to work in a team environment with dynamic roles\nA basic knowledge of accounting and finance\nSelf-motivation to find solutions independently, and humility to acknowledge limits and uncertainties",
+      "source": "workday",
+      "first_seen": "2026-09-04",
+      "is_new": false,
+      "match_score": 63,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-04"
     },
     {
       "id": "da795d0cc990",
@@ -2183,7 +2212,7 @@
       "title": "Corporate Finance Intern - January 2027 | London",
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
-      "posted_date": "Posted 13 Days Ago",
+      "posted_date": "Posted 14 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -2203,7 +2232,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-04"
     },
     {
       "id": "dd407960f54e",
@@ -2232,6 +2261,34 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "8d778afd7fcd",
+      "bank": "BlackRock",
+      "category": "Asset Manager",
+      "title": "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London",
+      "location": "London, Greater London",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
+      "posted_date": "Posted Today",
+      "description": "About this role\nQuantitative Master’s Internship Programme\nOur Quantitative Master’s Internship Programme is an immersive eight‑week experience in the UK that offers a clear window into life as a BlackRock Associate. Designed for specialised master’s students in quantitative fields, the programme gives you hands‑on exposure to our work, our people and the impact you can make.\nEligibility:\nStudents enrolled in analytics, computer science, engineering, mathematics or another quantitative‑focused master’s programme and graduating between August 2027 and July 2028, with at least one year of relevant work experience\nWe are looking for the next generation of quantitative investors. We offer a range of opportunities, spanning quantitative research, portfolio management, product strategy and investment technology.\nBlackRock Systematic is one of the largest quantitative investment managers in the world, with over $200bn in assets under management and 35+ years of systematic investing experience. We manage hedge funds, long-only active products and outcome-focused portfolios across a wide range of asset classes, geographies and time horizons.\nWe are constantly evolving to sustain our leadership position in quantitative investing – searching to unlock new opportunities presented by emerging technologies in machine learning and artificial intelligence paired with big(ger) data. We are a pioneer in sustainable investing, a leader in cutting-edge quantitative techniques, and passionate about delivering creative investment solutions for our diverse client base.\nOur team spans 200+ professionals from an array of professional, academic and cultural backgrounds, speaks 25+ different languages and collaborates across our San Francisco, New York and London offices. The team’s curiosity, diversity and ingenuity drive innovation and insight with the goal of delivering investment returns for clients.\nTeams you may be considered for:\nFactors, Sustainability and Solutions (FS2)\nFS2 combines the research and investment expertise across the BlackRock Systematic Investment platform to drive product innovation, product research and client engagement. Products and client solutions range from systematic return-seeking to factor-based, sustainability and outcome-oriented, spanning all asset classes. We constantly identify new product opportunities and develop unique investment models to best serve our clients.\nSystematic Active Equity\nA pioneering quantitative investment team comprised o",
+      "start_date": "2026-12-04",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Ability to write efficient, effective computer code (Python)\nExperience with translating statistical models and algorithms into code\nComfort in working with large datasets\nInquisitive nature, desire to learn and critical thinking\nEffective communication and collaboration skills\nCuriosity, critical thinking, learning agility, and sound judgement in technology-enabled decision making, coupled with an enthusiasm for AI, emerging technologies, and continuous innovation",
+      "source": "workday",
+      "first_seen": "2026-12-04",
+      "is_new": true,
+      "match_score": 53,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: equity, portfolio, fund",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-04"
     },
     {
       "id": "4afd6bda4507",
@@ -3353,33 +3410,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-04"
-    },
-    {
-      "id": "0a0f022350d9",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
-      "posted_date": "",
-      "description": "45297 | Strategic Partners",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-03"
     },
     {
       "id": "6c1011e407fd",
@@ -5100,32 +5130,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "5c24d3d840ba",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Sustainability Stage - Mars 2027 I Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Sustainability-Direct-Private-Equity-Stage---Mars-2027-I-Paris--M-F-_JR1002139",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-11",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "d17d56d6485f",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -5144,6 +5148,58 @@
       "match_score": 30,
       "match_reasons": [
         "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-04"
+    },
+    {
+      "id": "8c643efbb585",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Credit Intern - December 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-22",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-04"
+    },
+    {
+      "id": "5c24d3d840ba",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Sustainability Stage - Mars 2027 I Paris (M/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Sustainability-Direct-Private-Equity-Stage---Mars-2027-I-Paris--M-F-_JR1002139",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-11",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
         "Type: Internship/Stage"
       ],
       "match_class": "low",
@@ -5274,32 +5330,6 @@
       "match_score": 30,
       "match_reasons": [
         "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "8c643efbb585",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Credit Intern - December 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-22",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
         "Type: Internship/Stage"
       ],
       "match_class": "low",
@@ -6884,12 +6914,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 189,
-    "new_today": 0,
+    "total_jobs": 190,
+    "new_today": 1,
     "high_match": 27,
-    "firms_scraped": 24,
-    "firms_failed": 8,
-    "firms_empty": 16,
+    "firms_scraped": 22,
+    "firms_failed": 10,
+    "firms_empty": 11,
     "firms_total": 76
   }
 }
