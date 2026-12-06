@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-06T19:37:25.789869+00:00",
+  "last_updated": "2026-12-06T22:37:26.969580+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Citi": {
       "status": "success",
-      "count": 2,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "count": 0,
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Wells Fargo": {
       "status": "error",
       "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "BBVA": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 6,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "error",
-      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T19:37:25.789869+00:00"
+      "timestamp": "2026-12-06T22:37:26.969580+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -1864,6 +1864,34 @@
         "Domain: research",
         "Duration: 6-month / off-cycle",
         "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-06"
+    },
+    {
+      "id": "8826dc5019b5",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Département : Affaires Publiques et Gouvernementales\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Mars 2027\nLe rôle :\nLe stagiaire sera pleinement impliqué dans les activités de l’équipe et sera chargé de :\nRédiger des notes d’analyse portant sur des sujets réglementaires variés (tous secteurs confondus), macroéconomiques, géopolitiques et d’affaires publiques\nRédaction de courriers et de comptes rendus, en français et en anglais\nCartographie des acteurs et des tendance, utilisation de la donnée\nAppui à la rédaction d’éléments de langage\nAppui à l’organisation d’événements institutionnels de haut niveau (conception, logistique des événements, archivage des éléments)\nCompétences requises :\nIntégrité\nPrise d’initiative\nCuriosité et capacités de recherche\nEsprit de synthèse et capacités de rédaction en français et anglais\nExcellentes compétences rédactionnelles\nProfil :\nEtudiant en Master en Grande Ecole ou en Université, avec spécialisation affaires publiques, droit, science politique ou économie politique, finance\nBonne connaissance des mécanismes législatifs et réglementaires, des institutions françaises et européennes\nConnaissances solides obligatoires de l’actualité politique, financière, économique (exemple : énergie, infrastructure, investissements étrangers) et de la géopolitique\nPremière connaissance appréciée du Private Equity, des investissements alternatifs et de la gestion de portefeuille\nPremière expérience de stage appréciée en affaires publiques (entreprises publiques et privées), cabinet de consultant, assemblée nationale ou Sénat\nL’excellente maitrise de l’anglais est indispensable\nConnaissances solides obligatoires de l’actualité financière, économique et géopolitique\nAutres informations :\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "start_date": "2026-09-25",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-25",
+      "is_new": false,
+      "match_score": 50,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Duration: 6-month / off-cycle"
       ],
       "match_class": "moderate",
       "excluded": false,
@@ -4466,7 +4494,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-06",
-      "is_new": true,
+      "is_new": false,
       "match_score": 30,
       "match_reasons": [
         "Location: London",
@@ -4502,32 +4530,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-05"
-    },
-    {
-      "id": "8826dc5019b5",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-25",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-06"
     },
     {
       "id": "8c643efbb585",
@@ -6290,10 +6292,10 @@
   ],
   "stats": {
     "total_jobs": 169,
-    "new_today": 1,
+    "new_today": 0,
     "high_match": 15,
-    "firms_scraped": 22,
-    "firms_failed": 10,
+    "firms_scraped": 20,
+    "firms_failed": 12,
     "firms_empty": 11,
     "firms_total": 76
   }
