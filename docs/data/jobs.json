@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-05T22:34:55.576680+00:00",
+  "last_updated": "2026-12-06T16:16:06.943714+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "success",
+      "count": 2,
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Wells Fargo": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Deutsche Bank": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "BBVA": {
-      "status": "error",
-      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "State Street": {
-      "status": "error",
-      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 6,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-05T22:34:55.576680+00:00"
+      "timestamp": "2026-12-06T16:16:06.943714+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -493,7 +493,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "8d8531fe1186",
@@ -526,66 +526,6 @@
       "last_seen": "2026-11-25"
     },
     {
-      "id": "aa53c93dc0d4",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage - Sélection Private Assets - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage---Slection-Private-Assets---Janvier-2027_JR016391",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\nRothschild & Co Asset Management recherche un(e) stagiaire pour intégrer l’équipe Sélection Private Assets de la Banque Privée. Le stage est à pourvoir à partir du mois de Janvier 2027 pour une durée de 6 mois.\nMissions\nVous intégrerez une équipe composée de 15 personnes réparties sur 4 pôles. Vous serez rattaché(e) à l’équipe en charge de l’analyse, de la sélection et du suivi des opportunités d’investissement en actifs privés pour le compte de la Banque Privée Rothschild Martin Maurel et de ses clients. À ce titre, vous participerez aux différentes étapes du processus d’investissement et contribuerez aux travaux menés par l’équipe.\nVos principales missions seront notamment :\nParticiper à l’analyse des opportunités d’investissement en actifs privés (Private Equity, Infrastructure, Private Debt).\nContribuer à l’évaluation des stratégies proposées par les sociétés de gestion\nAssister l’équipe dans la préparation des réunions avec les sociétés de gestion ainsi que dans la rédaction des comptes rendus.\nPréparer des supports d’analyse et de synthèse à destination des équipes internes et des instances de décision.\nParticiper au suivi des investissements référencés et à la mise à jour des bases de données de l’équipe.\nInteragir avec les différents interlocuteurs internes (banquiers privés, équipes marketing et opérations) afin d'accompagner le développement de l'offre Private Assets.\nContribuer à divers projets transverses liés au développement et à l'évolution de l'offre d'investissement en actifs privés.\nApports du stage\nUne opportuni",
-      "start_date": "2026-09-04",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 73,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, equity",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "e8bde9446de0",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Private Equity Banque Privée - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Private-Equity-Banque-Prive---Janvier-2027_JR016390",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire pour intégrer l’équipe Private Assets de la Banque Privée. Le stage est à pourvoir à partir du mois de janvier 2027 pour une durée de 6 mois.\nMissions\nVous intégrerez une équipe composée de 15 personnes réparties sur 4 pôles. Dans le cadre de notre activité Private Assets au sein de la Banque Privée (fonds directs et fonds nourriciers), vos principales missions au sein du pôle middle-office / Finance seront:\nJouer un rôle d’interface avec les banquiers et les différents services de la banque pour assurer le suivi d’une campagne de commercialisation de fonds de Private Assets\nAnimer des campagnes opérationnelles auprès des équipes front-office\nAssister l’équipe au quotidien dans le suivi et la gestion des fonds dont la gestion des flux financiers (appels de fonds et distributions) et des rapports périodiques\nPréparer des événements clients dans le cadre de l’animation commerciale ou de réunions périodiques avec les sociétés de gestion\nContribuer à divers projets liés au développement de l’activité Private Assets\nApports du stage\nUne opportunité d’intégrer une banque renommée et de participer à son développement.  Vous travaillerez sur un élément stratégique de l’offre au sein d’une équipe reconnue qui bénéficie d’une expertise de plus de 15 ans.\nUne expérience qui vous permettra d’acquérir une connaissance générale du marché du Private Equity.\nCompétences requises\nDe niveau Bac+5, vous suivez une formation de type école de Commerce/Université, spécialité Finance ou Gestion de ",
-      "start_date": "2026-09-04",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 73,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, wealth management, asset management",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
       "expired": false,
       "deadline": "",
       "id": "eaf15de635b4",
@@ -614,7 +554,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "expired": false,
@@ -646,7 +586,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "expired": false,
@@ -678,7 +618,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "c8fcbc0ee543",
@@ -709,66 +649,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-05"
-    },
-    {
-      "id": "607bfc4664f2",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage - Chargé(e) de Conformité Produits et Services d’Investissement - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage---Charg-e--de-Conformit-Produits-et-Services-d-Investissement---Janvier-2027_JR016382",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\nLa banque privée Rothschild & Co Martin Maurel recherche un(e) stagiaire au sein de son département Conformité pour une durée de 6 mois à partir de janvier 2027.\nMissions\nAu sein de l'équipe Conformité Produits et Services d’Investissement (5 collaborateurs), vos missions seront les suivantes :\nContrôles et conformité réglementaire :\nParticipation à la réalisation de contrôles de conformité de second niveau ainsi qu'au suivi des recommandations ;\nContribution aux travaux relatifs à la prévention et à la gestion des conflits d'intérêts ;\nContribution aux analyses réalisées en matière d’abus de marché ;\nContribution aux reportings réglementaires ;\nVeille réglementaire.\nProtection de la clientèle et services d'investissement :\nContribution aux travaux relatifs à la protection de la clientèle (MIF, gouvernance produits, etc.) ;\nParticipation aux analyses et contrôles liés aux activités transfrontalières (cross-border) ;\nParticipation à la revue des supports commerciaux.\nDue diligences et gestion des risques :\nParticipation aux processus de due diligences, aux recherches réputationnelles et à l'analyse des risques associés.\nProjets et innovation :\nContribution aux travaux liés aux outils et aux dispositifs de conformité, en lien notamment avec l’intelligence artificielle.\nProfil\nPréparation d’une formation supérieure en droit, finance, gestion des risques ou domaine équivalent (Master 2 et/ou élève-avocat) avec une connaissance des métiers bancaires et financiers ainsi que de leur environnement réglementaire ;\nCuriosité, rigueur et bon",
-      "start_date": "2026-09-04",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, wealth management, asset management",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "2f6d111d7cff",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Compliance KYC - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Compliance-KYC---Janvier-2027_JR016380-1",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel entité du groupe international Rothschild & Co, est l’une des premières Banques Privées indépendantes en France, elle recherche un(e) stagiaire pour une durée de 6 mois au sein du service Compliance à partir de janvier 2027.\nMissions\nAu sein du pôle connaissance clie",
-      "start_date": "2026-09-03",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-03",
-      "is_new": false,
-      "match_score": 70,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
     },
     {
       "id": "ea9911170369",
@@ -891,36 +771,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "f287bccf8815",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s Banking Group is looking for summer analysts to join the Financing team in London. The Financing business works with our corporate and government clients to develop structure and implement financing packages to meet their capital needs. The division is comprised of over 20 different groups that provide many traditional Investment Banking experiences (managing client relationships and working with them to develop strategic and tactical financing plans), while also incorporating a heavy focus on the ever-changing markets, similar to Sales & Trading.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. The Financing summer analyst program trains and grows key players in today’s changing economic environment, and will equip them with the knowledge and training they need to help companies and governments raise capital in new and innovative ways. The 10 week summer analyst program starts in June and will kick off with a week of training. Successful summer analysts will be considered for a full time position after graduation.\nYour time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...\nYou are in your penultimate/final year of university\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nWho we think will be a great fit...\nIf you enjoy deconstructing and analyzing new situations, value and hard work creativity, and are motivated by creating a lasting impact with clients, the Citi CM analyst program is a great step in your career. A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professi",
-      "start_date": "2026-09-09",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Your time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...",
-      "source": "workday",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking, risk",
-        "Level: Undergraduate",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-02"
-    },
-    {
       "id": "25de18635cbd",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -951,333 +801,6 @@
       "last_seen": "2026-11-22"
     },
     {
-      "id": "5aa6f058a36b",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Assistant(e) Back-Office – Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Assistant-e--Back-Office---Janvier-2027_JR016483",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire Assistant(e) Back-Office pour une durée de 6 mois. Le stage est à pourvoir à partir du mois de Janvier 2027.\nDirectement rattaché(e) au Responsable back-office du service Transfert, vous intégrez une équipe dynamique composée de 5 personnes,",
-      "start_date": "2026-09-21",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-21",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "fe174887e18f",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Back-Office Fiscalité – Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Back-Office-Fiscalit---Janvier-2027_JR016482",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre\nesprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nL’équipe Back-Office Fiscalité recherche un(e) stagiaire fiscaliste pour une durée de 6 mois débutant au mois de Janvier 2027. Vous intégrerez une équipe composée de 7 personnes.\nMissions\nAssister les collaborateurs du service dans les missions suivantes :\n• Préparation des déclarations IFU, QI, ",
-      "start_date": "2026-09-21",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-21",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "348897cc8794",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Spécialiste ESG - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Spcialiste-ESG---Janvier-2027_JR016479",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nÀ propos de la division Asset Management de Rothschild & Co\nDivision spécialisée en gestion d’actifs du groupe Rothschild & Co, nous offrons des services personnalisés de gestion à une large clientèle d’investisseurs institutionnels, d’intermédiaires financiers et de distributeurs. Nous articulons notre développement autour d’une gamme de fonds ouverts bénéficiant de nos expertises de long terme en gestion active et de conviction ainsi qu’en gestion déléguée. Basés à Paris et présents dans 9 pays en Europe, nous gérons plus de 47 milliards d’euros et regroupons près de 196 collaborateurs. Plus d’informations sur\nam.eu.rothschildandco.com.\nContexte\nRothschild & Co Asset Management recherche un.e stagiaire Spécialiste ESG au sein de l’équipe « Investissement durable » pour une durée de 6 mois à partir de Janvier 2027.\nL’équipe « Investissement durable » est composée de 5 personnes dont deux spécialistes ESG qui contribuent au développement commercial et assurent la veille règlementaire et concurrentielle, un analyste ESG et responsable de l’engagement et un ingénieur financier et ESG data scientist. L’équipe est au cœur de la gestion et travaille en étroite collaboration avec l’ensemble des expertises d’investissement : actions, crédit & convertibles et multigestion ainsi qu’avec l’ensemble des équipes commerciales et opérationnelles.\nL’approche durable de Rothschild & Co Asset Management s’applique sur 100% des véhicules d’investissements dont 97% des fonds ouverts sont catégorisés Articles 8 & 9, à fin 2023. Lancée en 2019, notre gamme ISR",
-      "start_date": "2026-09-21",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-21",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "47a80eb00e5e",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Trailer fees operations – Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Trailer-fees-operations---Janvier-2027_JR016477",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nÀ propos de la division Asset Management de Rothschild & Co\nDivision spécialisée en gestion d’actifs du groupe Rothschild & Co, nous offrons des services personnalisés de gestion à une large clientèle d’investisseurs institutionnels, d’intermédiaires financiers et de distributeurs. Nous articulons notre développement autour d’une gamme de fonds ouverts bénéficiant de nos expertises de long terme en gestion active et de conviction ainsi qu’en gestion déléguée. Basés à Paris et présents dans 9 pays en Europe, nous gérons plus de 47 milliards d’euros et regroupons près de 196 collaborateurs. Plus d’informations sur am.eu.rothschildandco.com.\nContexte\nL'équipe Middle Office et Rétrocessions recherche un(e)\nTrailer fees operations officer\nen stage à partir de Janvier 2027, pour une durée de 6 mois.\nAu sein du middle office, le service est entre autres responsable du suivi des rétrocessions de l’ensemble des distributeurs français et étrangers ainsi que du suivi du passif des fonds. L’équipe est en charge de la mise en place et du suivi des contrats de distribution, du calcul des rétrocessions à verser, du contrôle et des réconciliations entre les différents acteurs de la chaîne opérationnelle et s’assure de l’exhaustivité du passif. L’équipe doit au quotidien coordonner ses activités entre les différents acteurs impliqués, aussi bien en interne qu’en externe.\nPrincipales missions\nRéconciliation des encours avec les distributeurs : analyse des attestations dépositaires envoyées par les distributeurs français et étrangers, ajustement des position",
-      "start_date": "2026-09-21",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-21",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "2389a36af212",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Contrôle Permanent Bancaire - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Contrle-Permanent-Bancaire---Janvier-2027_JR016431",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel entité du groupe international Rothschild & Co, est l’une des premières banques privées indépendantes en France, elle recherche un(e) stagiaire au sein du service Contrôle Permanent pour une durée de 6 mois avec un début de stage en janvier 2027.\nVous intégrez l’équipe de",
-      "start_date": "2026-09-16",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "73422721c204",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Economie - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Economie---Janvier-2027_JR016433",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nÀ propos de la division Asset Management de Rothschild & Co\nDivision spécialisée en gestion d’actifs du groupe Rothschild & Co, nous offrons des services personnalisés de gestion à une large clientèle d’investisseurs institutionnels, d’intermédiaires financiers et de distributeurs. Nous articulons notre développement autour d’une gamme de fonds ouverts bénéficiant de nos expertises de long terme en gestion active et de conviction ainsi qu’en gestion déléguée. Basés à Paris et présents dans 9 pays en Europe, nous gérons plus de 47 milliards d’euros et regroupons près de 196 collaborateurs. Plus d’informations sur am.eu.rothschildandco.com.\nContexte\nRothschild & Co Asset Management, recherche un(e) stagiaire en économie pour un stage d’une durée de 6 mois. Le stage débutera en janvier 2027.\nAu sein de la division Wealth and Asset Management, l’équipe de recherche en économie est responsable de l’élaboration d’un scénario, intégrant perspectives de croissance et facteurs de risques pour les grands pays développés et émergents.\nMissions\nDirectement rattaché(e) à notre Chef Économiste – Directeur de la recherche, vous contribuerez :\nà la gestion des outils d’analyse (notamment bases de donnProfilées) employés dans le cadre de l’activité de l’équipe\naux recherches sur des sujets clés de l’économie mondiale qui donneront lieu par la suite à des publications (rédigés en français et en anglais)\nà la publication de documents de suivi et d’analyse de l’actualité économique à destination des clients du groupe et en interne pour les Comités d’Investiss",
-      "start_date": "2026-09-09",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "58aa22ba4b96",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Risques de Marché - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Risques-de-March---Janvier-2027_JR016428",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nÀ propos de la division Asset Management de Rothschild & Co\nDivision spécialisée en gestion d’actifs du groupe Rothschild & Co, nous offrons des services personnalisés de gestion à une large clientèle d’investisseurs institutionnels, d’intermédiaires financiers et de distributeurs. Nous articulons notre développement autour d’une gamme de fonds ouverts bénéficiant de nos expertises de long terme en gestion active et de conviction ainsi qu’en gestion déléguée. Basés à Paris et présents dans 9 pays en Europe, nous gérons plus de 47 milliards d’euros et regroupons près de 196 collaborateurs. Plus d’informations sur am.eu.rothschildandco.com\nContexte\nRothschild & Co Asset Management entité du groupe Rothschild & Co, recherche un(e) étudiant(e) pour un stage de 6 mois à partir de janvier 2027.\nAu sein du pôle de gestion des risques, vous assisterez les membres de l’équipe dans leurs missions d’analyse et de contrôle des risques des portefeuilles, ainsi que dans les projets associés.\nMissions\nDans ce cadre, il sera demandé à l’étudiant(e) de :\nAnalyser les contraintes d’investissement des fonds et des mandats. Dans ce cadre, il/elle sera amené(e) à entrer en contact au quotidien avec les gestionnaires de portefeuilles et les instances de contrôle externe comme le valorisateur, le dépositaire et les commissaires aux comptes\nParticiper à la production des indicateurs de risque (VaR, Taux de rotation, dégradations de crédit, risques de durabilité) pour le comité mensuel des Risques\nParticiper à l’élaboration des reportings réglementaires, à destina",
-      "start_date": "2026-09-09",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "5c9af7ed11ca",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Assistant(e) Gestion de Portefeuilles - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Assistant-e--Gestion-de-Portefeuilles---Janvier-2027_JR016405",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire au sein du département Gestion Financière Banque Privée pour une durée de 6 mois à partir de Janvier 2027. L’équipe de gestion est composée de gérants dédiés et d’analystes afin d’investir et de gérer les comptes clients et leurs portefeuill",
-      "start_date": "2026-09-07",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "3f4fa0dadd17",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Mandat Private Equity Banque Privée - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Mandat-Private-Equity-Banque-Prive---Janvier-2027_JR016385",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire pour intégrer la cellule Private Equity de la Banque Privée, et travaillera plus particulièrement sur l’activité des mandats de gestion Private Assets. Le stage débutera en janvier 2027.\nPrincipales missions\nAu sein de la banque privée et de l’éq",
-      "start_date": "2026-09-04",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, equity",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "2477cbbad637",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Analyste Banquier Conseil - Equipe Corporate Banking Paris – Juillet 2026",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Analyste-Banquier-Conseil---Equipe-Corporate-Banking-Paris---Juillet-2026_JR014867",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel, filiale de Rothschild & Co, recherche un(e) stagiaire au sein l’équipe Conseil Corporate Paris pour une durée de 6 mois à partir de Juillet 2026 qui aura pour mission d’appuyer les Banquiers Conseil Corporate dans l’origination de mandats Haut de Bilan en collaborat",
-      "start_date": "2025-12-09",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-05-05",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, wealth management, asset management",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "b17c342767e9",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Compliance KYC - Janvier 2026",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Compliance-KYC---Janvier-2026_JR014192",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nRothschild Martin Maurel entité du groupe international Rothschild & Co, est l’une des premières Banques Privées indépendantes en France, elle recherche un(e) stagiaire pour une durée de 6 mois au sein du service Compliance à partir de janvier 2026.\nMissions\nAu sein du pôle connaissance clients du Département de la Conformité de la Banque privée, vos missions seront les suivantes :\nLutte anti-blanchiment d’argent / Lutte anti-corruption / Sanctions internationales :\nParticipation au chantier de revues périodiques KYC et au processus d’entrée en relation (préparation des dossiers, conduite d’investigations, participation au Comité d’Acceptation des Clients…) ;\nRéalisation de contrôles de second niveau\nParticipation à la mise à jour du dispositif et à la rédaction des procédures\nParticipation aux projets du Département (nouveaux processus, veille, outils, formations…).\nTransparence fiscale (FATCA, CRS, QI, DAC6) :\nParticipation aux projets du Département (nouveaux processus, veille, outils, formations…).\nProfil\n- Préparation d’une formation supérieure (ESC, Master II) spécialisée en finance (audit, gestion des risques) ou droit, connaissance des métiers bancaires et financiers ainsi que de leur environnement réglementaire ;\n- Capacité à s’intégrer dans une équipe, confidentialité, intégrité, organisation, rigueur, flexibilité et diplomatie ;\n- Anglais courant.",
-      "start_date": "2025-08-13",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-05-05",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, wealth management, asset management",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
       "expired": false,
       "deadline": "",
       "id": "508fe019a909",
@@ -1306,7 +829,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "expired": false,
@@ -1337,7 +860,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "327d3f4acbbb",
@@ -1400,33 +923,34 @@
       "last_seen": "2026-11-29"
     },
     {
-      "id": "a9d67a8088c6",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Venture Philanthropy Analyst – R&Co4Generations – Février 2025",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Venture-Philanthropy-Analyst---R-Co4Generations---Fvrier-2025_JR012488",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\nR&Co4Generations est le nouveau véhicule philanthropique créé par le groupe Rothschild and Co en mai 2021. En définissant une stratégie commune et en regroupant l’ensemble des actions menées par nos différentes implantations géographiques, nous visons à renforcer notre engagement au service d’une grande cause, la jeunesse.\nAfin de maximiser notre impact, nous privilégions une approche de financement agile, mobilisant une diversité d’outils pour soutenir des associations ou des entreprises sociales innovantes : dons, prêts ou equity via notre activité de Venture Philanthropy.\nEn accord avec la stratégie globale de R&Co4Generations, notre activité de Venture Philanthropy cible des projets intervenant dans les secteurs de l’éducation/insertion professionnelle et transition écologique.\nMissions\nLe ou la stagiaire sera rattaché(e) à la responsable de R&Co4Generations aidera notamment l’équipe à constituer un dealflow d’opportunités d’investissement en Venture Philanthropy.\nSourcing: Soutien à l’équipe pour l’identification d’opportunités investissement en venture philanthropy et veille économique du secteur (avec focus emploi/insertion et changement climatique) ; analyse du marché et compréhension du business model des cibles potentielles en lien avec la stratégie d’investissement de R&Co4Generations.\nInvestissement : participation à l’analyse des dossiers (pre-screening, collecte et analyse de données complémentaires, visite in situ, etc. ) ; participation à diverses tâches relatives à la relations avec les investisseurs.\nSuivi des in",
-      "start_date": "2024-09-10",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
+      "id": "1f914dc546c9",
+      "bank": "BBVA",
+      "category": "Bank",
+      "title": "Engineering & AI Operations Off-Cycle Internship",
+      "location": "BBVA, One Canada Square (44th Floor), Canary Wharf\n London, E14 5AA (UK)",
+      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/BBVA-One-Canada-Square-44th-Floor-Canary-Wharf--London-E14-5AA-UK/Business-Administration-Intern---Engineering_JR00116970",
+      "posted_date": "Posted 10 Days Ago",
+      "description": "Excited to grow your career?\nBBVA is a global company with more than 160 years of history that operates in more than 25 countries where we serve more than 80 million customers. We are more than 121,000 professionals working in multidisciplinary teams with profiles as diverse as financiers, legal experts, data scientists, developers, engineers and designers.\nThe Engineering division is the operational and technological engine of our bank. We are responsible for building, optimizing, and governing the critical infrastructure that powers our global financial operations. Sitting at the intersection of technology and business strategy, our team drives robust project governance, enhances internal controls, and collaborates across multiple business units to enable sustainable business growth.\nAbout the job:\nAre you an Engineering student or recent graduate passionate about Artificial Intelligence and looking to kickstart your career in a global banking environment? Join our Engineering division in London. We are expanding our presence in the region to support business growth, strengthen project governance, and enhance our internal controls. You will support the team across technical projects, AI-driven initiatives, process optimization, and control activities, gaining broad exposure to multiple business units and a unique entry point into the financial industry.\nWhat You Will Do\nAI Adoption & Workflow Optimization:\nLeverage AI tools, LLMs, and automation to streamline recurring processes, improve data analysis, and support the team's ongoing AI initiatives.\nProject Coordination & Governance:\nAssist in the planning, organization, and execution of complex multi-stakeholder projects across technical functions, ensuring project deadlines and governance standards are maintained.\nProcess & Internal Controls Support:\nSupport the team in monitoring and reviewing internal control activities, identifying operational bottlenecks, and designing more efficient technical workflows.\nKPI Tracking & Executive Reporting:\nGather operational data, track key metrics, and prepare clear, high-impact PowerPoint presentations and Excel reports for senior stakeholders.\nCross-functional Collaboration:\nPartner with stakeholders across various business units, acting as an effective liaison to align technical operations with organizational goals.\nWhat We Are Looking For\nEducation:\nCurrent student or recent graduate (Bachelor's or Master's) in\nEngineering\n. A strong interest in applying techno",
+      "start_date": "2026-11-26",
+      "time_type": "",
+      "duration": "6 months",
+      "requirements": "Education:\nCurrent student or recent graduate (Bachelor's or Master's) in\nEngineering",
       "source": "workday",
-      "first_seen": "2026-10-19",
-      "is_new": false,
+      "first_seen": "2026-12-06",
+      "is_new": true,
       "match_score": 60,
       "match_reasons": [
-        "Location: Paris",
+        "Location: London",
         "Type: Internship/Stage",
-        "Domain: finance, wealth management, asset management",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
+        "Domain: banking, strategy",
+        "Level: Undergraduate",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-11-21"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "4d36980e648e",
@@ -1455,7 +979,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "b1ffcfd1e8b5",
@@ -1539,7 +1063,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "bc4a6f629d2d",
@@ -1629,93 +1153,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "a36937771934",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Direction Gouvernance et Droit des Sociétés – Juillet 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Direction-Gouvernance-et-Droit-des-Socits---Juillet-2027_JR016480",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nLe Groupe Rothschild & Co recherche un/une stagiaire pour rejoindre la Direction Gouvernance et droit des sociétés pour une durée de 6 mois à compter de juillet 2027.\nMissions\nVous participerez à des projets variés liés à la gouvernance et au droit des sociétés, incluant :\nSuivi de la vie des soc",
-      "start_date": "2026-09-21",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-21",
-      "is_new": false,
-      "match_score": 57,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "d5a4298450f8",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Controlling Support Functions – WAM division - Juin 2026",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Controlling-Support-Functions---WAM-division---Juin-2026_JR015374",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nAu sein du département Contrôle de Gestion (13 personnes) de la division WAM, vous serez rattaché(e) au pôle en charge de l’activité « Support Functions » en charge du suivi des coûts des fonctions support qui sont réalloués aux métiers. Ce stage est à pourvoir dès le mois de Juin et pour une dur",
-      "start_date": "2026-03-06",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-05",
-      "is_new": false,
-      "match_score": 57,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
-      "id": "251d6c6f061b",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Assistant(e) Banquier Privé - Bordeaux - Janvier 2026",
-      "location": "Paris (Messine-29)",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris-Messine-29/Stage-Assistant-e--Banquier-Priv---Bordeaux---Janvier-2026_JR014182",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild Martin Maurel\nRothschild Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild Martin Maurel recherche un(e) stagiaire pour une durée de 6 mois à partir de Janvier 2026.\nLe/la stagiaire sera intégré(e) au sein des équipes de la Banque Privée du bureau de Bordeaux.\nMissions\nVous travaillerez au sein de l’équipe de « banquiers privés et assistants banquiers privés » et serez amen",
-      "start_date": "2025-12-19",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-05-05",
-      "is_new": false,
-      "match_score": 57,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
-    },
-    {
       "id": "e1aa2bd36a8d",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1799,7 +1236,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "98836783533b",
@@ -1828,7 +1265,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "d23c22f2c608",
@@ -1857,7 +1294,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "0df08051c57b",
@@ -1915,7 +1352,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "3a506648372b",
@@ -1944,7 +1381,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "ba58a05065e4",
@@ -1973,7 +1410,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "54fe2bb80d15",
@@ -2002,7 +1439,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "3384a9189adf",
@@ -2031,7 +1468,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "794fad16fec1",
@@ -2060,7 +1497,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "85db60a405c4",
@@ -2145,7 +1582,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "c65abc301ee0",
@@ -2174,7 +1611,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "008f6ad9ee31",
@@ -2206,6 +1643,34 @@
       "last_seen": "2026-12-04"
     },
     {
+      "id": "8d778afd7fcd",
+      "bank": "BlackRock",
+      "category": "Asset Manager",
+      "title": "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London",
+      "location": "London, Greater London",
+      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
+      "posted_date": "Posted 2 Days Ago",
+      "description": "About this role\nQuantitative Master’s Internship Programme\nOur Quantitative Master’s Internship Programme is an immersive eight‑week experience in the UK that offers a clear window into life as a BlackRock Associate. Designed for specialised master’s students in quantitative fields, the programme gives you hands‑on exposure to our work, our people and the impact you can make.\nEligibility:\nStudents enrolled in analytics, computer science, engineering, mathematics or another quantitative‑focused master’s programme and graduating between August 2027 and July 2028, with at least one year of relevant work experience\nWe are looking for the next generation of quantitative investors. We offer a range of opportunities, spanning quantitative research, portfolio management, product strategy and investment technology.\nBlackRock Systematic is one of the largest quantitative investment managers in the world, with over $200bn in assets under management and 35+ years of systematic investing experience. We manage hedge funds, long-only active products and outcome-focused portfolios across a wide range of asset classes, geographies and time horizons.\nWe are constantly evolving to sustain our leadership position in quantitative investing – searching to unlock new opportunities presented by emerging technologies in machine learning and artificial intelligence paired with big(ger) data. We are a pioneer in sustainable investing, a leader in cutting-edge quantitative techniques, and passionate about delivering creative investment solutions for our diverse client base.\nOur team spans 200+ professionals from an array of professional, academic and cultural backgrounds, speaks 25+ different languages and collaborates across our San Francisco, New York and London offices. The team’s curiosity, diversity and ingenuity drive innovation and insight with the goal of delivering investment returns for clients.\nTeams you may be considered for:\nFactors, Sustainability and Solutions (FS2)\nFS2 combines the research and investment expertise across the BlackRock Systematic Investment platform to drive product innovation, product research and client engagement. Products and client solutions range from systematic return-seeking to factor-based, sustainability and outcome-oriented, spanning all asset classes. We constantly identify new product opportunities and develop unique investment models to best serve our clients.\nSystematic Active Equity\nA pioneering quantitative investment team comprised o",
+      "start_date": "2026-12-04",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Ability to write efficient, effective computer code (Python)\nExperience with translating statistical models and algorithms into code\nComfort in working with large datasets\nInquisitive nature, desire to learn and critical thinking\nEffective communication and collaboration skills\nCuriosity, critical thinking, learning agility, and sound judgement in technology-enabled decision making, coupled with an enthusiasm for AI, emerging technologies, and continuous innovation",
+      "source": "workday",
+      "first_seen": "2026-12-04",
+      "is_new": false,
+      "match_score": 53,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: equity, portfolio, fund",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-06"
+    },
+    {
       "id": "dd407960f54e",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -2234,34 +1699,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "8d778afd7fcd",
-      "bank": "BlackRock",
-      "category": "Asset Manager",
-      "title": "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London",
-      "location": "London, Greater London",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
-      "posted_date": "Posted Yesterday",
-      "description": "About this role\nQuantitative Master’s Internship Programme\nOur Quantitative Master’s Internship Programme is an immersive eight‑week experience in the UK that offers a clear window into life as a BlackRock Associate. Designed for specialised master’s students in quantitative fields, the programme gives you hands‑on exposure to our work, our people and the impact you can make.\nEligibility:\nStudents enrolled in analytics, computer science, engineering, mathematics or another quantitative‑focused master’s programme and graduating between August 2027 and July 2028, with at least one year of relevant work experience\nWe are looking for the next generation of quantitative investors. We offer a range of opportunities, spanning quantitative research, portfolio management, product strategy and investment technology.\nBlackRock Systematic is one of the largest quantitative investment managers in the world, with over $200bn in assets under management and 35+ years of systematic investing experience. We manage hedge funds, long-only active products and outcome-focused portfolios across a wide range of asset classes, geographies and time horizons.\nWe are constantly evolving to sustain our leadership position in quantitative investing – searching to unlock new opportunities presented by emerging technologies in machine learning and artificial intelligence paired with big(ger) data. We are a pioneer in sustainable investing, a leader in cutting-edge quantitative techniques, and passionate about delivering creative investment solutions for our diverse client base.\nOur team spans 200+ professionals from an array of professional, academic and cultural backgrounds, speaks 25+ different languages and collaborates across our San Francisco, New York and London offices. The team’s curiosity, diversity and ingenuity drive innovation and insight with the goal of delivering investment returns for clients.\nTeams you may be considered for:\nFactors, Sustainability and Solutions (FS2)\nFS2 combines the research and investment expertise across the BlackRock Systematic Investment platform to drive product innovation, product research and client engagement. Products and client solutions range from systematic return-seeking to factor-based, sustainability and outcome-oriented, spanning all asset classes. We constantly identify new product opportunities and develop unique investment models to best serve our clients.\nSystematic Active Equity\nA pioneering quantitative investment team comprised o",
-      "start_date": "2026-12-04",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Ability to write efficient, effective computer code (Python)\nExperience with translating statistical models and algorithms into code\nComfort in working with large datasets\nInquisitive nature, desire to learn and critical thinking\nEffective communication and collaboration skills\nCuriosity, critical thinking, learning agility, and sound judgement in technology-enabled decision making, coupled with an enthusiasm for AI, emerging technologies, and continuous innovation",
-      "source": "workday",
-      "first_seen": "2026-12-04",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: equity, portfolio, fund",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "4afd6bda4507",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -2288,7 +1725,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "09b65cc29b0d",
@@ -2316,7 +1753,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "03a8c20baadd",
@@ -2374,7 +1811,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "9d8391b790ba",
@@ -2402,7 +1839,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "f27c1058affc",
@@ -2431,7 +1868,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "e47eefd3a9f7",
@@ -2488,7 +1925,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "6452a47abd58",
@@ -2516,7 +1953,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "afd7af9c4f3d",
@@ -2655,7 +2092,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "fcb2ac675a49",
@@ -2683,7 +2120,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "62891f0f8d5d",
@@ -2711,7 +2148,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "64bddb75001a",
@@ -2769,34 +2206,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-01"
-    },
-    {
-      "id": "7a1886d678e0",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Business Development – Gestion de Projet IA – Banque Privée – Septembre 2026",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Business-Development---Gestion-de-Projet-IA---Banque-Prive---Septembre-2026_JR016184",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nDans le cadre de ses initiatives de transformation et d'innovation, Rothschild & Co Martin Maurel recherche un(e) stagiaire pour contribuer à des projets transverses visant à améliorer les méthodes de travail, l'exploitation des données et l'efficacité opérationnelle des équipes.\nMissions princip",
-      "start_date": "2026-07-21",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-07-21",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-21"
     },
     {
       "id": "6e7fcb797d90",
@@ -2880,7 +2289,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "8973da24c4b9",
@@ -2907,7 +2316,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "0557df9d2873",
@@ -2935,7 +2344,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "e075559b8c63",
@@ -3019,7 +2428,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "df964aa5f672",
@@ -3047,7 +2456,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "a1d96770e86f",
@@ -3075,7 +2484,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "dac2b0f4acaa",
@@ -3158,7 +2567,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "50d4b188d0a3",
@@ -3185,7 +2594,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "92f20208170d",
@@ -3212,7 +2621,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "ae90a6b845a0",
@@ -3239,7 +2648,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "a0c360ede3da",
@@ -3266,7 +2675,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "d3c155e49b5d",
@@ -3294,7 +2703,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "0a0f022350d9",
@@ -3458,7 +2867,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "8ea868119967",
@@ -3485,7 +2894,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "966aeee2595b",
@@ -3512,7 +2921,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "e8557452bff2",
@@ -3539,7 +2948,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "977c5832be3c",
@@ -3566,7 +2975,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "b20221207e5a",
@@ -4001,7 +3410,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "0f2266177bf6",
@@ -4082,7 +3491,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "03c12d616be0",
@@ -4352,7 +3761,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "b6c923984536",
@@ -4379,7 +3788,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "eaec3716841c",
@@ -4407,7 +3816,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "d3aaf8beb0de",
@@ -4435,7 +3844,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "5a6ba218b535",
@@ -4462,7 +3871,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "7ace1a02f5ce",
@@ -4516,7 +3925,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "00bb36974f42",
@@ -4544,6 +3953,33 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "f287bccf8815",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "26993182",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-09",
+      "is_new": false,
+      "match_score": 33,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-06"
     },
     {
       "id": "eb0c234cb948",
@@ -4806,7 +4242,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "a92510c0711e",
@@ -4833,7 +4269,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "61a8875c151c",
@@ -4859,7 +4295,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "bac21fa1e47f",
@@ -4885,7 +4321,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "ed698f6f6015",
@@ -4911,7 +4347,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "6f7768fd3ca8",
@@ -4961,7 +4397,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "9f824c203698",
@@ -5326,7 +4762,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "9856e5ea3dae",
@@ -5385,7 +4821,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "expired": true,
@@ -5418,7 +4854,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "expired": true,
@@ -5450,7 +4886,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "e76b03b36a19",
@@ -5476,7 +4912,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -5501,7 +4937,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "781dcefbbb09",
@@ -5526,7 +4962,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "dc7e744df391",
@@ -5579,7 +5015,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     }
   ],
   "direct_links": [
@@ -6827,12 +6263,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 187,
-    "new_today": 0,
-    "high_match": 28,
-    "firms_scraped": 21,
-    "firms_failed": 11,
-    "firms_empty": 13,
+    "total_jobs": 168,
+    "new_today": 1,
+    "high_match": 15,
+    "firms_scraped": 20,
+    "firms_failed": 12,
+    "firms_empty": 9,
     "firms_total": 76
   }
 }
