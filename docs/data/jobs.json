@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-06T16:16:06.943714+00:00",
+  "last_updated": "2026-12-06T19:37:25.789869+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Citi": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "BBVA": {
       "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "count": 0,
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 6,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "error",
-      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "status": "success",
+      "count": 4,
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-06T16:16:06.943714+00:00"
+      "timestamp": "2026-12-06T19:37:25.789869+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -368,7 +368,7 @@
       "match_class": "excellent",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "ff4775764120",
@@ -648,7 +648,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-05"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "ea9911170369",
@@ -937,7 +937,7 @@
       "requirements": "Education:\nCurrent student or recent graduate (Bachelor's or Master's) in\nEngineering",
       "source": "workday",
       "first_seen": "2026-12-06",
-      "is_new": true,
+      "is_new": false,
       "match_score": 60,
       "match_reasons": [
         "Location: London",
@@ -1620,7 +1620,7 @@
       "title": "Corporate Finance Intern - January 2027 | London",
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
-      "posted_date": "Posted 14 Days Ago",
+      "posted_date": "Posted 16 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -1640,7 +1640,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-04"
+      "last_seen": "2026-12-06"
     },
     {
       "id": "8d778afd7fcd",
@@ -4452,6 +4452,32 @@
       "last_seen": "2026-12-03"
     },
     {
+      "id": "54db5f338f2f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Intern - July 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
+      "posted_date": "Posted 3 Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-06",
+      "is_new": true,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-06"
+    },
+    {
       "id": "d5681db0a3b6",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -4476,6 +4502,58 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-05"
+    },
+    {
+      "id": "8826dc5019b5",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-25",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-06"
+    },
+    {
+      "id": "8c643efbb585",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Credit Intern - December 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-22",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-06"
     },
     {
       "id": "d17d56d6485f",
@@ -4524,32 +4602,6 @@
         "Location: London",
         "Domain: banking, investment banking",
         "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-04"
-    },
-    {
-      "id": "8c643efbb585",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Credit Intern - December 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-22",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
       ],
       "match_class": "low",
       "excluded": false,
@@ -4623,32 +4675,6 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-10-28",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-02"
-    },
-    {
-      "id": "8826dc5019b5",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-25",
       "is_new": false,
       "match_score": 30,
       "match_reasons": [
@@ -6263,12 +6289,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 168,
+    "total_jobs": 169,
     "new_today": 1,
     "high_match": 15,
-    "firms_scraped": 20,
-    "firms_failed": 12,
-    "firms_empty": 9,
+    "firms_scraped": 22,
+    "firms_failed": 10,
+    "firms_empty": 11,
     "firms_total": 76
   }
 }
