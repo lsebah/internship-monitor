@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-07T20:40:13.865452+00:00",
+  "last_updated": "2026-12-08T00:55:52.252087+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Citi": {
       "status": "success",
-      "count": 6,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "count": 4,
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Wells Fargo": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Deutsche Bank": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -67,23 +67,23 @@
     },
     "Rothschild & Co": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "count": 11,
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "BBVA": {
       "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "count": 0,
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Santander": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,14 +98,14 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Julius Baer": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 6,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Invesco": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-07T20:40:13.865452+00:00"
+      "timestamp": "2026-12-08T00:55:52.252087+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -462,7 +462,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "8d8531fe1186",
@@ -523,7 +523,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "expired": false,
@@ -555,7 +555,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "expired": false,
@@ -587,7 +587,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "c8fcbc0ee543",
@@ -650,6 +650,36 @@
       "last_seen": "2026-12-05"
     },
     {
+      "id": "f287bccf8815",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s Banking Group is looking for summer analysts to join the Financing team in London. The Financing business works with our corporate and government clients to develop structure and implement financing packages to meet their capital needs. The division is comprised of over 20 different groups that provide many traditional Investment Banking experiences (managing client relationships and working with them to develop strategic and tactical financing plans), while also incorporating a heavy focus on the ever-changing markets, similar to Sales & Trading.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. The Financing summer analyst program trains and grows key players in today’s changing economic environment, and will equip them with the knowledge and training they need to help companies and governments raise capital in new and innovative ways. The 10 week summer analyst program starts in June and will kick off with a week of training. Successful summer analysts will be considered for a full time position after graduation.\nYour time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...\nYou are in your penultimate/final year of university\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nWho we think will be a great fit...\nIf you enjoy deconstructing and analyzing new situations, value and hard work creativity, and are motivated by creating a lasting impact with clients, the Citi CM analyst program is a great step in your career. A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professi",
+      "start_date": "2026-09-09",
+      "time_type": "Full time",
+      "duration": "10 week",
+      "requirements": "Your time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...",
+      "source": "workday",
+      "first_seen": "2026-09-09",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking, risk",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
+    },
+    {
       "id": "02b6c0c4f148",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -680,66 +710,6 @@
       "last_seen": "2026-12-05"
     },
     {
-      "id": "730e6d64bd24",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Chargé(e) de Marketing Design - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Charg-e--de-Marketing-Design---Janvier-2027_JR016607",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nÀ propos de Rothschild & Co Asset Management\nDivision spécialisée en gestion d’actifs du groupe Rothschild & Co, nous offrons des services personnalisés de gestion à une large clientèle d’investisseurs institutionnels, d’intermédiaires financiers et de distributeurs. Nous articulons notre développement autour d’une gamme de fonds ouverts bénéficiant de nos expertises de long terme en gestion active et de conviction ainsi qu’en gestion déléguée. Basés à Paris et présents dans 9 pays en Europe, nous gérons plus de 47 milliards d’euros et regroupons près de 196 collaborateurs. Plus d’informations sur am.eu.rothschildandco.com\nMissions\nBasé(e) à Paris et rattaché(e) au pôle Création graphique & Design au sein de l’équipe Marketing & Communication, vous contribuerez à des projets associant marketing, communication, design et événementiel.\nPositionnée au cœur du business development, l’équipe accompagne les ambitions de l’entreprise en France comme à l’international.\nCe stage de six mois vous permettra également de mener un véritable projet de bout en bout et de travailler en équipe avec des interlocuteurs variés. Une immersion concrète et responsabilisante, au service d’une marque internationale ambitieuse et d’un collectif engagé.\nVos missions vous permettront notamment de :\n·\nContribuer à des projets Marketing & Communication à 360°\nParticiper à la conception et au déploiement de campagnes, lancements de fonds, initiatives de marque et communications institutionnelles, de la formalisation du besoin à la réalisation des différents supports.\n·\n",
-      "start_date": "2026-10-23",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-23",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-03"
-    },
-    {
-      "id": "857369d486d5",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Documentation Juridique et Réglementaire - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Documentation-Juridique-et-Rglementaire---Janvier-2027_JR016588",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte :\nDans le cadre d’un stage de 6 mois, vous intégrerez l’équipe en charge de la documentation juridique et réglementaire de Rothschild & Co Martin Maurel.\nMissions :\nGestion documentaire\n:\nContribuer à la mise à jour des documents juridiques et de conformité pour différents pays\nDans le cadre des ",
-      "start_date": "2026-10-19",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-19",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "da795d0cc990",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -767,36 +737,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "53fd0a268227",
-      "bank": "Vanguard",
-      "category": "Asset Manager",
-      "title": "Investment Management Internship",
-      "location": "London, United Kingdom",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
-      "posted_date": "Posted Today",
-      "description": "About Vanguard\nVanguard is an investment company unlike any other. It was founded by Jack Bogle in the US in 1975 on a simple but revolutionary idea: that an investment company should manage its funds solely in the interests of its clients. Jack helped bring investing to the masses and we have stood for low-cost, uncomplicated investing ever since. Over the last 51 years people have come round to our way of thinking and more than 50 million investors worldwide now trust us with their money.\nJob Description\nIn this internship you will work in our Investment Management Team, at the heart of our efforts to achieve great investment outcomes for our clients. This internship will provide a tremendous learning opportunity to get close to financial markets and develop a foundational understanding of all stages of the investment process. You will have an opportunity to learn from colleagues across our Portfolio Management, Trading, Investment Risk/Research, ETF Capital Markets, Investment Stewardship and Portfolio Review Department Teams.\nApplicants must be smart, curious, and highly motivated self-starters, who demonstrate a passion for the asset management industry and Vanguard’s mission to improve outcomes for all investors. Assessment for the role will include an online psychometric test followed by a skills assessment and two rounds of interviews. The Internships will start in June 2027 and run for 10 weeks, with successful interns given the potential to apply for permanent roles in 2028. Once you have applied, the next stage of the process will begin in January 2027, at which point all applicants will receive an email with details regarding the psychometric assessment.\nAbout the opportunity\nThrough the internship you will be given the following learning and development opportunities:\nBuild an overview of the financial markets and investing.\nUnderstand how to interpret the data that forms the background to trading and portfolio management.\nLearn how to undertake investment research, with the potential to focus on strategic and macro research as well as micro credit research resulting in investment decisions.\nDevelop an understanding of the ETF market and landscape.\nExperience portfolio management and trading through interaction with the equity and/or fixed income active and passive teams.\nDevelop an understanding of our product management life-cycle.\nSoftware used throughout the working day and on ad hoc projects includes Microsoft Office (Excel, PowerPoint, V",
-      "start_date": "2026-12-07",
-      "time_type": "Full time",
-      "duration": "10 weeks",
-      "requirements": "First rate communication skills, great judgement and resilience.\nAttention to detail with strong organisational, interpersonal and relationship management skills.\nOur organisational values are Care, Inclusion, Integrity and Tenacity. The successful candidate will demonstrate these values every day.\nYou will be required to be in our London office five days per week.",
-      "source": "workday",
-      "first_seen": "2026-12-07",
-      "is_new": true,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: asset management, capital markets, risk",
-        "Start: Jan 2027",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "expired": false,
@@ -827,7 +768,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "expired": false,
@@ -858,7 +799,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "327d3f4acbbb",
@@ -947,7 +888,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "b1ffcfd1e8b5",
@@ -1031,24 +972,24 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
-      "id": "bc4a6f629d2d",
+      "id": "7b0f5b784e66",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
-      "title": "Stage Family Office - Juillet 2027",
+      "title": "Stage Business Development - Mars 2027",
       "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Family-Office---Juillet-2027_JR016698",
-      "posted_date": "Posted 20 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel, recherche un(e) stagiaire de 6 mois à partir de Juillet 2027.\nLe poste s’articule principalement autour du suivi juridique des sociétés patrimoniales et de manière secondaire, sur la fiscalité des personnes physiques.\nMissions\nLes principales missions seront les suivante",
-      "start_date": "2026-11-13",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Business-Development---Mars-2027_JR016794",
+      "posted_date": "Posted 3 Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire pour intégrer le département Business Development de la Banque Privée. Le stage est à pourvoir à partir du mois de Mars 2027 pour une durée de 6 mois.\nMissions\nAu sein du département Business Development, au cœur de la Banque Privée, vous in",
+      "start_date": "2026-12-04",
       "time_type": "Full time",
       "duration": "6 mois",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-11-13",
-      "is_new": false,
+      "first_seen": "2026-12-08",
+      "is_new": true,
       "match_score": 57,
       "match_reasons": [
         "Location: Paris",
@@ -1060,7 +1001,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "dfdd1e6c413c",
@@ -1204,7 +1145,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "98836783533b",
@@ -1233,7 +1174,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d23c22f2c608",
@@ -1262,7 +1203,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "0df08051c57b",
@@ -1320,7 +1261,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "3a506648372b",
@@ -1349,7 +1290,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "ba58a05065e4",
@@ -1378,7 +1319,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "54fe2bb80d15",
@@ -1407,7 +1348,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "3384a9189adf",
@@ -1436,7 +1377,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "794fad16fec1",
@@ -1465,7 +1406,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "85db60a405c4",
@@ -1550,7 +1491,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "c65abc301ee0",
@@ -1579,7 +1520,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "008f6ad9ee31",
@@ -1611,34 +1552,6 @@
       "last_seen": "2026-12-06"
     },
     {
-      "id": "dd407960f54e",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage – Analyste Développement Durable – Five Arrows – Mars 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage---Analyste-Dveloppement-Durable---Five-Arrows---Mars-2027_JR016142",
-      "posted_date": "Posted 21 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\n:\nRothschild & Co Five Arrows, la branche capital investissement du groupe Rothschild & Co, actuellement en fort développement, recherche un(e) stagiaire dès mars 2027. Il ou elle aura pour mission d’assister l’équipe ESG sur l’ensemble des stratégies de Five Arrows.\nLa division Five Arrows du Groupe Rothschild & Co, un des plus importants conseils financiers indépendants dans le monde avec 3.500 personnes dans 40 pays, est avec les divisions Global Advisory et Wealth & Asset Management, l’une des trois activités de la banque.\nFive Arrows déploie le capital du groupe Rothschild & Co aux côtés d’investisseurs institutionnels et privés à travers le monde.\nFort de ses 200 ans d’histoire, Rothschild & Co accompagne des entrepreneurs talentueux dans le développement à moyen terme de leurs affaires.\nDepuis sa création en 2009, le volume d’actifs gérés par Five Arrows est passé de 1,1 milliard à plus de 30 milliards d’euros aujourd’hui grâce au lancement d’une série de fonds de capital-investissement et de dette privée.\nLa plateforme propose désormais une offre complète en Europe et aux Etats-Unis. Au total, la division Five Arrows emploie plus de 200 professionnels répartis entre cinq bureaux (Londres, Paris, New York, Los Angeles et Luxembourg).\nCorporate Private Equity : Investissement majoritaire en direct dans des PME dans les secteurs de la santé, des technologies et des services :\nFive Arrows Principal Investments (FAPI) : Mid-cap en Europe de l’ouest.\nFive Arrows Capital Partners (FACP) : Mid-cap aux Etats-Unis.\nFive Arrows Growt",
-      "start_date": "2026-11-12",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-07-09",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, equity",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-03"
-    },
-    {
       "id": "8d778afd7fcd",
       "bank": "BlackRock",
       "category": "Asset Manager",
@@ -1664,7 +1577,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "4afd6bda4507",
@@ -1693,7 +1606,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "09b65cc29b0d",
@@ -1721,7 +1634,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "03a8c20baadd",
@@ -1779,7 +1692,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "9d8391b790ba",
@@ -1807,7 +1720,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "f27c1058affc",
@@ -1836,7 +1749,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "8826dc5019b5",
@@ -1881,7 +1794,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-07",
-      "is_new": true,
+      "is_new": false,
       "match_score": 50,
       "match_reasons": [
         "Location: Madrid (preferred)",
@@ -1920,7 +1833,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6452a47abd58",
@@ -1948,7 +1861,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "afd7af9c4f3d",
@@ -2087,7 +2000,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "fcb2ac675a49",
@@ -2115,7 +2028,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "62891f0f8d5d",
@@ -2143,7 +2056,35 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "6e7fcb797d90",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Centre d'Excellence CRM - Février 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Centre-d-Excellence-CRM---Fvrier-2027_JR016761",
+      "posted_date": "Posted 10 Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions :\nCompréhension du besoin & cadrage méthodologique\n–\nComprendre les processus métier liés aux documents à générer\n–\nProposer une méthodologie de configuration de documents complexes : structuration des modèles, gestion des variantes et logique de pré-remplissage\nConfiguration complexe des documen",
+      "start_date": "2026-11-27",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-02",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: wealth management, asset management, advisory",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
     },
     {
       "id": "64bddb75001a",
@@ -2152,7 +2093,7 @@
       "title": "Stage Compensation & Benefits - Janvier/ Février 2027",
       "location": "Paris",
       "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Compensation---Benefits---Janvier--Fvrier-2027_JR016723",
-      "posted_date": "Posted 13 Days Ago",
+      "posted_date": "Posted 17 Days Ago",
       "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nAu sein de la direction des Ressources Humaines France, vous serez impliqué(e) sur des missions diverses en lien avec les rémunérations et le reporting social. Sous la responsabilité du Responsable Compensation & Benefits, vous interviendrez notamment sur les sujets suivants :\n1/ Reporting social :\nAssist",
       "start_date": "2026-11-20",
       "time_type": "Full time",
@@ -2171,7 +2112,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "640d21f7566f",
@@ -2200,24 +2141,24 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-08"
     },
     {
-      "id": "6e7fcb797d90",
+      "id": "e77d0aba07dc",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
-      "title": "Stage Centre d'Excellence CRM - Février 2027",
+      "title": "Stage Comptabilité Fiscale - Mars 2027",
       "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Centre-d-Excellence-CRM---Fvrier-2027_JR016761",
-      "posted_date": "Posted 6 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions :\nCompréhension du besoin & cadrage méthodologique\n–\nComprendre les processus métier liés aux documents à générer\n–\nProposer une méthodologie de configuration de documents complexes : structuration des modèles, gestion des variantes et logique de pré-remplissage\nConfiguration complexe des documen",
-      "start_date": "2026-11-27",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Comptabilit-Fiscale---Mars-2027_JR016795",
+      "posted_date": "Posted Today",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions\nRattaché(e) au Pôle fiscalité de la Direction Comptable, vous interviendrez sur des sujets variés mêlant fiscalité, comptabilité et reporting groupe, notamment :\nParticipation au calcul des impôts sur les sociétés et préparation des provisions ;\nContribution à l’ élaboration des déclarations annu",
+      "start_date": "2026-12-07",
       "time_type": "Full time",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-12-02",
-      "is_new": false,
+      "first_seen": "2026-12-08",
+      "is_new": true,
       "match_score": 47,
       "match_reasons": [
         "Location: Paris",
@@ -2228,7 +2169,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "1d446ccf62cd",
@@ -2284,7 +2225,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "8973da24c4b9",
@@ -2311,7 +2252,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "0557df9d2873",
@@ -2339,7 +2280,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e075559b8c63",
@@ -2423,7 +2364,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "df964aa5f672",
@@ -2451,7 +2392,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a1d96770e86f",
@@ -2479,7 +2420,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "dac2b0f4acaa",
@@ -2562,7 +2503,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "50d4b188d0a3",
@@ -2589,7 +2530,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "92f20208170d",
@@ -2616,7 +2557,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "ae90a6b845a0",
@@ -2643,7 +2584,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a0c360ede3da",
@@ -2670,7 +2611,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d3c155e49b5d",
@@ -2698,7 +2639,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "0a0f022350d9",
@@ -2810,34 +2751,6 @@
       "last_seen": "2026-11-25"
     },
     {
-      "id": "d45fee0fa7eb",
-      "bank": "Bank of America",
-      "category": "Investment Bank",
-      "title": "Global Markets Sales and Trading 2027 Off-Cycle Analyst - Paris",
-      "location": "Paris France",
-      "url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14724-Global-Markets-Sales-and-Trading-2027-Off-Cycle-Analyst-Paris/en-GB",
-      "posted_date": "",
-      "description": "Global Markets, Sales and Trading Off-cycle Analyst Paris, France About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delive",
-      "start_date": "",
-      "time_type": "Off-cycle internship",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-11-23",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Domain: trading, sales",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-23"
-    },
-    {
       "id": "e61171cbfd9e",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -2862,7 +2775,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "8ea868119967",
@@ -2889,7 +2802,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "966aeee2595b",
@@ -2916,7 +2829,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e8557452bff2",
@@ -2943,7 +2856,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "977c5832be3c",
@@ -2970,7 +2883,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "b20221207e5a",
@@ -3054,6 +2967,60 @@
       "last_seen": "2026-11-25"
     },
     {
+      "id": "730e6d64bd24",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Chargé(e) de Marketing Design - Janvier 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Charg-e--de-Marketing-Design---Janvier-2027_JR016607",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "JR016607",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-23",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Start: Jan 2027"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "857369d486d5",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Documentation Juridique et Réglementaire - Janvier 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Documentation-Juridique-et-Rglementaire---Janvier-2027_JR016588",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "JR016588",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-19",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Start: Jan 2027"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
+    },
+    {
       "id": "c957536bb31b",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -3078,7 +3045,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "1efc02f5e51e",
@@ -3105,7 +3072,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "213f6ed513af",
@@ -3132,7 +3099,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-03"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "395d0c3feb58",
@@ -3380,34 +3347,6 @@
       "last_seen": "2026-11-27"
     },
     {
-      "id": "f8288634244e",
-      "bank": "Bank of America",
-      "category": "Investment Bank",
-      "title": "Global Markets Quantitative Strategies Data Group 2027 Off-cycle Associate - Paris",
-      "location": "Paris France",
-      "url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14759-Global-Markets-Quantitative-Strategies-Data-Group-2027-Off-cycle-Associate-Paris/en-GB",
-      "posted_date": "",
-      "description": "Quantitative Finance, Off-Cycle Associate Paris, France About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering for o",
-      "start_date": "",
-      "time_type": "Off-cycle internship",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-11-23",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Domain: finance",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-23"
-    },
-    {
       "id": "985927d66b60",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -3432,7 +3371,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "0f2266177bf6",
@@ -3513,7 +3452,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "03c12d616be0",
@@ -3783,7 +3722,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "b6c923984536",
@@ -3810,7 +3749,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "eaec3716841c",
@@ -3838,7 +3777,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "d3aaf8beb0de",
@@ -3866,7 +3805,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "5a6ba218b535",
@@ -3893,7 +3832,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "7ace1a02f5ce",
@@ -3947,7 +3886,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "00bb36974f42",
@@ -3997,33 +3936,6 @@
         "Location: Madrid (preferred)",
         "Domain: banking, investment banking",
         "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-07"
-    },
-    {
-      "id": "f287bccf8815",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "26993182",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-09",
-      "is_new": false,
-      "match_score": 33,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking"
       ],
       "match_class": "low",
       "excluded": false,
@@ -4291,7 +4203,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "a92510c0711e",
@@ -4318,7 +4230,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "61a8875c151c",
@@ -4344,7 +4256,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "bac21fa1e47f",
@@ -4370,7 +4282,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "ed698f6f6015",
@@ -4396,7 +4308,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6f7768fd3ca8",
@@ -4446,7 +4358,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "9f824c203698",
@@ -4473,6 +4385,58 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-03"
+    },
+    {
+      "id": "bc4a6f629d2d",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Family Office - Juillet 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Family-Office---Juillet-2027_JR016698",
+      "posted_date": "Posted 24 Days Ago",
+      "description": "JR016698",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-11-13",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
+    },
+    {
+      "id": "dd407960f54e",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage – Analyste Développement Durable – Five Arrows – Mars 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage---Analyste-Dveloppement-Durable---Five-Arrows---Mars-2027_JR016142",
+      "posted_date": "Posted 25 Days Ago",
+      "description": "JR016142",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-07-09",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
     },
     {
       "id": "6e43de78ff49",
@@ -4761,6 +4725,32 @@
       "last_seen": "2026-12-02"
     },
     {
+      "id": "53fd0a268227",
+      "bank": "Vanguard",
+      "category": "Asset Manager",
+      "title": "Investment Management Internship",
+      "location": "London, United Kingdom",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
+      "posted_date": "Posted Today",
+      "description": "184496",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-07",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-08"
+    },
+    {
       "id": "baffd71bede1",
       "bank": "Schroders",
       "category": "Asset Manager",
@@ -4784,7 +4774,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "9856e5ea3dae",
@@ -4843,7 +4833,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "expired": true,
@@ -4876,7 +4866,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "expired": true,
@@ -4908,7 +4898,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e76b03b36a19",
@@ -4934,7 +4924,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -4959,7 +4949,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "781dcefbbb09",
@@ -4984,7 +4974,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     },
     {
       "id": "dc7e744df391",
@@ -5037,7 +5027,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-08"
     }
   ],
   "direct_links": [
@@ -6287,10 +6277,10 @@
   "stats": {
     "total_jobs": 169,
     "new_today": 2,
-    "high_match": 13,
-    "firms_scraped": 31,
-    "firms_failed": 1,
-    "firms_empty": 18,
+    "high_match": 12,
+    "firms_scraped": 26,
+    "firms_failed": 6,
+    "firms_empty": 14,
     "firms_total": 76
   }
 }
