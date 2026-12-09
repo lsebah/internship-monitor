@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-08T22:44:12.625090+00:00",
+  "last_updated": "2026-12-09T01:38:40.716535+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 13,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Citi": {
-      "status": "success",
-      "count": 3,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
-    },
-    "Deutsche Bank": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
+    },
+    "Deutsche Bank": {
+      "status": "error",
+      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -132,22 +132,22 @@
     },
     "Schroders": {
       "status": "success",
-      "count": 6,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "count": 3,
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Invesco": {
-      "status": "error",
-      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,18 +206,18 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "success",
-      "count": 8,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-08T22:44:12.625090+00:00"
+      "timestamp": "2026-12-09T01:38:40.716535+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -462,7 +462,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "f2e6156ac46f",
@@ -553,7 +553,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "expired": false,
@@ -585,7 +585,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "expired": false,
@@ -617,7 +617,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "c8fcbc0ee543",
@@ -942,7 +942,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "expired": false,
@@ -973,7 +973,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "expired": false,
@@ -1004,7 +1004,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "327d3f4acbbb",
@@ -1094,7 +1094,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "220cf4f2ad8b",
@@ -1269,7 +1269,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "b1ffcfd1e8b5",
@@ -1353,7 +1353,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "7b0f5b784e66",
@@ -1583,7 +1583,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "98836783533b",
@@ -1612,7 +1612,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "d23c22f2c608",
@@ -1641,7 +1641,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "0df08051c57b",
@@ -1699,7 +1699,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "3a506648372b",
@@ -1728,7 +1728,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "ba58a05065e4",
@@ -1757,7 +1757,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "54fe2bb80d15",
@@ -1786,7 +1786,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "3384a9189adf",
@@ -1815,7 +1815,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "794fad16fec1",
@@ -1844,65 +1844,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
-      "id": "85db60a405c4",
-      "bank": "Goldman Sachs",
-      "category": "Investment Bank",
-      "title": "2027 | EMEA | Paris | Investment Banking, Classic | Seasonal/Off Cycle Internship, Jan - March",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/170844",
-      "posted_date": "2026-08-15",
-      "description": " ",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-05-26",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-24"
-    },
-    {
-      "id": "0b8f93ece3e5",
-      "bank": "Goldman Sachs",
-      "category": "Investment Bank",
-      "title": "2027 | EMEA | Paris | Investment Banking, Classic | Seasonal/Off Cycle Internship, April - June",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/170843",
-      "posted_date": "2026-08-15",
-      "description": " ",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-05-26",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-24"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "de3e838c9593",
@@ -1929,7 +1871,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "c65abc301ee0",
@@ -2015,7 +1957,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "09b65cc29b0d",
@@ -2043,7 +1985,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "03a8c20baadd",
@@ -2101,7 +2043,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "9d8391b790ba",
@@ -2129,7 +2071,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "f27c1058affc",
@@ -2158,7 +2100,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "599126b42145",
@@ -2186,7 +2128,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "8826dc5019b5",
@@ -2326,7 +2268,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "6452a47abd58",
@@ -2354,7 +2296,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "4ddccad034f9",
@@ -2493,7 +2435,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "fcb2ac675a49",
@@ -2521,7 +2463,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "62891f0f8d5d",
@@ -2549,7 +2491,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "6e7fcb797d90",
@@ -2744,7 +2686,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "8973da24c4b9",
@@ -2771,7 +2713,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "0557df9d2873",
@@ -2799,7 +2741,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "e075559b8c63",
@@ -2883,7 +2825,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "df964aa5f672",
@@ -2911,7 +2853,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "a1d96770e86f",
@@ -2939,7 +2881,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "03683a24257b",
@@ -3050,7 +2992,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "50d4b188d0a3",
@@ -3077,7 +3019,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "92f20208170d",
@@ -3104,7 +3046,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "ae90a6b845a0",
@@ -3131,7 +3073,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "a0c360ede3da",
@@ -3158,7 +3100,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "9f9a06b3ba40",
@@ -3185,7 +3127,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "d3c155e49b5d",
@@ -3213,7 +3155,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "ff29e8b1e874",
@@ -3294,7 +3236,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "8ea868119967",
@@ -3321,7 +3263,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "966aeee2595b",
@@ -3348,7 +3290,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "e8557452bff2",
@@ -3375,7 +3317,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "977c5832be3c",
@@ -3402,7 +3344,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "1f914dc546c9",
@@ -3835,7 +3777,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "0f2266177bf6",
@@ -3916,7 +3858,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "19e298b8bc57",
@@ -4078,7 +4020,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "b6c923984536",
@@ -4105,7 +4047,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "eaec3716841c",
@@ -4133,7 +4075,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "d3aaf8beb0de",
@@ -4161,7 +4103,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "5a6ba218b535",
@@ -4188,7 +4130,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "7ace1a02f5ce",
@@ -4613,7 +4555,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "a92510c0711e",
@@ -4640,7 +4582,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "61a8875c151c",
@@ -4666,7 +4608,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "bac21fa1e47f",
@@ -4692,7 +4634,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "ed698f6f6015",
@@ -4718,7 +4660,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "6f7768fd3ca8",
@@ -4794,7 +4736,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "bc4a6f629d2d",
@@ -5010,7 +4952,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "expired": true,
@@ -5043,7 +4985,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "expired": true,
@@ -5075,7 +5017,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "e76b03b36a19",
@@ -5126,7 +5068,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "781dcefbbb09",
@@ -5151,7 +5093,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     {
       "id": "f6b7c3feca7f",
@@ -6427,12 +6369,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 173,
+    "total_jobs": 171,
     "new_today": 0,
     "high_match": 14,
-    "firms_scraped": 22,
-    "firms_failed": 10,
-    "firms_empty": 11,
+    "firms_scraped": 21,
+    "firms_failed": 11,
+    "firms_empty": 12,
     "firms_total": 76
   }
 }
