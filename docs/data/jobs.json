@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-10T01:54:02.930128+00:00",
+  "last_updated": "2026-12-10T06:04:00.135267+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Citi": {
       "status": "success",
-      "count": 7,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "count": 0,
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
-    },
-    "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
+    },
+    "State Street": {
+      "status": "error",
+      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "success",
-      "count": 8,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-10T01:54:02.930128+00:00"
+      "timestamp": "2026-12-10T06:04:00.135267+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -795,35 +795,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-08"
-    },
-    {
-      "id": "53fd0a268227",
-      "bank": "Vanguard",
-      "category": "Asset Manager",
-      "title": "Investment Management Internship",
-      "location": "London, United Kingdom",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
-      "posted_date": "Posted 2 Days Ago",
-      "description": "About Vanguard\nVanguard is an investment company unlike any other. It was founded by Jack Bogle in the US in 1975 on a simple but revolutionary idea: that an investment company should manage its funds solely in the interests of its clients. Jack helped bring investing to the masses and we have stood for low-cost, uncomplicated investing ever since. Over the last 51 years people have come round to our way of thinking and more than 50 million investors worldwide now trust us with their money.\nJob Description\nIn this internship you will work in our Investment Management Team, at the heart of our efforts to achieve great investment outcomes for our clients. This internship will provide a tremendous learning opportunity to get close to financial markets and develop a foundational understanding of all stages of the investment process. You will have an opportunity to learn from colleagues across our Portfolio Management, Trading, Investment Risk/Research, ETF Capital Markets, Investment Stewardship and Portfolio Review Department Teams.\nApplicants must be smart, curious, and highly motivated self-starters, who demonstrate a passion for the asset management industry and Vanguard’s mission to improve outcomes for all investors. Assessment for the role will include an online psychometric test followed by a skills assessment and two rounds of interviews. The Internships will start in June 2027 and run for 10 weeks, with successful interns given the potential to apply for permanent roles in 2028. Once you have applied, the next stage of the process will begin in January 2027, at which point all applicants will receive an email with details regarding the psychometric assessment.\nAbout the opportunity\nThrough the internship you will be given the following learning and development opportunities:\nBuild an overview of the financial markets and investing.\nUnderstand how to interpret the data that forms the background to trading and portfolio management.\nLearn how to undertake investment research, with the potential to focus on strategic and macro research as well as micro credit research resulting in investment decisions.\nDevelop an understanding of the ETF market and landscape.\nExperience portfolio management and trading through interaction with the equity and/or fixed income active and passive teams.\nDevelop an understanding of our product management life-cycle.\nSoftware used throughout the working day and on ad hoc projects includes Microsoft Office (Excel, PowerPoint, V",
-      "start_date": "2026-12-07",
-      "time_type": "Full time",
-      "duration": "10 weeks",
-      "requirements": "First rate communication skills, great judgement and resilience.\nAttention to detail with strong organisational, interpersonal and relationship management skills.\nOur organisational values are Care, Inclusion, Integrity and Tenacity. The successful candidate will demonstrate these values every day.\nYou will be required to be in our London office five days per week.",
-      "source": "workday",
-      "first_seen": "2026-12-07",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: asset management, capital markets, risk",
-        "Start: Jan 2027",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-10"
     },
     {
       "id": "cddb50970453",
@@ -2072,6 +2043,34 @@
       "last_seen": "2026-12-10"
     },
     {
+      "id": "c3aa4e0d0010",
+      "bank": "Lombard Odier",
+      "category": "Private Bank",
+      "title": "AI Innovation Intern (Private Banking) - 6 months",
+      "location": "Madrid",
+      "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
+      "posted_date": "Posted 2 Days Ago",
+      "description": "R0007842 | Interns",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-07",
+      "is_new": false,
+      "match_score": 50,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Domain: banking, private banking",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-10"
+    },
+    {
       "id": "8826dc5019b5",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -2148,34 +2147,6 @@
         "Location: Paris",
         "Type: Internship/Stage",
         "Domain: finance, fund, audit",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
-      "id": "c3aa4e0d0010",
-      "bank": "Lombard Odier",
-      "category": "Private Bank",
-      "title": "AI Innovation Intern (Private Banking) - 6 months",
-      "location": "Madrid",
-      "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
-      "posted_date": "Posted Yesterday",
-      "description": "R0007842 | Interns",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-07",
-      "is_new": false,
-      "match_score": 50,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
-        "Domain: banking, private banking",
         "Duration: 6-month / off-cycle"
       ],
       "match_class": "moderate",
@@ -4494,6 +4465,32 @@
       "last_seen": "2026-12-10"
     },
     {
+      "id": "53fd0a268227",
+      "bank": "Vanguard",
+      "category": "Asset Manager",
+      "title": "Investment Management Internship",
+      "location": "London, United Kingdom",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
+      "posted_date": "Posted 2 Days Ago",
+      "description": "184496",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-07",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-10"
+    },
+    {
       "id": "bc4a6f629d2d",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -6127,8 +6124,8 @@
     "total_jobs": 162,
     "new_today": 0,
     "high_match": 13,
-    "firms_scraped": 22,
-    "firms_failed": 10,
+    "firms_scraped": 20,
+    "firms_failed": 12,
     "firms_empty": 10,
     "firms_total": 76
   }
