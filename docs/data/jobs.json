@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-11T04:56:49.357940+00:00",
+  "last_updated": "2026-12-11T07:54:36.012228+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "status": "success",
+      "count": 5,
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 9,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Santander": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "error",
-      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-11T04:56:49.357940+00:00"
+      "timestamp": "2026-12-11T07:54:36.012228+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -368,7 +368,7 @@
       "match_class": "excellent",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "ff4775764120",
@@ -586,7 +586,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "1da43e788089",
@@ -619,36 +619,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "ea9911170369",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking---Financial-Institution-Group--FIG---Summer-Analyst--London--United-Kingdom-2027_26998415",
-      "posted_date": "Posted 22 Days Ago",
-      "description": "You're the brains behind our work:\nYou’re ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility and career growth is not a question of if, but when.\nCiti is looking for summer analysts to join the Investment Banking Financial Institutions Group (FIG) team in London. The Investment Banking group advises corporate clients who want to raise funds in capital markets and who need strategic support in financial transactions. Initiatives you may be working on with clients include mergers, acquisitions, divestitures, financial restructurings, underwriting and distributing equity, debt and derivative securities. If none of these terms make sense right now, that’s ok! Our internship is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed:\nWe’re committed to teaching you the ropes. The 10-week summer analyst program starts in June 2027 and begins with a one-week training program in London. After which you’ll be assigned to the UK, Europe & MEA FIG team, where you’ll focus on financial analysis and business development. Successful summer analysts will be considered for a full-time position after graduation.\nYour time here will look something like this:\nCollect and analyse company information to assist transactions, including conducting industry research, revising and organizing financial data.\nAnalyse financial data and develop financial models including company valuations, discounted cash flow analysis, financing and comparative analyses.\nCreate and finalize new business development presentations.\nCoordinate tasks with internal and external working teams.\nPrepare required internal documentation e.g. control and compliance regulations.\nWe want to hear from you if:\nYou are in your penultimate/final year of university.\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nYou have an interest in business.\nYou are fluent in a 2nd language (this is desirable but not essential).\nWho we think will be a great fit:\nWe’re looking for motivated individu",
-      "start_date": "2026-11-17",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Your time here will look something like this:\nCollect and analyse company information to assist transactions, including conducting industry research, revising and organizing financial data.\nAnalyse financial data and develop financial models including company valuations, discounted cash flow analysis, financing and comparative analyses.\nCreate and finalize new business development presentations.\nCoordinate tasks with internal and external working teams.\nPrepare required internal documentation e.g. control and compliance regulations.",
-      "source": "workday",
-      "first_seen": "2026-12-05",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking, capital markets",
-        "Level: Undergraduate",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-10"
-    },
-    {
       "id": "02b6c0c4f148",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -676,7 +646,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "f287bccf8815",
@@ -824,6 +794,35 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-08"
+    },
+    {
+      "id": "53fd0a268227",
+      "bank": "Vanguard",
+      "category": "Asset Manager",
+      "title": "Investment Management Internship",
+      "location": "London, United Kingdom",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
+      "posted_date": "Posted 3 Days Ago",
+      "description": "About Vanguard\nVanguard is an investment company unlike any other. It was founded by Jack Bogle in the US in 1975 on a simple but revolutionary idea: that an investment company should manage its funds solely in the interests of its clients. Jack helped bring investing to the masses and we have stood for low-cost, uncomplicated investing ever since. Over the last 51 years people have come round to our way of thinking and more than 50 million investors worldwide now trust us with their money.\nJob Description\nIn this internship you will work in our Investment Management Team, at the heart of our efforts to achieve great investment outcomes for our clients. This internship will provide a tremendous learning opportunity to get close to financial markets and develop a foundational understanding of all stages of the investment process. You will have an opportunity to learn from colleagues across our Portfolio Management, Trading, Investment Risk/Research, ETF Capital Markets, Investment Stewardship and Portfolio Review Department Teams.\nApplicants must be smart, curious, and highly motivated self-starters, who demonstrate a passion for the asset management industry and Vanguard’s mission to improve outcomes for all investors. Assessment for the role will include an online psychometric test followed by a skills assessment and two rounds of interviews. The Internships will start in June 2027 and run for 10 weeks, with successful interns given the potential to apply for permanent roles in 2028. Once you have applied, the next stage of the process will begin in January 2027, at which point all applicants will receive an email with details regarding the psychometric assessment.\nAbout the opportunity\nThrough the internship you will be given the following learning and development opportunities:\nBuild an overview of the financial markets and investing.\nUnderstand how to interpret the data that forms the background to trading and portfolio management.\nLearn how to undertake investment research, with the potential to focus on strategic and macro research as well as micro credit research resulting in investment decisions.\nDevelop an understanding of the ETF market and landscape.\nExperience portfolio management and trading through interaction with the equity and/or fixed income active and passive teams.\nDevelop an understanding of our product management life-cycle.\nSoftware used throughout the working day and on ad hoc projects includes Microsoft Office (Excel, PowerPoint, V",
+      "start_date": "2026-12-07",
+      "time_type": "Full time",
+      "duration": "10 weeks",
+      "requirements": "First rate communication skills, great judgement and resilience.\nAttention to detail with strong organisational, interpersonal and relationship management skills.\nOur organisational values are Care, Inclusion, Integrity and Tenacity. The successful candidate will demonstrate these values every day.\nYou will be required to be in our London office five days per week.",
+      "source": "workday",
+      "first_seen": "2026-12-07",
+      "is_new": false,
+      "match_score": 63,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: asset management, capital markets, risk",
+        "Start: Jan 2027",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-11"
     },
     {
       "id": "8fe9f7cb19f1",
@@ -2020,7 +2019,7 @@
       "title": "AI Innovation Intern (Private Banking) - 6 months",
       "location": "Madrid",
       "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
-      "posted_date": "Posted 2 Days Ago",
+      "posted_date": "Posted 3 Days Ago",
       "description": "R0007842 | Interns",
       "start_date": "",
       "time_type": "",
@@ -2039,7 +2038,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-11"
     },
     {
       "id": "8826dc5019b5",
@@ -2760,6 +2759,34 @@
         "Type: Internship/Stage",
         "Domain: finance",
         "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-11"
+    },
+    {
+      "id": "ea9911170369",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking---Financial-Institution-Group--FIG---Summer-Analyst--London--United-Kingdom-2027_26998415",
+      "posted_date": "Posted 23 Days Ago",
+      "description": "26998415",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-05",
+      "is_new": false,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking",
+        "Track privilégié: Corporate / Banking"
       ],
       "match_class": "low",
       "excluded": false,
@@ -3990,6 +4017,33 @@
       "last_seen": "2026-12-03"
     },
     {
+      "id": "f6b7c3feca7f",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Functions - Internal Audit, Summer Analyst - London, 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Functions---Internal-Audit--Summer-Analyst---London--2027_261002816",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "261002816",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-21",
+      "is_new": false,
+      "match_score": 33,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: audit"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-11"
+    },
+    {
       "id": "eb0c234cb948",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -4485,32 +4539,6 @@
       "last_seen": "2026-12-07"
     },
     {
-      "id": "53fd0a268227",
-      "bank": "Vanguard",
-      "category": "Asset Manager",
-      "title": "Investment Management Internship",
-      "location": "London, United Kingdom",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
-      "posted_date": "Posted 3 Days Ago",
-      "description": "184496",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-07",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-11"
-    },
-    {
       "id": "dc7e744df391",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -4788,34 +4816,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-11"
-    },
-    {
-      "id": "f6b7c3feca7f",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Functions - Internal Audit, Summer Analyst - London, 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Functions---Internal-Audit--Summer-Analyst---London--2027_261002816",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when. Citi’s Internal Audit Group is looking for Summer Analysts to join the team in London. Citi's Internal Audit division provides independent assessments of the company's governance, risk management and internal control environment for key stakeholders including the Board of Directors, senior management and Citi’s numerous regulators globally. Internal Audit is a change agent within Citi aimed to enhance the control culture of Citi worldwide and thereby support senior management decision making around the globe.\nWe provide you with the knowledge and skills you need to succeed.\nCiti’s Internal Audit Summer Analyst Program is a 10-week internship opportunity in London. This Program will provide development-focused opportunities coupled with structured classroom training, mentoring and individual development. As an Internal Audit Summer Analyst, you will face off into one of Citi’s core businesses or global functions to ensure that a sound control framework and environment is in place globally through the delivery of independent and timely assurance.\nYour time here will look something like this...\nThe Internal Audit Summer Analyst program begins in June with a 3-day training program, providing Summer Analysts with an overview of Citi and an introduction to Citi’s Internal Audit Organization. The Summer Program will provide Summer Analysts with Senior and Junior Mentors, networking opportunities and Senior Speaker Events where Citi’s senior IA professionals will host discussions and answer questions about their careers and IA functions. Most opportunities will require and enable cross-functional exposure, giving candidates a well-rounded experience at Citi. The Summer Analysts will receive real-world work and will be expected to add value to their teams during the 10 weeks. In addition to their daily work, the Summer Analysts will also have the opportunity to network with other Citi interns, current program participants, and other IA professionals. The program concludes with the Summer Ana",
-      "start_date": "2026-10-21",
-      "time_type": "Full time",
-      "duration": "10 weeks",
-      "requirements": "Your time here will look something like this...\nWe want to hear from you if...\nQualifications:\nGraduating in summer 2027 and on track for a 2.1 or equivalent.\nWho we think will be a great fit...",
-      "source": "workday",
-      "first_seen": "2026-10-21",
-      "is_new": false,
-      "match_score": 7,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: risk, audit",
-        "⚠ Niveau requis: diplôme complété / Master"
-      ],
-      "match_class": "minimal",
-      "excluded": false,
-      "level_mismatch": true,
-      "last_seen": "2026-12-10"
     }
   ],
   "direct_links": [
@@ -6065,10 +6065,10 @@
   "stats": {
     "total_jobs": 160,
     "new_today": 0,
-    "high_match": 13,
-    "firms_scraped": 19,
-    "firms_failed": 13,
-    "firms_empty": 9,
+    "high_match": 12,
+    "firms_scraped": 21,
+    "firms_failed": 11,
+    "firms_empty": 10,
     "firms_total": 76
   }
 }
