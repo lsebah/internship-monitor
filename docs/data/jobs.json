@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-12T04:42:31.078798+00:00",
+  "last_updated": "2026-12-12T08:00:30.715655+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "error",
-      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -225,13 +225,13 @@
     },
     "Ardian": {
       "status": "success",
-      "count": 4,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "count": 3,
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-12T04:42:31.078798+00:00"
+      "timestamp": "2026-12-12T08:00:30.715655+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -679,6 +679,36 @@
       "last_seen": "2026-12-10"
     },
     {
+      "id": "54db5f338f2f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Intern - July 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
+      "posted_date": "Posted 9 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking a motivated legal intern with a strong interest in the funds sector to join our in-house team based in Mayfair, London. This is a full-time, six-month internship running from July 2027 to December 2027.\nThe successful candidate will be:\nA law student in the process of qualifying in France or England, or already qualified.\nIn possession of a strong academic record and excellent proficiency in English.\nExperienced through at least one previous internship in an in-house legal team or private practice.\nInterested in private equity, venture capital, or funds-related work.\nHighly motivated, with strong analytical skills and the ability to lean quickly, work both independently and collaboratively in a fast-paced environment.\nThis role offers a unique opportunity to gain hands-on experience in a leading private investment house, working closely with experienced legal professionals on a variety of matters across the funds space.\nJob Responsibilities:\nProviding legal support on the creation, structuring and management of funds (including Delaware and/or UK limited Partnerships and Luxembourg structures),\nParticipating in the preparation and drafting of relevant fund documentation,\nParticipating in negotiations with external investors and se",
+      "start_date": "2026-12-03",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "source": "workday",
+      "first_seen": "2026-12-06",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Languages: English",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-12"
+    },
+    {
       "id": "0a0f022350d9",
       "bank": "Blackstone",
       "category": "Private Equity",
@@ -1005,6 +1035,35 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-08"
+    },
+    {
+      "id": "220cf4f2ad8b",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries Data Science Intern - March 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
+      "posted_date": "Posted 17 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nJoining the Secondaries & Primaries team at Ardian, the Data Science Intern will leverage analytical skills to support investment strategies and decision-making processes. This role involves working closely with both the investment team and the IT department, applying data science methodologies to optimize investment models, analyse market trends, and enhance data-driven insights for the Secondaries and Primaries markets.\nThis internship offers a unique opportunity to immerse yourself in the fast-paced world of private equity, specifically within the innovative Secondaries and Primaries market. You will gain hands-on experience in applying data science and artificial intelligence techniques to real-world financial problems, contributing directly to the team's success.\nStrong performers may receive offers for full-time roles upon completion of their internship.\nJob Responsibilities:\nCollaborate with the investment team to develop and refine data-driven models for investment analysis and portfolio management.\nConduct statistical analysis and predictive modelling to identify market opportunities and risks within the Secondaries and Primaries domains.\nSupport the maintenance and improvement of internal databases, ensuring data accuracy and integrity",
+      "start_date": "2026-11-25",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Highly motivated with the ability to work autonomously and in a team environment.\nExcellent communication skills with the ability to present complex technical concepts in a clear and concise manner.\nExperience in developing AI tools is advantageous\nEducation and Experience:\nAt least 2nd year student, pursuing a degree in Data Science, Statistics, Mathematics, Operations Research, or related field.\nPrevious internship or project experience in data science or a related field.",
+      "source": "workday",
+      "first_seen": "2026-11-25",
+      "is_new": false,
+      "match_score": 60,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, risk, equity",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-12"
     },
     {
       "id": "03c12d616be0",
@@ -2425,33 +2484,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-10"
-    },
-    {
-      "id": "d17d56d6485f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nAs part of the Ardian Secondaries & Primaries team, you will act as a support to the investment team for all IT topics and database management. In particular, you will be in charge of managing all aspects of an IT project (drafting the expression of needs, specifications, tests and delivery recipes, user support) as part of the upgrade of existing modules or the development of new ones.\nJob Responsibilities:\nProject management on the development of IT tools in response to the functional needs of the Secondaries & Primaries team\nDaily interaction with the DSI team to monitor ongoing projects and regular reports to the Secondaries & Primaries team\nReceipt of deliveries and acceptance testing\nConsistency testing and cleaning of the information present in the different databases\nSpecialised business and technical knowledge:\nRigorous and organized\nProblem-solving skills\nA Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:\nGraduate of an Engineering School or Business School, with a focus on information ",
-      "start_date": "2026-09-22",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "A Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:",
-      "source": "workday",
-      "first_seen": "2026-05-13",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
     },
     {
       "id": "1d446ccf62cd",
@@ -4214,32 +4246,6 @@
       "last_seen": "2026-12-12"
     },
     {
-      "id": "220cf4f2ad8b",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries Data Science Intern - March 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
-      "posted_date": "Posted 16 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-25",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
       "id": "916bb5fe0aa0",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -4370,6 +4376,32 @@
       "last_seen": "2026-12-07"
     },
     {
+      "id": "d17d56d6485f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-05-13",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-12"
+    },
+    {
       "id": "dc7e744df391",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -4463,32 +4495,6 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-07",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
-      "id": "54db5f338f2f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Legal Intern - July 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
-      "posted_date": "Posted 8 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-06",
       "is_new": false,
       "match_score": 30,
       "match_reasons": [
@@ -5974,10 +5980,10 @@
   "stats": {
     "total_jobs": 157,
     "new_today": 0,
-    "high_match": 11,
-    "firms_scraped": 18,
-    "firms_failed": 14,
-    "firms_empty": 8,
+    "high_match": 12,
+    "firms_scraped": 23,
+    "firms_failed": 9,
+    "firms_empty": 14,
     "firms_total": 76
   }
 }
