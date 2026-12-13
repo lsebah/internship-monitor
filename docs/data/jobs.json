@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-13T06:12:38.432126+00:00",
+  "last_updated": "2026-12-13T22:44:06.343443+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 11,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Citi": {
-      "status": "success",
-      "count": 2,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Wells Fargo": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,14 +98,14 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,40 +114,40 @@
     "BlackRock": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Amundi": {
       "status": "link_only",
       "count": 0
     },
     "Schroders": {
-      "status": "error",
-      "error": "ScrapeError: Oracle HCM Schroders unreachable: HTTP 503",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "success",
+      "count": 2,
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,30 +208,30 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "error",
-      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "status": "success",
+      "count": 5,
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T06:12:38.432126+00:00"
+      "timestamp": "2026-12-13T22:44:06.343443+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -588,6 +588,36 @@
       "last_seen": "2026-12-08"
     },
     {
+      "id": "54db5f338f2f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Intern - July 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
+      "posted_date": "Posted 10 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking a motivated legal intern with a strong interest in the funds sector to join our in-house team based in Mayfair, London. This is a full-time, six-month internship running from July 2027 to December 2027.\nThe successful candidate will be:\nA law student in the process of qualifying in France or England, or already qualified.\nIn possession of a strong academic record and excellent proficiency in English.\nExperienced through at least one previous internship in an in-house legal team or private practice.\nInterested in private equity, venture capital, or funds-related work.\nHighly motivated, with strong analytical skills and the ability to lean quickly, work both independently and collaboratively in a fast-paced environment.\nThis role offers a unique opportunity to gain hands-on experience in a leading private investment house, working closely with experienced legal professionals on a variety of matters across the funds space.\nJob Responsibilities:\nProviding legal support on the creation, structuring and management of funds (including Delaware and/or UK limited Partnerships and Luxembourg structures),\nParticipating in the preparation and drafting of relevant fund documentation,\nParticipating in negotiations with external investors and se",
+      "start_date": "2026-12-03",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "source": "workday",
+      "first_seen": "2026-12-06",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Languages: English",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-13"
+    },
+    {
       "id": "25de18635cbd",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -678,36 +708,6 @@
       "last_seen": "2026-12-10"
     },
     {
-      "id": "54db5f338f2f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Legal Intern - July 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
-      "posted_date": "Posted 9 Days Ago",
-      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking a motivated legal intern with a strong interest in the funds sector to join our in-house team based in Mayfair, London. This is a full-time, six-month internship running from July 2027 to December 2027.\nThe successful candidate will be:\nA law student in the process of qualifying in France or England, or already qualified.\nIn possession of a strong academic record and excellent proficiency in English.\nExperienced through at least one previous internship in an in-house legal team or private practice.\nInterested in private equity, venture capital, or funds-related work.\nHighly motivated, with strong analytical skills and the ability to lean quickly, work both independently and collaboratively in a fast-paced environment.\nThis role offers a unique opportunity to gain hands-on experience in a leading private investment house, working closely with experienced legal professionals on a variety of matters across the funds space.\nJob Responsibilities:\nProviding legal support on the creation, structuring and management of funds (including Delaware and/or UK limited Partnerships and Luxembourg structures),\nParticipating in the preparation and drafting of relevant fund documentation,\nParticipating in negotiations with external investors and se",
-      "start_date": "2026-12-03",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "source": "workday",
-      "first_seen": "2026-12-06",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity",
-        "Languages: English",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
       "id": "0a0f022350d9",
       "bank": "Blackstone",
       "category": "Private Equity",
@@ -743,7 +743,7 @@
       "title": "Corporate Finance Intern - January 2027 | London",
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
-      "posted_date": "Posted 18 Days Ago",
+      "posted_date": "Posted 23 Days Ago",
       "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nThe Corporate Finance Intern will be part of the Corporate Finance team.\nThe team is responsible for all Statutory, Regulatory, and Management reporting for Ardian UK.\nReporting to the Corporate Finance Manager, the Corporate Finance Intern will be part of a small, professional team.\nJob Responsibilities:\nPrepare reconciliations of Balance sheet accounts; and Profit and Loss analysis as required.\nPrepare Cost Centre analysis and reporting\nLog invoices to the system and assisting in the preparation of payment runs\nAssisting in the preparation of accruals and prepayments schedules\nComplete regular periodic bank reconciliations, updates and analysis\nReview employees’ expenses\nPrepare recharge schedules and analysis to the Funds, and other Ardian entities\nProvide detailed analysis to support the PSA (PAYE Settlement Agreement) process/submission\nComplete quarterly ONS (Office for National Statistics) surveys for Ardian UK\nMaintain/ draft process and procedure notes for all finance tasks\nSpecialised business and technical knowledge:\nStrong academic background\nGood communication and interpersonal skills\nAdvanced Excel skills\nExcellent numeracy, accuracy, and attention to detail\nAbility to work effectively within a team and collabo",
       "start_date": "2026-11-20",
       "time_type": "Full time",
@@ -763,7 +763,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-13"
     },
     {
       "id": "cddb50970453",
@@ -1178,7 +1178,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-13"
     },
     {
       "id": "8ebc0c5bae64",
@@ -2149,7 +2149,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-13"
     },
     {
       "id": "678471e99275",
@@ -4331,32 +4331,6 @@
       "last_seen": "2026-12-13"
     },
     {
-      "id": "916bb5fe0aa0",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries Intern - March 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
-      "posted_date": "Posted 2 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
       "id": "6e43de78ff49",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -4538,6 +4512,32 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-02"
+    },
+    {
+      "id": "916bb5fe0aa0",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries Intern - March 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
+      "posted_date": "Posted 4 Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-13"
     },
     {
       "id": "d5681db0a3b6",
@@ -6014,9 +6014,9 @@
     "total_jobs": 158,
     "new_today": 0,
     "high_match": 12,
-    "firms_scraped": 21,
-    "firms_failed": 11,
-    "firms_empty": 12,
+    "firms_scraped": 22,
+    "firms_failed": 10,
+    "firms_empty": 13,
     "firms_total": 76
   }
 }
