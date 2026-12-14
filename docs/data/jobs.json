@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-14T02:50:15.601836+00:00",
+  "last_updated": "2026-12-14T06:03:22.352129+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 11,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Citi": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Deutsche Bank": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "BBVA": {
-      "status": "error",
-      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Santander": {
-      "status": "error",
-      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -265,8 +265,8 @@
     },
     "TPG": {
       "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "count": 0,
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+      "timestamp": "2026-12-14T06:03:22.352129+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -3998,30 +3998,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "9301267d5533",
-      "bank": "TPG",
-      "category": "Private Equity",
-      "title": "Y Analytics, Responsible Investing, Summer Research Assistant, Internship",
-      "location": "Remote",
-      "url": "https://job-boards.greenhouse.io/tpgcareers/jobs/8036208003",
-      "posted_date": "2026-12-10",
-      "description": "About TPG\nTPG is a leading global alternative asset management firm, founded in San Francisco in 1992, has investment and operational teams around the world. TPG invests across a broadly diversified set of strategies, including private equity, impact, credit, real estate, and market solutions, and our unique strategy is driven by collaboration, innovation, and inclusion. Our teams combine deep product and sector experience with broad capabilities and expertise to develop differentiated insights and add value for our fund investors, portfolio companies, management teams, and communities.\nTPG’s success depends on our people, and we build and sustain our world-class team by creating an inclusive, supportive culture within the firm that seeks excellence and encourages humility and transparency. The quality of our investments and our ability to build great companies depend on the originality of our insights. Reaching our firm’s full potential means supporting every team member to bring the fullness of their unique perspective to their work and to our community. We are committed to a diverse, equitable, and inclusive workplace to foster diversity of thought and reflect the breadth of our limited partners and portfolio companies.\nAbout Y Analytics\nY Analytics\nis\nTPG's i\nnnovative internal capability, purpose-built to understand and improve the environmental and social impacts of deployed capital, in alignment with value creation opportunities.\nY Analytics was launched in parallel to\nThe Rise Fund\nand founded in partnership with TPG/Rise to provide best-in-class insights and tools that improve capital allocation decisions. Our rigorous approach to impact assessment and management draws on evidentiary academic and economic research, enabling greater use of evidence in capital allocation decision-making and impact valuation.\nToday, Y Analytics directly supports impact assessments and decision-making for The Rise Fund, the\nTPG Rise Climate Fund\n, and other TPG companies/vehicles with impact objectives. Y Analytics’ mandate also covers responsible investing and sustainability across TPG’s firm and portfolio. We support TPG and its portfolio companies by assessing sustainability performance and advising on risk mitigation and value-creation opportunities.\nAs we continue to grow, we are leveraging our capabilities in new and innovative ways and sharing our learnings with the broader investment and research communities.\nDescription of Position\nY Analytics is seeking a Re",
-      "duration": "",
-      "requirements": "Must be authorized to work in the United States.\nEmployment-based immigration sponsorship is not available for this internship position.\nEmployment-based immigration sponsorship (e.g., H-1B) for any potential role following the internship may not be available.\nMust be located in one of the following states during the internship: AZ, CA, DC, FL, GA, IL, NJ, NY, TN, TX, VA, WI, AR, CO, IN, KY, LA, MA, MI, MN, MO, NE, NH, NC, OH, PA, SC, UT, WA, WY\nExperience or demonstrated interest in responsible investing, corporate social responsibility, climate/sustainability, consulting, finance, impact inv",
-      "source": "greenhouse",
-      "first_seen": "2026-10-21",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Type: Internship/Stage",
-        "Domain: finance, asset management, risk"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-14"
-    },
-    {
       "id": "6e43de78ff49",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -5730,11 +5706,11 @@
     }
   ],
   "stats": {
-    "total_jobs": 148,
+    "total_jobs": 147,
     "new_today": 0,
     "high_match": 12,
-    "firms_scraped": 22,
-    "firms_failed": 10,
+    "firms_scraped": 18,
+    "firms_failed": 14,
     "firms_empty": 11,
     "firms_total": 76
   }
