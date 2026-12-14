@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-13T22:44:06.343443+00:00",
+  "last_updated": "2026-12-14T02:50:15.601836+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 31,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 11,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Wells Fargo": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Deutsche Bank": {
-      "status": "error",
-      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
-    },
-    "Barclays": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+    },
+    "Barclays": {
+      "status": "error",
+      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,14 +98,14 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
-    },
-    "Julius Baer": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
+    },
+    "Julius Baer": {
+      "status": "error",
+      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "State Street": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "error",
-      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "success",
-      "count": 5,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-13T22:44:06.343443+00:00"
+      "timestamp": "2026-12-14T02:50:15.601836+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "f2e6156ac46f",
@@ -461,7 +461,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "expired": false,
@@ -493,7 +493,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "expired": false,
@@ -525,7 +525,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "c8fcbc0ee543",
@@ -708,35 +708,6 @@
       "last_seen": "2026-12-10"
     },
     {
-      "id": "0a0f022350d9",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n2027 Blackstone Strategic Partners Off Cycle Intern (London)\nStrategic Partners\nBlackstone Strategic Partners is a global capital solutions provider, with $100B of investor capital under management. We offer a range of liquidity opportunities to both limited and general partners, including secondaries, GP Stakes and co-investments across private markets. Founded in 2000, we are one of the world’s largest and most established secondaries platforms.\nProgramme Description:\nBlackstone’s Off Cycle program offers a unique experience among financial firms, enabling participants to develop a well-rounded perspective on business and investing.  Strategic Partners provides the opportunity to join one of the most active and long-tenured investment teams in the secondary private equity industry. The Off Cycle Intern will be involved in extensive valuation analysis and financial modeling of portfolio companies and funds across all private equity asset classes. The Off Cycle Intern will gain valuable experience by working on secondary transactions, co-investments, primary commitments and other unique deals.  Additional responsibilities include preparing Investment Committee memos, structuring and executing investments, and conducting various research projects.\nQualifications:\nBlackstone seeks to hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have demonstrated excellence in prior endeavors.\nThe successful candidate must possess:\nStrong verbal and written communication skills\nA desire to work in a team environment with dynamic roles\nA basic knowledge of accounting and finance\nSelf-motivation to find solutions independently, and humility to acknowledge limits and uncertainties\nSincere commitment to personal and professional development\nExcellent attention to detail\nIntellectual curiosity\nGood judgement\nRequirements:\nTo be considered for the 2027 Off Cycle Intern",
-      "start_date": "2026-11-30",
-      "time_type": "Full time",
-      "duration": "6 months",
-      "requirements": "Blackstone seeks to hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have demonstrated excellence in prior endeavors.\nThe successful candidate must possess:\nStrong verbal and written communication skills\nA desire to work in a team environment with dynamic roles\nA basic knowledge of accounting and finance\nSelf-motivation to find solutions independently, and humility to acknowledge limits and uncertainties",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
       "id": "008f6ad9ee31",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -860,7 +831,7 @@
       "title": "Investment Management Internship",
       "location": "London, United Kingdom",
       "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/IMG-Internship_184496",
-      "posted_date": "Posted 5 Days Ago",
+      "posted_date": "Posted 6 Days Ago",
       "description": "About Vanguard\nVanguard is an investment company unlike any other. It was founded by Jack Bogle in the US in 1975 on a simple but revolutionary idea: that an investment company should manage its funds solely in the interests of its clients. Jack helped bring investing to the masses and we have stood for low-cost, uncomplicated investing ever since. Over the last 51 years people have come round to our way of thinking and more than 50 million investors worldwide now trust us with their money.\nJob Description\nIn this internship you will work in our Investment Management Team, at the heart of our efforts to achieve great investment outcomes for our clients. This internship will provide a tremendous learning opportunity to get close to financial markets and develop a foundational understanding of all stages of the investment process. You will have an opportunity to learn from colleagues across our Portfolio Management, Trading, Investment Risk/Research, ETF Capital Markets, Investment Stewardship and Portfolio Review Department Teams.\nApplicants must be smart, curious, and highly motivated self-starters, who demonstrate a passion for the asset management industry and Vanguard’s mission to improve outcomes for all investors. Assessment for the role will include an online psychometric test followed by a skills assessment and two rounds of interviews. The Internships will start in June 2027 and run for 10 weeks, with successful interns given the potential to apply for permanent roles in 2028. Once you have applied, the next stage of the process will begin in January 2027, at which point all applicants will receive an email with details regarding the psychometric assessment.\nAbout the opportunity\nThrough the internship you will be given the following learning and development opportunities:\nBuild an overview of the financial markets and investing.\nUnderstand how to interpret the data that forms the background to trading and portfolio management.\nLearn how to undertake investment research, with the potential to focus on strategic and macro research as well as micro credit research resulting in investment decisions.\nDevelop an understanding of the ETF market and landscape.\nExperience portfolio management and trading through interaction with the equity and/or fixed income active and passive teams.\nDevelop an understanding of our product management life-cycle.\nSoftware used throughout the working day and on ad hoc projects includes Microsoft Office (Excel, PowerPoint, V",
       "start_date": "2026-12-07",
       "time_type": "Full time",
@@ -880,7 +851,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "expired": false,
@@ -911,7 +882,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "expired": false,
@@ -942,67 +913,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
-    },
-    {
-      "id": "327d3f4acbbb",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 Commercial & Investment Banking - Global Markets - Off-cycle Internship - London",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802065",
-      "posted_date": "2026-10-22",
-      "description": "If you are enthusiastic, committed and looking to apply what you’ve learned to real-world financial experience, we have a role for you!",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 60,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
-      "id": "fd9f89d1205a",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 Commercial & Investment Banking - Global Markets - Off-cycle Internship – Paris",
-      "location": "Paris, Paris, France",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802076",
-      "posted_date": "2026-10-22",
-      "description": "If you are enthusiastic, committed and looking to apply what you’ve learned to real-world financial experience, we have a role for you!",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-10-22",
-      "is_new": false,
-      "match_score": 60,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "ecd710d7c273",
@@ -1032,7 +943,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "b20221207e5a",
@@ -1236,65 +1147,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
-    },
-    {
-      "id": "b1ffcfd1e8b5",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 Commercial & Investment Banking - Sales - Off-cycle Internship - Paris",
-      "location": "Paris, Paris, France",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802419",
-      "posted_date": "2026-10-22",
-      "description": "If you are enthusiastic, committed and looking to apply what you’ve learned to real-world financial experience, we have a role for you!",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 57,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking, sales",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
-      "id": "b6f5ba7934ba",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 Commercial & Investment Banking - Sales - Off-cycle Internship - London",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802421",
-      "posted_date": "2026-10-22",
-      "description": "If you are enthusiastic, committed and looking to apply what you’ve learned to real-world financial experience, we have a role for you!",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 57,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking, sales",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "f608f51d47f0",
@@ -1320,7 +1173,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "dfdd1e6c413c",
@@ -1521,7 +1374,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "98836783533b",
@@ -1550,7 +1403,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "d23c22f2c608",
@@ -1579,7 +1432,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "0df08051c57b",
@@ -1637,7 +1490,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "3a506648372b",
@@ -1666,7 +1519,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "ba58a05065e4",
@@ -1695,7 +1548,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "54fe2bb80d15",
@@ -1724,7 +1577,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "3384a9189adf",
@@ -1753,7 +1606,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "794fad16fec1",
@@ -1782,7 +1635,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "de3e838c9593",
@@ -1809,7 +1662,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "c65abc301ee0",
@@ -1894,7 +1747,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "743cd0164b30",
@@ -2008,7 +1861,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "9d8391b790ba",
@@ -2036,7 +1889,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "f27c1058affc",
@@ -2065,7 +1918,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "599126b42145",
@@ -2093,7 +1946,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "c3aa4e0d0010",
@@ -2233,7 +2086,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "6452a47abd58",
@@ -2261,7 +2114,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "4ddccad034f9",
@@ -2318,62 +2171,6 @@
       "last_seen": "2026-12-12"
     },
     {
-      "id": "81b9ebd93b95",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Institutional Equities Off Cycle Internship - Transactional Management Group (Paris)",
-      "location": "Paris",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21585-2027-Institutional-Equities-Off-Cycle-Internship-Transactional-Management-Group-Paris/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-07-31",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
-      "id": "baf2ae4e816e",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Sales &amp; Trading Off-Cycle Internship Business Control Unit (Paris)",
-      "location": "Paris",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21584-2027-Sales-Trading-Off-Cycle-Internship-Business-Control-Unit-Paris/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-10-22",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: trading, sales",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
       "id": "a20be1015b59",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -2399,7 +2196,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "fcb2ac675a49",
@@ -2427,7 +2224,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "62891f0f8d5d",
@@ -2455,7 +2252,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "6e7fcb797d90",
@@ -2624,7 +2421,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "0557df9d2873",
@@ -2652,7 +2449,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "8973da24c4b9",
@@ -2735,7 +2532,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "df964aa5f672",
@@ -2763,7 +2560,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "a1d96770e86f",
@@ -2930,7 +2727,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "50d4b188d0a3",
@@ -2957,7 +2754,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "92f20208170d",
@@ -2984,7 +2781,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "ae90a6b845a0",
@@ -3011,7 +2808,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "a0c360ede3da",
@@ -3038,7 +2835,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "9f9a06b3ba40",
@@ -3065,7 +2862,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "d3c155e49b5d",
@@ -3093,7 +2890,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "403c76429287",
@@ -3121,7 +2918,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "0a0f022350d9",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
+      "posted_date": "",
+      "description": "45297 | Strategic Partners",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-04",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-14"
     },
     {
       "id": "6c1011e407fd",
@@ -3203,7 +3027,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "8ea868119967",
@@ -3230,7 +3054,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "966aeee2595b",
@@ -3257,7 +3081,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "e8557452bff2",
@@ -3284,7 +3108,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "977c5832be3c",
@@ -3311,7 +3135,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "1f914dc546c9",
@@ -3662,7 +3486,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "0f2266177bf6",
@@ -3692,33 +3516,6 @@
       "last_seen": "2026-11-30"
     },
     {
-      "id": "e96a18ac15c7",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 – Global Markets – Summer Internship - Paris",
-      "location": "Paris, Paris, France",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780497",
-      "posted_date": "2026-08-31",
-      "description": "Apply your knowledge with enthusiasm and commitment in this real-world financial role.\n",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-01",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
       "id": "c5d7eb586f35",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -3743,7 +3540,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "b82986319db3",
@@ -3770,7 +3567,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "b6c923984536",
@@ -3797,7 +3594,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "eaec3716841c",
@@ -3825,7 +3622,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "d3aaf8beb0de",
@@ -3853,7 +3650,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "5a6ba218b535",
@@ -3880,34 +3677,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
-    },
-    {
-      "id": "7ace1a02f5ce",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 – Sales – Summer Internship - Paris",
-      "location": "Paris, Paris, France",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210780537",
-      "posted_date": "2026-11-02",
-      "description": "Apply your knowledge with enthusiasm and commitment in this real-world financial role.\n",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-01",
-      "is_new": false,
-      "match_score": 33,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: sales"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "897e2d7e1981",
@@ -3991,33 +3761,6 @@
       "last_seen": "2026-12-13"
     },
     {
-      "id": "f6b7c3feca7f",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Functions - Internal Audit, Summer Analyst - London, 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Functions---Internal-Audit--Summer-Analyst---London--2027_261002816",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "261002816",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-21",
-      "is_new": false,
-      "match_score": 33,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: audit"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-11"
-    },
-    {
       "id": "eb0c234cb948",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -4071,58 +3814,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "8075763ba5d4",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Summer Analyst Programme - Real Assets (London)",
-      "location": "London",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22304-2027-Investment-Management-Summer-Analyst-Programme-Real-Assets-London/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-10-12",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
-      "id": "016333067964",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Summer Analyst Programme -  Office of the COO (London)",
-      "location": "London",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22272-2027-Investment-Management-Summer-Analyst-Programme-Office-of-the-COO-London/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-10-12",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-11-29"
-    },
-    {
       "id": "2694e9555222",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -4147,7 +3838,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "a92510c0711e",
@@ -4174,7 +3865,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "61a8875c151c",
@@ -4200,7 +3891,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "bac21fa1e47f",
@@ -4226,7 +3917,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "ed698f6f6015",
@@ -4252,7 +3943,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "6f7768fd3ca8",
@@ -4328,7 +4019,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "6e43de78ff49",
@@ -4622,7 +4313,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "expired": true,
@@ -4655,7 +4346,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "expired": true,
@@ -4687,7 +4378,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "e76b03b36a19",
@@ -4738,7 +4429,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
     },
     {
       "id": "781dcefbbb09",
@@ -4763,7 +4454,35 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-13"
+      "last_seen": "2026-12-14"
+    },
+    {
+      "id": "f6b7c3feca7f",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Functions - Internal Audit, Summer Analyst - London, 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Functions---Internal-Audit--Summer-Analyst---London--2027_261002816",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when. Citi’s Internal Audit Group is looking for Summer Analysts to join the team in London. Citi's Internal Audit division provides independent assessments of the company's governance, risk management and internal control environment for key stakeholders including the Board of Directors, senior management and Citi’s numerous regulators globally. Internal Audit is a change agent within Citi aimed to enhance the control culture of Citi worldwide and thereby support senior management decision making around the globe.\nWe provide you with the knowledge and skills you need to succeed.\nCiti’s Internal Audit Summer Analyst Program is a 10-week internship opportunity in London. This Program will provide development-focused opportunities coupled with structured classroom training, mentoring and individual development. As an Internal Audit Summer Analyst, you will face off into one of Citi’s core businesses or global functions to ensure that a sound control framework and environment is in place globally through the delivery of independent and timely assurance.\nYour time here will look something like this...\nThe Internal Audit Summer Analyst program begins in June with a 3-day training program, providing Summer Analysts with an overview of Citi and an introduction to Citi’s Internal Audit Organization. The Summer Program will provide Summer Analysts with Senior and Junior Mentors, networking opportunities and Senior Speaker Events where Citi’s senior IA professionals will host discussions and answer questions about their careers and IA functions. Most opportunities will require and enable cross-functional exposure, giving candidates a well-rounded experience at Citi. The Summer Analysts will receive real-world work and will be expected to add value to their teams during the 10 weeks. In addition to their daily work, the Summer Analysts will also have the opportunity to network with other Citi interns, current program participants, and other IA professionals. The program concludes with the Summer Ana",
+      "start_date": "2026-10-21",
+      "time_type": "Full time",
+      "duration": "10 weeks",
+      "requirements": "Your time here will look something like this...\nWe want to hear from you if...\nQualifications:\nGraduating in summer 2027 and on track for a 2.1 or equivalent.\nWho we think will be a great fit...",
+      "source": "workday",
+      "first_seen": "2026-10-21",
+      "is_new": false,
+      "match_score": 7,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: risk, audit",
+        "⚠ Niveau requis: diplôme complété / Master"
+      ],
+      "match_class": "minimal",
+      "excluded": false,
+      "level_mismatch": true,
+      "last_seen": "2026-12-14"
     }
   ],
   "direct_links": [
@@ -6011,12 +5730,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 158,
+    "total_jobs": 148,
     "new_today": 0,
     "high_match": 12,
     "firms_scraped": 22,
     "firms_failed": 10,
-    "firms_empty": 13,
+    "firms_empty": 11,
     "firms_total": 76
   }
 }
