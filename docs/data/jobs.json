@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-15T03:26:04.166856+00:00",
+  "last_updated": "2026-12-15T09:03:40.640598+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
-      "count": 29,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "count": 28,
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 12,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Citi": {
       "status": "error",
       "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Wells Fargo": {
       "status": "error",
       "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Deutsche Bank": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "BBVA": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Santander": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Julius Baer": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Invesco": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "error",
       "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "success",
       "count": 4,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-15T03:26:04.166856+00:00"
+      "timestamp": "2026-12-15T09:03:40.640598+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -588,6 +588,36 @@
       "last_seen": "2026-12-08"
     },
     {
+      "id": "54db5f338f2f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Intern - July 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
+      "posted_date": "Posted 12 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking a motivated legal intern with a strong interest in the funds sector to join our in-house team based in Mayfair, London. This is a full-time, six-month internship running from July 2027 to December 2027.\nThe successful candidate will be:\nA law student in the process of qualifying in France or England, or already qualified.\nIn possession of a strong academic record and excellent proficiency in English.\nExperienced through at least one previous internship in an in-house legal team or private practice.\nInterested in private equity, venture capital, or funds-related work.\nHighly motivated, with strong analytical skills and the ability to lean quickly, work both independently and collaboratively in a fast-paced environment.\nThis role offers a unique opportunity to gain hands-on experience in a leading private investment house, working closely with experienced legal professionals on a variety of matters across the funds space.\nJob Responsibilities:\nProviding legal support on the creation, structuring and management of funds (including Delaware and/or UK limited Partnerships and Luxembourg structures),\nParticipating in the preparation and drafting of relevant fund documentation,\nParticipating in negotiations with external investors and se",
+      "start_date": "2026-12-03",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "source": "workday",
+      "first_seen": "2026-12-06",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Languages: English",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-15"
+    },
+    {
       "id": "25de18635cbd",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -690,7 +720,7 @@
       "requirements": "Participate in networking opportunities across the firm, with groups such as Trading, Finance, Trade Support, Compliance, and Technology\nWhat’s Required\nBachelor’s degree in Economics or related discipline expected between Autumn 2027 and Spring 2028; or a Master’s degree in Economics or related discipline expected between  Spring 2027 and Spring 2028\nDemonstrated academic success\nStrong analytical skills, especially as applied to time series data analysis\nIntellectual curiosity, creative thinking, and professional maturity",
       "source": "greenhouse",
       "first_seen": "2026-12-15",
-      "is_new": true,
+      "is_new": false,
       "match_score": 63,
       "match_reasons": [
         "Location: London",
@@ -973,6 +1003,35 @@
       "last_seen": "2026-12-08"
     },
     {
+      "id": "220cf4f2ad8b",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries Data Science Intern - March 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
+      "posted_date": "Posted 20 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nJoining the Secondaries & Primaries team at Ardian, the Data Science Intern will leverage analytical skills to support investment strategies and decision-making processes. This role involves working closely with both the investment team and the IT department, applying data science methodologies to optimize investment models, analyse market trends, and enhance data-driven insights for the Secondaries and Primaries markets.\nThis internship offers a unique opportunity to immerse yourself in the fast-paced world of private equity, specifically within the innovative Secondaries and Primaries market. You will gain hands-on experience in applying data science and artificial intelligence techniques to real-world financial problems, contributing directly to the team's success.\nStrong performers may receive offers for full-time roles upon completion of their internship.\nJob Responsibilities:\nCollaborate with the investment team to develop and refine data-driven models for investment analysis and portfolio management.\nConduct statistical analysis and predictive modelling to identify market opportunities and risks within the Secondaries and Primaries domains.\nSupport the maintenance and improvement of internal databases, ensuring data accuracy and integrity",
+      "start_date": "2026-11-25",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Highly motivated with the ability to work autonomously and in a team environment.\nExcellent communication skills with the ability to present complex technical concepts in a clear and concise manner.\nExperience in developing AI tools is advantageous\nEducation and Experience:\nAt least 2nd year student, pursuing a degree in Data Science, Statistics, Mathematics, Operations Research, or related field.\nPrevious internship or project experience in data science or a related field.",
+      "source": "workday",
+      "first_seen": "2026-11-25",
+      "is_new": false,
+      "match_score": 60,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, risk, equity",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-15"
+    },
+    {
       "id": "03c12d616be0",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -1002,13 +1061,42 @@
       "last_seen": "2026-12-08"
     },
     {
+      "id": "8c643efbb585",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Credit Intern - December 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nArdian’s Private Credit team is offering an internship in the London office to assist in the identification, analysis, and execution of potential private credit investments. Ardian’s Private Credit team is one of the largest and most active private credit players in Europe, with approximately $10 billion under management. The team consists of 25 investment professionals based in London, Paris, and Frankfurt.\nJob Responsibilities:\nAssisting in investment memorandum production, including reviewing diligence and joining diligence calls, memo drafting and financial modelling\nAssisting in management of the team CRM (e.g. deal flow and pipeline tracking)\nAssisting in production of minutes following team meetings and investment committees\nInvolvement in portfolio company monitoring and supporting the production of internal updates\nSpecialised business and technical knowledge:\nHigh analytical and intellectual capability\nKnowledge of financial statement analysis, valuation techniques and competency in Excel, Word, and PowerPoint\nThe candidate should possess strong qualitative and interpersonal skills, and be a strong team player\nThis list is not exhaustive and will vary depending on the capabilities of the intern and the needs of the team.\nEducation and ",
+      "start_date": "2026-10-22",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "This list is not exhaustive and will vary depending on the capabilities of the intern and the needs of the team.\nEducation and Experience:\nDegree either completed or due to be completed from a leading university. Minimum 2:1\nPrevious roles / internships in one of the following areas would be valuable:\n​Private Equity or Private Credit\nM&A / leveraged finance / DCM",
+      "source": "workday",
+      "first_seen": "2026-10-22",
+      "is_new": false,
+      "match_score": 60,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, M&A, equity",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-15"
+    },
+    {
       "id": "a2a4db87ddcf",
       "bank": "Deutsche Bank",
       "category": "Investment Bank",
       "title": "Graduate Programme Wealth Management 2027 - Madrid (f/m/x)",
       "location": "Madrid Paseo Castellana 18",
       "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Madrid-Paseo-Castellana-18/Graduate-Programme-Wealth-Management-2027---Madrid--f-m-x-_R0459473",
-      "posted_date": "Posted 4 Days Ago",
+      "posted_date": "Posted 5 Days Ago",
       "description": "Job Description:\nFor over 150 years, our dedication to being the\nGlobal Hausbank\nfor our clients has been driven by our people – in around 60 countries and across more than 150 nationalities.\nTheir deep understanding, insights, expertise, and passion help our clients navigate an increasingly complex world – be it in our Corporate Bank, our Private Bank, our Investment Bank or our Asset Management division.\nTogether we can make a great impact for our clients home and abroad, securing their lasting success and financial security.\nAt Deutsche Bank, we are committed to fostering an inclusive and accessible work environment where everyone can thrive. In our commitment to diversity and in accordance with the Spanish General Disability Law (LGD), we especially welcome applications from qualified candidates with a recognized degree of disability.\nAbout the Graduate Programme:\nThe Deutsche Bank Graduate Programme is a comprehensive programme designed to provide you with exposure to a range of fascinating projects and ongoing professional and technical training to develop the skills you need to grow your career. You’ll feel supported by a network of peers and mentors and benefit from our global wellbeing programme.\nAbout the division:\nThe Private Bank combines Deutsche Bank’s private clients business in Spain and its international business with private and commercial clients together with Wealth Management in a single division.\nIn both the domestic Spain market and worldwide the Private Bank provides high-quality advice to over 20 million clients and a broad range of financial services in 19 countries – ranging from day-to-day banking services right through to advisory services for sophisticated Private Banking and Wealth Management clients.\nAbout the role:\nOur 12-months Graduate Programme is characterized by a focus on our product areas for private and wealth customers. You will benefit from structured learning opportunities and clear career planning whist rotating through different areas in Private Bank.\nYou will get to know our bank's products and support us in further developing our offerings. Immerse yourself in different product teams that are substantial for helping our customers achieve their financial goals and optimize their opportunities. This gives you a broad overview of all facets of private bank, including wealth management.\nBy developing individual solutions, you will expand your analytical and advisory skills and gain extensive experience in dealing",
       "start_date": "2026-12-10",
       "time_type": "Full time",
@@ -3854,58 +3942,6 @@
       "last_seen": "2026-12-03"
     },
     {
-      "id": "54db5f338f2f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Legal Intern - July 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
-      "posted_date": "Posted 11 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-06",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
-    },
-    {
-      "id": "220cf4f2ad8b",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries Data Science Intern - March 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Data-Science-Intern---March-2027---London_JR1002355",
-      "posted_date": "Posted 19 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-25",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
-    },
-    {
       "id": "6e43de78ff49",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -3982,32 +4018,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-12"
-    },
-    {
-      "id": "8c643efbb585",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Credit Intern - December 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-22",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
     },
     {
       "id": "d17d56d6485f",
@@ -4121,7 +4131,7 @@
       "title": "Secondaries & Primaries Intern - March 2027 | London",
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
-      "posted_date": "Posted 5 Days Ago",
+      "posted_date": "Posted 6 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -5641,11 +5651,11 @@
   ],
   "stats": {
     "total_jobs": 145,
-    "new_today": 1,
-    "high_match": 11,
-    "firms_scraped": 22,
-    "firms_failed": 10,
-    "firms_empty": 13,
+    "new_today": 0,
+    "high_match": 12,
+    "firms_scraped": 19,
+    "firms_failed": 13,
+    "firms_empty": 10,
     "firms_total": 76
   }
 }
