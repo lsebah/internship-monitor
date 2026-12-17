@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-17T14:07:06.890990+00:00",
+  "last_updated": "2026-12-17T17:24:45.348794+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "error",
       "error": "ScrapeError: Oracle HCM JP Morgan unreachable: HTTP 302",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 11,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Citi": {
-      "status": "success",
-      "count": 5,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Santander": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "error",
       "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "error",
       "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T14:07:06.890990+00:00"
+      "timestamp": "2026-12-17T17:24:45.348794+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -685,7 +685,7 @@
       "title": "Macro Data Analyst Internship",
       "location": "London, UK",
       "url": "https://boards.greenhouse.io/point72/jobs/8985097002?gh_jid=8985097002",
-      "posted_date": "2026-12-14",
+      "posted_date": "2026-12-17",
       "description": "A Career with Point72’s Market Intelligence Team\nOn our proprietary research team—Market Intelligence—you’ll support Data Research team members as they work with our investment professionals and Compliance team to uncover insights about companies, industries, and the broader economy through deep fundamental research and applying data science and engineering techniques to alternative data sets. You’ll work alongside a talented team with diverse skills, backgrounds, and perspectives.\nOur industry researchers, product managers, and data scientists and engineers work together to build compliant research products that answer the questions our investment professionals care about most. We look for other bright, motivated, and collaborative people to join our team and grow with us.\nAbout the Macro Data Analyst Internship\nAs a macro data analyst, you will provide industry context and business fundamentals to our team of data scientists and engineers and support the team that delivers tailored and synthesized insights to our investment professionals.\nYou should be curious about macroeconomic trends, economic modeling, and thematic research, and enjoy developing deep subject matter expertise. You should excel at distilling clear takeaways from complex qualitative and quantitative information—including alternative data—and be energized by an experiment-driven research approach, shifting priorities, and close collaboration across investment, research, and compliance teams.\nDuring the 10-week program based in our London office, you will gain exposure to:\nDeveloping subject-matter expertise on an assigned topic in the macro research universe\nHow data researchers support investment professionals and help inform their investment decisions\nComposing research reports and synthesizing findings\nCollaborating with our other proprietary research teams to source and extract the most value out of new and existing data assets\nSummer Internship Program at Point72\nIn addition to the learning and development you’ll receive in your day-to-day role with your team, as a part of our summer internship program you will:\nWork alongside your fellow interns and be mentored by experienced professionals\nMeet your peers through designated intern programming, volunteer opportunities, and social events\nAttend sessions with senior leaders discussing their expertise and career paths\nGet hands on access to the wealth of tools and resources that Point72 employees use every day\nGain exposure to groups a",
       "duration": "Autumn 2027",
       "requirements": "Participate in networking opportunities across the firm, with groups such as Trading, Finance, Trade Support, Compliance, and Technology\nWhat’s Required\nBachelor’s degree in Economics or related discipline expected between Autumn 2027 and Spring 2028; or a Master’s degree in Economics or related discipline expected between  Spring 2027 and Spring 2028\nDemonstrated academic success\nStrong analytical skills, especially as applied to time series data analysis\nIntellectual curiosity, creative thinking, and professional maturity",
@@ -1435,33 +1435,6 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "de3e838c9593",
-      "bank": "Point72",
-      "category": "Hedge Fund",
-      "title": "Quantitative Researcher - Intern",
-      "location": "London, Paris, Hong Kong, Tokyo",
-      "url": "https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002",
-      "posted_date": "2026-11-09",
-      "description": "Job Description\nThis is an opportunity for students and researchers of advanced data modeling and statistical learning methods to apply these techniques to market prediction and systematic trading.\nJob Responsibilities\nPre-process (validate, clean, normalize, reduce dimension) very large data sets for model estimation and event studies\nIdentify features and relationships useful for the predictive modeling of market dynamics\nDesirable Candidates\nUndergraduate, MS, or PhD candidates in finance, computer science, mathematics, physics, or other quantitative discipline\nProgramming in any of the following: C++, Java, C#, MATLAB, R, Python, or Perl\nStrong analytical and quantitative skills\nDemonstrated interest in financial markets and systematic trading\nClear, concise, and proactive communicator\nDetail-oriented\nWilling to take ownership of his/her work, working both independently and within a small team\nThe annual base salary is $120,000-$180,000 (USD) which will be prorated based on internship start and end date. Actual compensation offered to the successful candidate may vary from posted hiring range based upon geographic location, work experience, education, and/or skill level, among other things.",
-      "duration": "",
-      "requirements": "Demonstrated interest in financial markets and systematic trading\nClear, concise, and proactive communicator\nDetail-oriented\nWilling to take ownership of his/her work, working both independently and within a small team",
-      "source": "greenhouse",
-      "first_seen": "2026-05-05",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, trading, research",
-        "Level: Undergraduate",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-17"
-    },
-    {
       "id": "c65abc301ee0",
       "bank": "JP Morgan",
       "category": "Investment Bank",
@@ -1489,6 +1462,33 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-08"
+    },
+    {
+      "id": "de3e838c9593",
+      "bank": "Point72",
+      "category": "Hedge Fund",
+      "title": "Quantitative Researcher - Intern",
+      "location": "London, Paris, Hong Kong, Tokyo",
+      "url": "https://boards.greenhouse.io/point72/jobs/7297657002?gh_jid=7297657002",
+      "posted_date": "2026-12-17",
+      "description": "Job Description\nThis is an opportunity for students and researchers of advanced data modeling and statistical learning methods to apply these techniques to market prediction and systematic trading.\nJob Responsibilities\nPre-process (validate, clean, normalize, reduce dimension) very large data sets for model estimation and event studies\nIdentify features and relationships useful for the predictive modeling of market dynamics\nDesirable Candidates\nUndergraduate, MS, or PhD candidates in finance, computer science, mathematics, physics, or other quantitative discipline\nProgramming in any of the following: C++, Java, C#, MATLAB, R, Python, or Perl\nStrong analytical and quantitative skills\nDemonstrated interest in financial markets and systematic trading\nClear, concise, and proactive communicator\nDetail-oriented\nWilling to take ownership of his/her work, working both independently and within a small team\nThe annual base salary is $120,000-$180,000 (USD) which will be prorated based on internship start and end date. Actual compensation offered to the successful candidate may vary from posted hiring range based upon geographic location, work experience, education, and/or skill level, among other things.",
+      "duration": "",
+      "requirements": "Demonstrated interest in financial markets and systematic trading\nClear, concise, and proactive communicator\nDetail-oriented\nWilling to take ownership of his/her work, working both independently and within a small team",
+      "source": "greenhouse",
+      "first_seen": "2026-05-05",
+      "is_new": false,
+      "match_score": 53,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, trading, research",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-17"
     },
     {
       "id": "008f6ad9ee31",
@@ -5606,8 +5606,8 @@
     "total_jobs": 144,
     "new_today": 0,
     "high_match": 11,
-    "firms_scraped": 18,
-    "firms_failed": 14,
+    "firms_scraped": 17,
+    "firms_failed": 15,
     "firms_empty": 11,
     "firms_total": 76
   }
