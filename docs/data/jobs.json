@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-17T17:24:45.348794+00:00",
+  "last_updated": "2026-12-17T20:16:17.934940+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "error",
       "error": "ScrapeError: Oracle HCM JP Morgan unreachable: HTTP 302",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 11,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Citi": {
       "status": "error",
       "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Barclays": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Santander": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "State Street": {
-      "status": "error",
-      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "error",
       "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Man Group": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "count": 1,
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,30 +208,30 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "error",
-      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "error",
-      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "status": "success",
+      "count": 6,
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-17T17:24:45.348794+00:00"
+      "timestamp": "2026-12-17T20:16:17.934940+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -2859,7 +2859,7 @@
       "title": "Capital Markets Stage - Mars 2027 | Paris (H/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Capital-Markets-Stage---Mars-2027---Paris--H-F-_JR1002111",
-      "posted_date": "Posted 15 Days Ago",
+      "posted_date": "Posted 16 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -2878,7 +2878,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "id": "25de18635cbd",
@@ -3211,7 +3211,7 @@
       "title": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229",
-      "posted_date": "Posted 15 Days Ago",
+      "posted_date": "Posted 16 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -3229,7 +3229,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "id": "92616a48b026",
@@ -3238,7 +3238,7 @@
       "title": "Private Equity Semiconductor Stage - Juillet ou Septembre 2027 I Paris (H/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Juillet-ou-Septembre-2027-I-Paris--H-F-_JR1002377",
-      "posted_date": "Posted 5 Days Ago",
+      "posted_date": "Posted 6 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -3256,7 +3256,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "id": "b82986319db3",
@@ -3849,7 +3849,7 @@
       "title": "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170",
-      "posted_date": "Posted 14 Days Ago",
+      "posted_date": "Posted 15 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -3866,7 +3866,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "id": "6e43de78ff49",
@@ -3947,32 +3947,6 @@
       "last_seen": "2026-12-12"
     },
     {
-      "id": "8c643efbb585",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Credit Intern - December 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-22",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-16"
-    },
-    {
       "id": "8826dc5019b5",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -3991,6 +3965,32 @@
       "match_score": 30,
       "match_reasons": [
         "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-17"
+    },
+    {
+      "id": "8c643efbb585",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Credit Intern - December 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Private-Credit-Intern---April-2026---London_JR1002279-1",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-22",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
         "Type: Internship/Stage"
       ],
       "match_class": "low",
@@ -4058,7 +4058,7 @@
       "title": "Legal Corporate Stage - Juillet 2027 I Paris (M/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Corporate-Stage---Juillet-2027-I-Paris--M-F-_JR1002372",
-      "posted_date": "Posted 6 Days Ago",
+      "posted_date": "Posted 7 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -4075,7 +4075,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-17"
     },
     {
       "id": "916bb5fe0aa0",
@@ -4154,6 +4154,34 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-08"
+    },
+    {
+      "id": "f11738af27ea",
+      "bank": "Man Group",
+      "category": "Hedge Fund",
+      "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
+      "location": "London",
+      "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+      "posted_date": "2026-12-17",
+      "description": "About Man Group\nMan Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment strategies are underpinned by deep research and span public and private markets, across all major asset classes, with a significant focus on alternatives. Man Group takes a partnership approach to working with clients, establishing deep connections and creating tailored solutions to meet their investment goals and those of the millions of retirees and savers they represent.\nHeadquartered in London, we manage $253.6 billion* and operate across multiple offices globally. Man Group plc is listed on the London Stock Exchange under the ticker EMG.LN and is a constituent of the FTSE 250 Index. Further information can be found at\nwww.man.com\nAt Man Group, we respect your privacy and we are committed to protecting and safeguarding your Personal Data. We have developed policies and processes which are designed to provide for the security and integrity of your Personal Data. We are committed to Processing your Personal Data fairly and lawfully, and being open and transparent about such Processing. For further information on how we process your data, please see the privacy notice for applicants\nhere.\n* As at 30 June 2026\nAbout Man AHL:\nMan AHL is a team of researchers, developers and traders of systematic investment strategies. We apply scientific rigour and robust technology to diverse collections of data and hundreds of global markets. Through our innovative and collaborative culture, we aim to generate returns for our clients across a range of diversified products.\nThe open and collaborative nature of Man AHL makes it an ideal place to learn and develop as a Junior Quantitative Researcher. Successful candidates will have the opportunity to work on meaningful projects early on.\nQuant Researcher Internship Programme\nWe are offering a\n6-month Off-Cycle internship\n(able to accommodate a start date depending on individual circumstance), both providing hands-on exposure to these same core quantitative research areas.\nA formal training programme will be provided for participants at the commencement of the programme to introduce them to the key concepts and techniques used in the role. All participants will be provided with a mentor to help guide their development throughout the programme.\nWho are",
+      "duration": "",
+      "requirements": "PhD or Masters in a quantitative subject\nDesire to learn and understand the structure and drivers of returns in financial markets\nA demonstrable interest in algorithmic trading, financial derivatives, and markets in general\nIndependent research experience\nPractical coding experience in a scripting language such as Python is preferred, though not essential\nAware of what statistical and mathematical tools and techniques are available and able to independently decide what is appropriate to use in which circumstances",
+      "source": "greenhouse",
+      "first_seen": "2026-12-17",
+      "is_new": true,
+      "match_score": 23,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: trading, research",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)",
+        "⚠ Niveau requis: diplôme complété / Master"
+      ],
+      "match_class": "minimal",
+      "excluded": false,
+      "level_mismatch": true,
+      "last_seen": "2026-12-17"
     },
     {
       "expired": true,
@@ -5603,12 +5631,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 144,
-    "new_today": 0,
+    "total_jobs": 145,
+    "new_today": 1,
     "high_match": 11,
-    "firms_scraped": 17,
-    "firms_failed": 15,
-    "firms_empty": 11,
+    "firms_scraped": 20,
+    "firms_failed": 12,
+    "firms_empty": 12,
     "firms_total": 76
   }
 }
