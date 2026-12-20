@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-19T19:29:33.811900+00:00",
+  "last_updated": "2026-12-20T13:08:59.949324+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 11,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "success",
+      "count": 2,
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "BBVA": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "error",
       "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-19T19:29:33.811900+00:00"
+      "timestamp": "2026-12-20T13:08:59.949324+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "f2e6156ac46f",
@@ -461,7 +461,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "expired": false,
@@ -493,7 +493,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "expired": false,
@@ -525,7 +525,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "c8fcbc0ee543",
@@ -612,7 +612,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "53fd0a268227",
@@ -760,7 +760,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "expired": false,
@@ -791,7 +791,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ecd710d7c273",
@@ -996,7 +996,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "f608f51d47f0",
@@ -1022,7 +1022,36 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
+    },
+    {
+      "id": "7b0f5b784e66",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Business Development - Mars 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Business-Development---Mars-2027_JR016794",
+      "posted_date": "Posted 16 Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire pour intégrer le département Business Development de la Banque Privée. Le stage est à pourvoir à partir du mois de Mars 2027 pour une durée de 6 mois.\nMissions\nAu sein du département Business Development, au cœur de la Banque Privée, vous in",
+      "start_date": "2026-12-04",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 57,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: wealth management, asset management, advisory",
+        "Duration: 6-month / off-cycle",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-20"
     },
     {
       "id": "9dddb89ef634",
@@ -1051,7 +1080,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "98836783533b",
@@ -1080,7 +1109,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "d23c22f2c608",
@@ -1109,7 +1138,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "0a7e933c328f",
@@ -1138,7 +1167,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "3a506648372b",
@@ -1167,7 +1196,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ba58a05065e4",
@@ -1196,7 +1225,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "54fe2bb80d15",
@@ -1225,7 +1254,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "3384a9189adf",
@@ -1254,7 +1283,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "794fad16fec1",
@@ -1283,7 +1312,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "c65abc301ee0",
@@ -1339,7 +1368,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "008f6ad9ee31",
@@ -1424,7 +1453,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "4afd6bda4507",
@@ -1482,7 +1511,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "9d8391b790ba",
@@ -1510,7 +1539,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "f27c1058affc",
@@ -1567,7 +1596,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "c3aa4e0d0010",
@@ -1683,7 +1712,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "6452a47abd58",
@@ -1711,7 +1740,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "a20be1015b59",
@@ -1739,7 +1768,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "fcb2ac675a49",
@@ -1767,7 +1796,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "62891f0f8d5d",
@@ -1795,7 +1824,35 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
+    },
+    {
+      "id": "e77d0aba07dc",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Comptabilité Fiscale - Mars 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Comptabilit-Fiscale---Mars-2027_JR016795",
+      "posted_date": "Posted 13 Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions\nRattaché(e) au Pôle fiscalité de la Direction Comptable, vous interviendrez sur des sujets variés mêlant fiscalité, comptabilité et reporting groupe, notamment :\nParticipation au calcul des impôts sur les sociétés et préparation des provisions ;\nContribution à l’ élaboration des déclarations annu",
+      "start_date": "2026-12-07",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: wealth management, asset management, advisory",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-20"
     },
     {
       "id": "6e7fcb797d90",
@@ -1910,34 +1967,6 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "e77d0aba07dc",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Comptabilité Fiscale - Mars 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Comptabilit-Fiscale---Mars-2027_JR016795",
-      "posted_date": "Posted 9 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions\nRattaché(e) au Pôle fiscalité de la Direction Comptable, vous interviendrez sur des sujets variés mêlant fiscalité, comptabilité et reporting groupe, notamment :\nParticipation au calcul des impôts sur les sociétés et préparation des provisions ;\nContribution à l’ élaboration des déclarations annu",
-      "start_date": "2026-12-07",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-16"
-    },
-    {
       "id": "d9c92a5f606a",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1963,7 +1992,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "8973da24c4b9",
@@ -1990,7 +2019,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "e075559b8c63",
@@ -2074,7 +2103,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "df964aa5f672",
@@ -2102,7 +2131,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "a1d96770e86f",
@@ -2213,7 +2242,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "50d4b188d0a3",
@@ -2240,7 +2269,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "92f20208170d",
@@ -2267,7 +2296,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ae90a6b845a0",
@@ -2294,7 +2323,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "a0c360ede3da",
@@ -2321,7 +2350,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2348,7 +2377,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "d3c155e49b5d",
@@ -2376,7 +2405,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "403c76429287",
@@ -2404,7 +2433,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "0a0f022350d9",
@@ -2486,7 +2515,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "8ea868119967",
@@ -2513,7 +2542,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "966aeee2595b",
@@ -2540,7 +2569,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "e8557452bff2",
@@ -2567,7 +2596,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "977c5832be3c",
@@ -2594,7 +2623,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "1f914dc546c9",
@@ -2922,33 +2951,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "0a65ea33f94c",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Strategic Partners Private Equity Secondaries Summer Analyst (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Private-Equity-Secondaries-Summer-Analyst--London-_43192",
-      "posted_date": "",
-      "description": "43192 | Strategic Partners",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-07-29",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: equity, private equity"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-05"
-    },
-    {
       "id": "985927d66b60",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -2973,7 +2975,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "c5d7eb586f35",
@@ -3000,7 +3002,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "1da43e788089",
@@ -3136,7 +3138,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "d3aaf8beb0de",
@@ -3164,7 +3166,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "5a6ba218b535",
@@ -3191,7 +3193,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "897e2d7e1981",
@@ -3402,7 +3404,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "a92510c0711e",
@@ -3429,7 +3431,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "61a8875c151c",
@@ -3455,7 +3457,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "bac21fa1e47f",
@@ -3481,7 +3483,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "ed698f6f6015",
@@ -3508,32 +3510,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-14"
-    },
-    {
-      "id": "7b0f5b784e66",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Business Development - Mars 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Business-Development---Mars-2027_JR016794",
-      "posted_date": "Posted 14 Days Ago",
-      "description": "JR016794",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-18"
     },
     {
       "id": "54db5f338f2f",
@@ -3846,7 +3822,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "baffd71bede1",
@@ -3900,7 +3876,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "expired": true,
@@ -3933,7 +3909,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "expired": true,
@@ -3966,7 +3942,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "expired": true,
@@ -3998,7 +3974,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "e76b03b36a19",
@@ -4049,7 +4025,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "781dcefbbb09",
@@ -4074,7 +4050,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-20"
     },
     {
       "id": "f6b7c3feca7f",
@@ -5350,12 +5326,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 135,
+    "total_jobs": 134,
     "new_today": 0,
     "high_match": 8,
     "firms_scraped": 19,
     "firms_failed": 13,
-    "firms_empty": 11,
+    "firms_empty": 10,
     "firms_total": 76
   }
 }
