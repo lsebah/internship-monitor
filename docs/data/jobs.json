@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-21T16:45:47.473614+00:00",
+  "last_updated": "2026-12-21T20:31:46.450195+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
-      "count": 6,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "count": 9,
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Citi": {
-      "status": "success",
-      "count": 4,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Deutsche Bank": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Santander": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -99,32 +99,32 @@
     },
     "Lombard Odier": {
       "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "count": 0,
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "State Street": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Invesco": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "error",
       "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,18 +206,18 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "error",
-      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+      "timestamp": "2026-12-21T20:31:46.450195+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -1687,6 +1687,34 @@
       "last_seen": "2026-12-08"
     },
     {
+      "id": "2752d14ffd09",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Investment Management Off-cycle Internship - Global Sales Support (Madrid)",
+      "location": "Madrid",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22373-2027-Investment-Management-Off-cycle-Internship-Global-Sales-Support-Madrid/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-10-16",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Domain: sales",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
+    },
+    {
       "id": "6452a47abd58",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1713,34 +1741,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "2752d14ffd09",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-cycle Internship - Global Sales Support (Madrid)",
-      "location": "Madrid",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22373-2027-Investment-Management-Off-cycle-Internship-Global-Sales-Support-Madrid/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-10-16",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
-        "Domain: sales",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
     },
     {
       "id": "a20be1015b59",
@@ -1938,33 +1938,6 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "8973da24c4b9",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-cycle Internship - Real Estate Investing (Madrid)",
-      "location": "Madrid",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22231-2027-Investment-Management-Off-cycle-Internship-Real-Estate-Investing-Madrid/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-09-25",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "d9c92a5f606a",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1990,7 +1963,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "8973da24c4b9",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Investment Management Off-cycle Internship - Real Estate Investing (Madrid)",
+      "location": "Madrid",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22231-2027-Investment-Management-Off-cycle-Internship-Real-Estate-Investing-Madrid/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-09-25",
+      "is_new": false,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
     },
     {
       "id": "e075559b8c63",
@@ -2147,7 +2147,7 @@
       "requirements": "",
       "source": "oracle_hcm",
       "first_seen": "2026-12-21",
-      "is_new": true,
+      "is_new": false,
       "match_score": 43,
       "match_reasons": [
         "Location: London",
@@ -2299,6 +2299,33 @@
       "last_seen": "2026-12-21"
     },
     {
+      "id": "92f20208170d",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Investment Management Off-cycle Internship - Office of the COO (London)",
+      "location": "London",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22414-2027-Investment-Management-Off-cycle-Internship-Office-of-the-COO-London/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-11-02",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
+    },
+    {
       "id": "9f9a06b3ba40",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -2380,33 +2407,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "92f20208170d",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-cycle Internship - Office of the COO (London)",
-      "location": "London",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22414-2027-Investment-Management-Off-cycle-Internship-Office-of-the-COO-London/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-11-02",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
     },
     {
       "id": "ae90a6b845a0",
@@ -5354,11 +5354,11 @@
   ],
   "stats": {
     "total_jobs": 135,
-    "new_today": 1,
+    "new_today": 0,
     "high_match": 8,
-    "firms_scraped": 25,
-    "firms_failed": 7,
-    "firms_empty": 15,
+    "firms_scraped": 18,
+    "firms_failed": 14,
+    "firms_empty": 10,
     "firms_total": 76
   }
 }
