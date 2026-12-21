@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-20T19:46:16.688707+00:00",
+  "last_updated": "2026-12-21T16:45:47.473614+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
-      "count": 2,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "count": 3,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
-      "count": 11,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "count": 6,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "status": "success",
+      "count": 4,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
-    },
-    "Deutsche Bank": {
-      "status": "error",
-      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
-    },
-    "Barclays": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+    },
+    "Deutsche Bank": {
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
+    },
+    "Barclays": {
+      "status": "error",
+      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Santander": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Invesco": {
-      "status": "error",
-      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "error",
-      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-20T19:46:16.688707+00:00"
+      "timestamp": "2026-12-21T16:45:47.473614+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "f2e6156ac46f",
@@ -461,7 +461,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "expired": false,
@@ -493,7 +493,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "expired": false,
@@ -525,7 +525,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "c8fcbc0ee543",
@@ -558,26 +558,26 @@
       "last_seen": "2026-12-19"
     },
     {
-      "id": "02b6c0c4f148",
+      "id": "f287bccf8815",
       "bank": "Citi",
       "category": "Investment Bank",
-      "title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027",
+      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
       "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking--Real-Estate--Summer-Analyst--London--United-Kingdom-2027_26998422",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
       "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brains behind our work:\nYou’re ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility and career growth is not a question of if, but when.\nCiti is looking for Summer Analysts to join the Investment Banking Real Estate team in London. The Investment Banking group advises corporate clients who want to raise funds in capital markets and who need strategic support in financial transactions. Initiatives you may be working on with clients include mergers, acquisitions, divestitures, financial restructurings, underwriting and distributing equity, debt and derivative securities. If none of these terms make sense right now, that’s ok! Our internship is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed:\nWe’re committed to teaching you the ropes. The 10-week summer analyst program starts in June 2027 and begins with a one-week training program in London. After which, you will join the UK, Europe and MEA Real Estate Investment Banking Team to support a growing business and be fully integrated to the team during your internship. Successful summer analysts will be considered for a full-time position after graduation.\nYour time here will look something like this:\nCollect and analyse company information to assist transactions, including conducting industry    research, revising and organizing financial data.\nAnalyse financial data and develop financial models including company valuations, discounted cash flow analysis, financing and comparative analyses.\nCreate and finalize new business development presentations.\nCoordinate tasks with internal and external working teams.\nPrepare required internal documentation e.g. control and compliance regulations.\nWe want to hear from you if:\nYou are in your penultimate/final year of university.\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nYou have an interest in business.\nYou are fluent in a 2nd language (this is desirable but not essential).\nWho we think will be a great fit:\nWe’re lookin",
-      "start_date": "2026-10-22",
+      "description": "You're the brains behind our work.\nYou’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s Banking Group is looking for summer analysts to join the Financing team in London. The Financing business works with our corporate and government clients to develop structure and implement financing packages to meet their capital needs. The division is comprised of over 20 different groups that provide many traditional Investment Banking experiences (managing client relationships and working with them to develop strategic and tactical financing plans), while also incorporating a heavy focus on the ever-changing markets, similar to Sales & Trading.\nWe provide you with the knowledge and skills you need to succeed.\nWe’re committed to teaching you the ropes. The Financing summer analyst program trains and grows key players in today’s changing economic environment, and will equip them with the knowledge and training they need to help companies and governments raise capital in new and innovative ways. The 10 week summer analyst program starts in June and will kick off with a week of training. Successful summer analysts will be considered for a full time position after graduation.\nYour time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...\nYou are in your penultimate/final year of university\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nWho we think will be a great fit...\nIf you enjoy deconstructing and analyzing new situations, value and hard work creativity, and are motivated by creating a lasting impact with clients, the Citi CM analyst program is a great step in your career. A dedication to learning and a true passion for the business are vital. As industries all over the globe continue to restructure and grow, we are hiring professi",
+      "start_date": "2026-09-09",
       "time_type": "Full time",
-      "duration": "",
-      "requirements": "Your time here will look something like this:\nCollect and analyse company information to assist transactions, including conducting industry    research, revising and organizing financial data.\nAnalyse financial data and develop financial models including company valuations, discounted cash flow analysis, financing and comparative analyses.\nCreate and finalize new business development presentations.\nCoordinate tasks with internal and external working teams.\nPrepare required internal documentation e.g. control and compliance regulations.",
+      "duration": "10 week",
+      "requirements": "Your time here will look something like this...\nDemonstrate ways to limit interest rates and credit risk through the use of derivatives.\nOriginate, market, structure, and execute fixed income and equity transactions.\nWork and interact with corporate clients\nContribute to overall fixed income and equity relationships\nWe want to hear from you if...",
       "source": "workday",
-      "first_seen": "2026-10-01",
+      "first_seen": "2026-09-09",
       "is_new": false,
       "match_score": 67,
       "match_reasons": [
         "Location: London",
         "Type: Internship/Stage",
-        "Domain: banking, investment banking, capital markets",
+        "Domain: banking, investment banking, risk",
         "Level: Undergraduate",
         "Markets (Equities / FICC / Structuration)",
         "Track privilégié: Corporate / Banking"
@@ -585,7 +585,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "5eae3a1360d8",
@@ -612,7 +612,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "53fd0a268227",
@@ -760,7 +760,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "expired": false,
@@ -791,7 +791,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "ecd710d7c273",
@@ -996,7 +996,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "f608f51d47f0",
@@ -1022,7 +1022,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "7b0f5b784e66",
@@ -1080,7 +1080,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "98836783533b",
@@ -1109,7 +1109,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "d23c22f2c608",
@@ -1138,7 +1138,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "0a7e933c328f",
@@ -1167,7 +1167,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "3a506648372b",
@@ -1196,7 +1196,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "ba58a05065e4",
@@ -1225,7 +1225,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "54fe2bb80d15",
@@ -1254,7 +1254,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "3384a9189adf",
@@ -1283,7 +1283,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "794fad16fec1",
@@ -1312,7 +1312,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "c65abc301ee0",
@@ -1368,7 +1368,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "008f6ad9ee31",
@@ -1453,7 +1453,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "4afd6bda4507",
@@ -1511,7 +1511,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "9d8391b790ba",
@@ -1539,7 +1539,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "f27c1058affc",
@@ -1596,7 +1596,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "c3aa4e0d0010",
@@ -1605,7 +1605,7 @@
       "title": "AI Innovation Intern (Private Banking) - 6 months",
       "location": "Madrid",
       "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
-      "posted_date": "Posted 13 Days Ago",
+      "posted_date": "Posted 14 Days Ago",
       "description": "A career at\nLombard Odier\nmeans working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 billion and operating from over 25 offices across 4 continents.\nWith a history spanning over 230 years,\nLombard Odier\nis an investment house providing a comprehensive offering of discretionary and advisory portfolio management, wealth services and custody. We also offer asset management services and investment strategies through\nLombard Odier Investment Managers\nand provide advanced banking technology to other financial institutions.\n“Rethink Everything” is our philosophy\n– it is at the heart of everything we do. We have grown stronger through more than 40 financial crises by rethinking the world around us to provide a fresh investment perspective for our clients.\nJoin our Private Banking Front Office and play an active role in the adoption of AI technologies. You will help bankers leverage Microsoft Copilot, identify automation opportunities, develop practical resources, and contribute to transforming the way teams work.\nAI Innovation Intern (Private Banking) - 6 months\nStarting February 2027\nYour Role\nAI Adoption & Support\nSupport bankers in the effective use of Microsoft Copilot and other approved AI tools.\nShare practical use cases, prompts, and productivity tips.\nIdentify opportunities to simplify day-to-day activities through AI.\nTraining & Knowledge Sharing\nOrganize short demonstrations and training sessions.\nCreate user guides, FAQs, and best-practice materials.\nHelp maintain a repository of prompts and AI resources.\nProcess Improvement & Automation\nAssist in automating recurring tasks, reports, presentations, and internal communications.\nDevelop templates and standardized workflows.\nSupport initiatives aimed at reducing manual and administrative work.\nInformation & Content Support\nHelp monitor relevant industry news and market developments.\nSupport the preparation of internal newsletters, summaries, and presentations.\nMaintain a centralized library of useful documents and resources.\nYour Profile\nUniversity student or recent graduate.\nStrong interest in AI, technology, and productivity tools.\nProficient in Microsoft 365.\nOrganized, proactive, and eager to learn.\nStrong communication and collaboration skills.\nSuccess Measures\nIncreased ad",
       "start_date": "2026-12-07",
       "time_type": "Full time",
@@ -1628,7 +1628,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "678471e99275",
@@ -1687,34 +1687,6 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "2752d14ffd09",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-cycle Internship - Global Sales Support (Madrid)",
-      "location": "Madrid",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22373-2027-Investment-Management-Off-cycle-Internship-Global-Sales-Support-Madrid/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-10-16",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
-        "Domain: sales",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
-    },
-    {
       "id": "6452a47abd58",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1736,6 +1708,34 @@
         "Type: Internship/Stage",
         "Duration: 6-month / off-cycle",
         "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "2752d14ffd09",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Investment Management Off-cycle Internship - Global Sales Support (Madrid)",
+      "location": "Madrid",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22373-2027-Investment-Management-Off-cycle-Internship-Global-Sales-Support-Madrid/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-10-16",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Domain: sales",
+        "Duration: 6-month / off-cycle"
       ],
       "match_class": "moderate",
       "excluded": false,
@@ -1768,7 +1768,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "fcb2ac675a49",
@@ -1796,7 +1796,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "62891f0f8d5d",
@@ -1824,7 +1824,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "e77d0aba07dc",
@@ -1938,33 +1938,31 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "640d21f7566f",
-      "bank": "Citi",
+      "id": "8973da24c4b9",
+      "bank": "Morgan Stanley",
       "category": "Investment Bank",
-      "title": "Client - Citi Research, Summer Analyst, London - United Kingdom, 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Client---Citi-Research--Summer-Analyst--London---United-Kingdom--2027_26994966",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "You're the brains behind our work.\nYou're ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it's honing your skills or building your network, we know that success can't come without growth. Our programmes equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when.\nCiti’s Client organization is looking for Summer Intern to join the Research team in London June-August 2027 for 10 weeks. Citi provides world-class products and financing solutions for corporations, governments, and institutional and retail investors through our dominant underwriting capabilities. Our global platform, broad product knowledge and on-the-ground local markets expertise coupled with complementary strengths in technology and distribution allows us to offer clients a wide range of comprehensive financial solutions. We address their needs by leveraging our products in currencies, sectors, geographies and asset classes; given the unparalleled breadth and depth of our global platform, Citi is able to consistently provide clients with innovative solutions regardless of complexity.\nYour time here will look something like this...\nWorking with a team covering a specific industry or macro area for the entirety of the summer, including involvement in the day-to-day responsibilities of an intern.\nDevelop a thorough understanding of financial markets. Learn to identify and analyse trends with the goal of producing cutting edge research and actionable recommendations.\nLearn to collect, outline and explain information giving insights that drive creative solutions.\nTake on various projects the team assigns.\nCreate, update and maintain economic or financial spreadsheets, quantitative models and databases of assigned companies.\nRefresh marketing handouts and assist with ad-hoc client requests.\nShadow Analysts by attending company and industry meetings as well as industry conferences.\nWe provide you with the knowledge and skills you need to succeed.\nThe 10 week summer analyst program starts in June and begins with an introduction to Citi and Research. You will then join a team where you will gain a experience by working on a projects as well as attending speaker presentations. High performing summer analysts will be considered for a full time position in 2028 after graduation.\nWe want ",
-      "start_date": "2026-10-09",
-      "time_type": "Full time",
-      "duration": "10 weeks",
-      "requirements": "We want to hear from you if...\nYou are due to graduating in Summer 2028\nOn course to achieve a 2.1 at undergraduate level in any degree discipline.\nYou are creative in solving problems and are intellectually curious\nYou are hard-working and diligent\nYou are enthusiastic, quick-thinking and able to juggle multiple tasks simultaneously",
-      "source": "workday",
-      "first_seen": "2026-10-09",
+      "title": "2027 Investment Management Off-cycle Internship - Real Estate Investing (Madrid)",
+      "location": "Madrid",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22231-2027-Investment-Management-Off-cycle-Internship-Real-Estate-Investing-Madrid/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-09-25",
       "is_new": false,
-      "match_score": 47,
+      "match_score": 43,
       "match_reasons": [
-        "Location: London",
+        "Location: Madrid (preferred)",
         "Type: Internship/Stage",
-        "Domain: research",
-        "Level: Undergraduate",
-        "Markets (Equities / FICC / Structuration)"
+        "Duration: 6-month / off-cycle"
       ],
-      "match_class": "moderate",
+      "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "d9c92a5f606a",
@@ -1987,33 +1985,6 @@
         "Location: London",
         "Type: Internship/Stage",
         "Domain: sales",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
-    },
-    {
-      "id": "8973da24c4b9",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-cycle Internship - Real Estate Investing (Madrid)",
-      "location": "Madrid",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22231-2027-Investment-Management-Off-cycle-Internship-Real-Estate-Investing-Madrid/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-09-25",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
         "Duration: 6-month / off-cycle"
       ],
       "match_class": "low",
@@ -2103,7 +2074,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "df964aa5f672",
@@ -2131,7 +2102,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "a1d96770e86f",
@@ -2162,6 +2133,34 @@
       "last_seen": "2026-12-11"
     },
     {
+      "id": "a09c6c5db9ce",
+      "bank": "JP Morgan",
+      "category": "Investment Bank",
+      "title": "2027 Applied Research Internship - Associate Program",
+      "location": "LONDON, United Kingdom",
+      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817824",
+      "posted_date": "2026-12-21",
+      "description": "2027 Applied Research Associate - 6 months Summer Associate\n",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oracle_hcm",
+      "first_seen": "2026-12-21",
+      "is_new": true,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: research",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
+    },
+    {
       "id": "ea9911170369",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -2188,6 +2187,34 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-17"
+    },
+    {
+      "id": "02b6c0c4f148",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking--Real-Estate--Summer-Analyst--London--United-Kingdom-2027_26998422",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "26998422",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-01",
+      "is_new": false,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
     },
     {
       "id": "03683a24257b",
@@ -2242,7 +2269,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "50d4b188d0a3",
@@ -2269,7 +2296,90 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "9f9a06b3ba40",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Investment Management Off-Cycle Internship - Real Estate Investing (Paris)",
+      "location": "Paris",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21762-2027-Investment-Management-Off-Cycle-Internship-Real-Estate-Investing-Paris/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "d3c155e49b5d",
+      "bank": "Bank of America",
+      "category": "Investment Bank",
+      "title": "Global Capital Markets, Debt Capital Markets, 2027 Apprentice within the Global Corporate &amp; Investment Banking Division – London",
+      "location": "London United Kingdom",
+      "url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15328-Global-Capital-Markets-Debt-Capital-Markets-2027-Apprentice-within-the-Global-Corporate-Investment-Banking-Division-London/en-GB",
+      "posted_date": "",
+      "description": "EMEA Global Capital Markets, Debt Capital Markets, 2027 Apprentice within the Global Corporate &amp; Investment Banking Division London, UK About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of",
+      "start_date": "",
+      "time_type": "Apprenticeship",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-11-30",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: London",
+        "Domain: banking, investment banking, capital markets",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
+    },
+    {
+      "id": "403c76429287",
+      "bank": "Bank of America",
+      "category": "Investment Bank",
+      "title": "Investment Banking H2-2027 Off-Cycle Analyst - Paris",
+      "location": "Paris France",
+      "url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14671-Investment-Banking-H2-2027-Off-Cycle-Analyst-Paris/en-GB",
+      "posted_date": "",
+      "description": "Investment Banking H2-2027, Off-Cycle Analyst Paris, France About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering f",
+      "start_date": "",
+      "time_type": "Off-cycle internship",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-12-10",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Domain: banking, investment banking",
+        "Duration: 6-month / off-cycle",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-21"
     },
     {
       "id": "92f20208170d",
@@ -2346,89 +2456,6 @@
         "Location: London",
         "Type: Internship/Stage",
         "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
-    },
-    {
-      "id": "9f9a06b3ba40",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-Cycle Internship - Real Estate Investing (Paris)",
-      "location": "Paris",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21762-2027-Investment-Management-Off-Cycle-Internship-Real-Estate-Investing-Paris/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
-    },
-    {
-      "id": "d3c155e49b5d",
-      "bank": "Bank of America",
-      "category": "Investment Bank",
-      "title": "Global Capital Markets, Debt Capital Markets, 2027 Apprentice within the Global Corporate &amp; Investment Banking Division – London",
-      "location": "London United Kingdom",
-      "url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/15328-Global-Capital-Markets-Debt-Capital-Markets-2027-Apprentice-within-the-Global-Corporate-Investment-Banking-Division-London/en-GB",
-      "posted_date": "",
-      "description": "EMEA Global Capital Markets, Debt Capital Markets, 2027 Apprentice within the Global Corporate &amp; Investment Banking Division London, UK About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of",
-      "start_date": "",
-      "time_type": "Apprenticeship",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-11-30",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: London",
-        "Domain: banking, investment banking, capital markets",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
-    },
-    {
-      "id": "403c76429287",
-      "bank": "Bank of America",
-      "category": "Investment Bank",
-      "title": "Investment Banking H2-2027 Off-Cycle Analyst - Paris",
-      "location": "Paris France",
-      "url": "https://bankcampuscareers.tal.net/vx/mobile-0/brand-4/candidate/so/pm/1/pl/1/opp/14671-Investment-Banking-H2-2027-Off-Cycle-Analyst-Paris/en-GB",
-      "posted_date": "",
-      "description": "Investment Banking H2-2027, Off-Cycle Analyst Paris, France About Us At Bank of America, we are guided by a common purpose to help make financial lives better through the power of every connection. We do this by driving Responsible Growth and delivering f",
-      "start_date": "",
-      "time_type": "Off-cycle internship",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-12-10",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Domain: banking, investment banking",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
       ],
       "match_class": "low",
       "excluded": false,
@@ -2515,7 +2542,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "8ea868119967",
@@ -2542,7 +2569,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "966aeee2595b",
@@ -2569,7 +2596,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "e8557452bff2",
@@ -2596,7 +2623,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "977c5832be3c",
@@ -2623,7 +2650,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "1f914dc546c9",
@@ -2975,7 +3002,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "c5d7eb586f35",
@@ -3002,7 +3029,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "1da43e788089",
@@ -3138,7 +3165,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "d3aaf8beb0de",
@@ -3166,7 +3193,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "5a6ba218b535",
@@ -3193,7 +3220,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "897e2d7e1981",
@@ -3223,31 +3250,31 @@
       "last_seen": "2026-12-08"
     },
     {
-      "id": "f287bccf8815",
+      "id": "640d21f7566f",
       "bank": "Citi",
       "category": "Investment Bank",
-      "title": "Banking, Financing, Summer Analyst, London - United Kingdom 2027",
+      "title": "Client - Citi Research, Summer Analyst, London - United Kingdom, 2027",
       "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Financing--Summer-Analyst--London---United-Kingdom-2027_26993182",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Client---Citi-Research--Summer-Analyst--London---United-Kingdom--2027_26994966",
       "posted_date": "Posted 30+ Days Ago",
-      "description": "26993182",
+      "description": "26994966",
       "start_date": "",
       "time_type": "",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-09-09",
+      "first_seen": "2026-10-09",
       "is_new": false,
       "match_score": 33,
       "match_reasons": [
         "Location: London",
         "Type: Internship/Stage",
-        "Domain: banking"
+        "Domain: research"
       ],
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "4ddccad034f9",
@@ -3404,7 +3431,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "a92510c0711e",
@@ -3431,7 +3458,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "61a8875c151c",
@@ -3457,7 +3484,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "bac21fa1e47f",
@@ -3483,7 +3510,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "ed698f6f6015",
@@ -3822,7 +3849,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "baffd71bede1",
@@ -3858,7 +3885,7 @@
       "location": "London",
       "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
       "posted_date": "2026-12-17",
-      "description": "About Man Group\nMan Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment strategies are underpinned by deep research and span public and private markets, across all major asset classes, with a significant focus on alternatives. Man Group takes a partnership approach to working with clients, establishing deep connections and creating tailored solutions to meet their investment goals and those of the millions of retirees and savers they represent.\nHeadquartered in London, we manage $253.6 billion* and operate across multiple offices globally. Man Group plc is listed on the London Stock Exchange under the ticker EMG.LN and is a constituent of the FTSE 250 Index. Further information can be found at\nwww.man.com\nAt Man Group, we respect your privacy and we are committed to protecting and safeguarding your Personal Data. We have developed policies and processes which are designed to provide for the security and integrity of your Personal Data. We are committed to Processing your Personal Data fairly and lawfully, and being open and transparent about such Processing. For further information on how we process your data, please see the privacy notice for applicants\nhere.\n* As at 30 June 2026\nAbout Man AHL:\nMan AHL is a team of researchers, developers and traders of systematic investment strategies. We apply scientific rigour and robust technology to diverse collections of data and hundreds of global markets. Through our innovative and collaborative culture, we aim to generate returns for our clients across a range of diversified products.\nThe open and collaborative nature of Man AHL makes it an ideal place to learn and develop as a Junior Quantitative Researcher. Successful candidates will have the opportunity to work on meaningful projects early on.\nQuant Researcher Internship Programme\nWe are offering a\n6-month Off-Cycle internship\n(able to accommodate a start date depending on individual circumstance), both providing hands-on exposure to these same core quantitative research areas.\nA formal training programme will be provided for participants at the commencement of the programme to introduce them to the key concepts and techniques used in the role. All participants will be provided with a mentor to help guide their development throughout the programme.\nWho are",
+      "description": "About Man Group\nMan Group is a global alternative investment management firm focused on pursuing outperformance for sophisticated clients via our Systematic, Discretionary and Solutions offerings. Powered by talent and advanced technology, our single and multi-manager investment strategies are underpinned by deep research and span public and private markets, across all major asset classes, with a significant focus on alternatives. Man Group takes a partnership approach to working with clients, establishing deep connections and creating tailored solutions to meet their investment goals and those of the millions of retirees and savers they represent.\nHeadquartered in London, we manage $270.9 billion* and operate across multiple offices globally. Man Group plc is listed on the London Stock Exchange under the ticker EMG.LN and is a constituent of the FTSE 250 Index. Further information can be found at\nwww.man.com\nAt Man Group, we respect your privacy and we are committed to protecting and safeguarding your Personal Data. We have developed policies and processes which are designed to provide for the security and integrity of your Personal Data. We are committed to Processing your Personal Data fairly and lawfully, and being open and transparent about such Processing. For further information on how we process your data, please see the privacy notice for applicants\nhere.\n* As at 30 September 2026\nAbout Man AHL:\nMan AHL is a team of researchers, developers and traders of systematic investment strategies. We apply scientific rigour and robust technology to diverse collections of data and hundreds of global markets. Through our innovative and collaborative culture, we aim to generate returns for our clients across a range of diversified products.\nThe open and collaborative nature of Man AHL makes it an ideal place to learn and develop as a Junior Quantitative Researcher. Successful candidates will have the opportunity to work on meaningful projects early on.\nQuant Researcher Internship Programme\nWe are offering a\n6-month Off-Cycle internship\n(able to accommodate a start date depending on individual circumstance), both providing hands-on exposure to these same core quantitative research areas.\nA formal training programme will be provided for participants at the commencement of the programme to introduce them to the key concepts and techniques used in the role. All participants will be provided with a mentor to help guide their development throughout the programme.\nWh",
       "duration": "",
       "requirements": "PhD or Masters in a quantitative subject\nDesire to learn and understand the structure and drivers of returns in financial markets\nA demonstrable interest in algorithmic trading, financial derivatives, and markets in general\nIndependent research experience\nPractical coding experience in a scripting language such as Python is preferred, though not essential\nAware of what statistical and mathematical tools and techniques are available and able to independently decide what is appropriate to use in which circumstances",
       "source": "greenhouse",
@@ -3876,7 +3903,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "expired": true,
@@ -3909,7 +3936,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "expired": true,
@@ -3942,7 +3969,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "expired": true,
@@ -3974,7 +4001,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "e76b03b36a19",
@@ -4025,7 +4052,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "781dcefbbb09",
@@ -4050,7 +4077,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-21"
     },
     {
       "id": "f6b7c3feca7f",
@@ -4078,7 +4105,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-19"
+      "last_seen": "2026-12-21"
     }
   ],
   "direct_links": [
@@ -5326,12 +5353,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 134,
-    "new_today": 0,
+    "total_jobs": 135,
+    "new_today": 1,
     "high_match": 8,
-    "firms_scraped": 21,
-    "firms_failed": 11,
-    "firms_empty": 11,
+    "firms_scraped": 25,
+    "firms_failed": 7,
+    "firms_empty": 15,
     "firms_total": 76
   }
 }
