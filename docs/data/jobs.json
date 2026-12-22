@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-21T22:49:47.097264+00:00",
+  "last_updated": "2026-12-22T14:53:08.924753+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
-      "count": 9,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "count": 10,
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Citi": {
       "status": "error",
       "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Wells Fargo": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Deutsche Bank": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "BBVA": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Santander": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Invesco": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-21T22:49:47.097264+00:00"
+      "timestamp": "2026-12-22T14:53:08.924753+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "f2e6156ac46f",
@@ -461,7 +461,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "expired": false,
@@ -493,7 +493,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "expired": false,
@@ -525,7 +525,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "c8fcbc0ee543",
@@ -612,7 +612,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "53fd0a268227",
@@ -760,7 +760,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "expired": false,
@@ -791,7 +791,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "ecd710d7c273",
@@ -996,7 +996,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "f608f51d47f0",
@@ -1022,7 +1022,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "7b0f5b784e66",
@@ -1080,7 +1080,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "98836783533b",
@@ -1109,7 +1109,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "d23c22f2c608",
@@ -1138,7 +1138,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "0a7e933c328f",
@@ -1167,7 +1167,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "3a506648372b",
@@ -1196,7 +1196,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "ba58a05065e4",
@@ -1225,7 +1225,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "54fe2bb80d15",
@@ -1254,7 +1254,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "3384a9189adf",
@@ -1283,7 +1283,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "794fad16fec1",
@@ -1312,7 +1312,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "c65abc301ee0",
@@ -1368,7 +1368,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "008f6ad9ee31",
@@ -1453,7 +1453,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "4afd6bda4507",
@@ -1511,7 +1511,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "9d8391b790ba",
@@ -1539,7 +1539,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "f27c1058affc",
@@ -1596,7 +1596,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "c3aa4e0d0010",
@@ -1712,7 +1712,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "6452a47abd58",
@@ -1740,7 +1740,35 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
+    },
+    {
+      "id": "b86b3fdb671d",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Equity Research Off-Cycle Internship (London)",
+      "location": "London",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21517-2027-Equity-Research-Off-Cycle-Internship-London/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2026-12-22",
+      "is_new": true,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: equity, research",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-22"
     },
     {
       "id": "a20be1015b59",
@@ -1768,7 +1796,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "fcb2ac675a49",
@@ -1796,7 +1824,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "62891f0f8d5d",
@@ -1824,7 +1852,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "e77d0aba07dc",
@@ -1963,7 +1991,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "8973da24c4b9",
@@ -1990,7 +2018,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "e075559b8c63",
@@ -2074,7 +2102,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "df964aa5f672",
@@ -2102,7 +2130,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "a1d96770e86f",
@@ -2158,7 +2186,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "ea9911170369",
@@ -2269,7 +2297,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "50d4b188d0a3",
@@ -2296,7 +2324,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "92f20208170d",
@@ -2323,7 +2351,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2350,7 +2378,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "d3c155e49b5d",
@@ -2378,7 +2406,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "403c76429287",
@@ -2406,7 +2434,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "ae90a6b845a0",
@@ -2542,7 +2570,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "8ea868119967",
@@ -2569,7 +2597,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "966aeee2595b",
@@ -2596,7 +2624,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "e8557452bff2",
@@ -2623,7 +2651,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "977c5832be3c",
@@ -2650,34 +2678,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
-    },
-    {
-      "id": "1f914dc546c9",
-      "bank": "BBVA",
-      "category": "Bank",
-      "title": "Engineering & AI Operations Off-Cycle Internship",
-      "location": "BBVA, One Canada Square (44th Floor), Canary Wharf\n London, E14 5AA (UK)",
-      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/BBVA-One-Canada-Square-44th-Floor-Canary-Wharf--London-E14-5AA-UK/Business-Administration-Intern---Engineering_JR00116970",
-      "posted_date": "Posted 11 Days Ago",
-      "description": "JR00116970",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-06",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-07"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "8ebc0c5bae64",
@@ -3002,7 +3003,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "c5d7eb586f35",
@@ -3029,7 +3030,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "1da43e788089",
@@ -3165,7 +3166,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "d3aaf8beb0de",
@@ -3193,7 +3194,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "5a6ba218b535",
@@ -3220,7 +3221,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "897e2d7e1981",
@@ -3431,7 +3432,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "a92510c0711e",
@@ -3458,7 +3459,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "61a8875c151c",
@@ -3484,7 +3485,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "bac21fa1e47f",
@@ -3510,7 +3511,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "ed698f6f6015",
@@ -3589,32 +3590,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-17"
-    },
-    {
-      "id": "6e43de78ff49",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Technology - Application Development, Summer Analyst, United Kingdom - London, 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Technology---Application-Development--Summer-Analyst--United-Kingdom---London--2027_261007037",
-      "posted_date": "Posted 28 Days Ago",
-      "description": "261007037",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-03",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-07"
     },
     {
       "id": "bc4a6f629d2d",
@@ -3849,7 +3824,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "baffd71bede1",
@@ -3903,7 +3878,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "expired": true,
@@ -3936,7 +3911,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "expired": true,
@@ -3969,7 +3944,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "expired": true,
@@ -4001,7 +3976,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "e76b03b36a19",
@@ -4052,7 +4027,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "781dcefbbb09",
@@ -4077,7 +4052,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-22"
     },
     {
       "id": "f6b7c3feca7f",
@@ -5353,12 +5328,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 135,
-    "new_today": 0,
+    "total_jobs": 134,
+    "new_today": 1,
     "high_match": 8,
-    "firms_scraped": 25,
-    "firms_failed": 7,
-    "firms_empty": 16,
+    "firms_scraped": 17,
+    "firms_failed": 15,
+    "firms_empty": 9,
     "firms_total": 76
   }
 }
