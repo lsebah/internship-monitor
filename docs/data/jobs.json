@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-22T21:14:00.086205+00:00",
+  "last_updated": "2026-12-23T14:44:57.576602+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "BBVA": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Santander": {
-      "status": "error",
-      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "State Street": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "error",
       "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-22T21:14:00.086205+00:00"
+      "timestamp": "2026-12-23T14:44:57.576602+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,37 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "f2e6156ac46f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Infrastructure Nature-Based Solutions Stage - Janvier 2027 I Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Infrastructure-Nature-Based-Solutions-Stage---Janvier-2027-I-Paris--M-F-_JR1002116",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Département : Infrastructure Capital Natural (NBS)\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Janvier 2027\nA propos de l’équipe\nLa mission couvrira les activités propres à un fonds d’investissement Infrastructure ainsi que des missions spécifiques au Capital Naturel. Cette stratégie vise l’investissement dans des projets de reforestation dont le sous-jacent est la vente de crédits carbone. Les géographies d’investissement visées sont principalement l’Amérique latine, l’Afrique ainsi que l’Asie du Sud-Est. La classe d’actifs a été développée au sein d’Ardian Infrastructure depuis un an et correspond à une expertise à part entière. En raison de la nature nouvelle de l’initiative, le stage offre un haut niveau d’exposition à l’investissement. L’expérience professionnelle et la capacité d’autonomie sont valorisées. Enfin, le candidat devra montrer un fort intérêt pour le marché carbone.\nInvestissement\n:\nConstruction de modèles financiers de valorisation de projets : prévisions, optimisation de la structure financière, études de sensibilité par actif ou sur portefeuille,\nPréparation de synthèses de valorisation présentées à l’ensemble de l’équipe\nParticipation aux processus de Due Diligence (aspects financiers principalement)\nSuivi de marché des acteurs du marché du carbone\nParticipation à l’élaboration de présentation pour le Fundraising\nUtilisation et créations de modèles uniques et propre au financement de projet en capital naturel\nMissions transverses :\nAnalyse de nouveaux périmètres d’investissement (nouveaux pays ou secteurs)\nAnalyse des principales transactions réalisées dans différents secteurs au cours des derniers mois\nCompétences requises\nRigueur\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nEfficacité\nLe profil\n3ème année (stage de fin d’études) ou 2ème année (2ème stage de césure)\nGrande école d’ingénieur ou de commerce\nAnglais courant indispensable\nUne première expérience en stage en private equity fund, M&A ou Structure/Leveraged Finance team est appréciée\nBonne connaissance des modèles financiers\nBonne maîtrise d’Excel exigée\nUne culture du marché du carbone volontaire est appréciée\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. Th",
-      "start_date": "2026-09-07",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 73,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, M&A, equity",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": false,
@@ -461,7 +431,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": false,
@@ -493,7 +463,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": false,
@@ -525,7 +495,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "c8fcbc0ee543",
@@ -612,7 +582,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "53fd0a268227",
@@ -642,35 +612,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "cddb50970453",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Infrastructure-Stage---Juillet-ou-Septembre-2027---Paris--H-F-_JR1002323",
-      "posted_date": "Posted 29 Days Ago",
-      "description": "Département : Infrastructure\nDurée : 6 mois\nLieu : Paris\nDébut du stage :Juillet ou Septembre 2027\nLe rôle\nLa mission couvrira toutes les activités propres à un fonds d’investissement Infrastructure :\nInvestissement :\nAssistance aux directeurs d’investissement lors de nouvelles transactions (acquisitions de sociétés)\nConstruction de modèles financiers de valorisation d’entreprises (sous Excel) : prévisions, optimisation de la structure financière, études de sensibilité par actif ou sur portefeuille,\nPréparation de synthèses de valorisation présentées à l’ensemble de l’équipe\nParticipation aux processus de Due Diligence (aspects financiers principalement)\nAsset Management / Gestion d‘actifs :\nSupport aux analystes dans le suivi des sociétés dans lesquelles le fonds a déjà investi\nMissions transverses :\nAnalyse de nouveaux périmètres d’investissement (nouveaux pays ou secteurs)\nAnalyse des principales transactions réalisées dans différents secteurs au cours des derniers mois\nCompétences requises\nRigueur\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nEfficacité\nLe profil\n3ème année (stage de fin d’études) ou 2ème année (2ème stage de césure)\nGrande école d’ingénieur ou de commerce\nAnglais courant indispensable\nUne première expérience en stage en private equity fund, M&A ou Structure/Leveraged Finance team est appréciée\nBonne connaissance des modèles financiers\nBonne maîtrise d’Excel exigée\nA propos de l’équipe\nArdian Infrastructure est un leader mondial dans le domaine des infrastructures essentielles. Forte de\n21 milliards de dollars d’actifs gérés ou conseillés\n, Ardian Infrastructure investit dans un ensemble complet d’actifs indispensables aux populations, notamment dans les secteurs de l’énergie, des transports et des télécommunications.\nBasée à Paris, Londres, Luxembourg, Milan, Madrid, New York et Santiago, l’équipe a établi des relations de confiance et développé une compréhension approfondie de la manière dont la numérisation et le changement climatique transforment le secteur. À cet égard, les\n50 professionnels de l’investissement\ns’engagent à encourager l’innovation et à anticiper l’avenir des infrastructures.\nLa stratégie d’Ardian Infrastructure consiste à développer un portefeuille significatif d’énergies renouvelables et à déployer des politiques d’efficacité énergétique dans l’ensemble des entreprises du portefeuille.\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de tra",
-      "start_date": "2026-11-09",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-09",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, asset management, M&A",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
     },
     {
       "id": "da795d0cc990",
@@ -703,35 +644,6 @@
       "last_seen": "2026-12-16"
     },
     {
-      "id": "8fe9f7cb19f1",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Infrastructure Nature-Based Solutions Stage - Mars 2027 I Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Infrastructure-Nature-Based-Solutions-Stage---Mars-2027-I-Paris--M-F-_JR1002117",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Département : Infrastructure Capital Natural (NBS)\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Mars 2027\nA propos de l’équipe\nLa mission couvrira les activités propres à un fonds d’investissement Infrastructure ainsi que des missions spécifiques au Capital Naturel. Cette stratégie vise l’investissement dans des projets de reforestation dont le sous-jacent est la vente de crédits carbone. Les géographies d’investissement visées sont principalement l’Amérique latine, l’Afrique ainsi que l’Asie du Sud-Est. La classe d’actifs a été développée au sein d’Ardian Infrastructure depuis un an et correspond à une expertise à part entière. En raison de la nature nouvelle de l’initiative, le stage offre un haut niveau d’exposition à l’investissement. L’expérience professionnelle et la capacité d’autonomie sont valorisées. Enfin, le candidat devra montrer un fort intérêt pour le marché carbone.\nInvestissement\n:\nConstruction de modèles financiers de valorisation de projets : prévisions, optimisation de la structure financière, études de sensibilité par actif ou sur portefeuille,\nPréparation de synthèses de valorisation présentées à l’ensemble de l’équipe\nParticipation aux processus de Due Diligence (aspects financiers principalement)\nSuivi de marché des acteurs du marché du carbone\nParticipation à l’élaboration de présentation pour le Fundraising\nUtilisation et créations de modèles uniques et propre au financement de projet en capital naturel\nMissions transverses :\nAnalyse de nouveaux périmètres d’investissement (nouveaux pays ou secteurs)\nAnalyse des principales transactions réalisées dans différents secteurs au cours des derniers mois\nCompétences requises\nRigueur\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nEfficacité\nLe profil\n3ème année (stage de fin d’études) ou 2ème année (2ème stage de césure)\nGrande école d’ingénieur ou de commerce\nAnglais courant indispensable\nUne première expérience en stage en private equity fund, M&A ou Structure/Leveraged Finance team est appréciée\nBonne connaissance des modèles financiers\nBonne maîtrise d’Excel exigée\nUne culture du marché du carbone volontaire est appréciée\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There",
-      "start_date": "2026-09-07",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, M&A, equity",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
       "expired": false,
       "deadline": "",
       "id": "508fe019a909",
@@ -760,7 +672,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": false,
@@ -791,7 +703,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "ecd710d7c273",
@@ -822,36 +734,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-14"
-    },
-    {
-      "id": "b20221207e5a",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "HR Learning Stage - Janvier 2027 I Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Learning-Intern_JR1002186",
-      "posted_date": "Posted 15 Days Ago",
-      "description": "Département : Human Resources – Learning Team\nStage de 6 mois\nLieu : Paris\nDate de début : Janvier 2027\nLe rôle\nRattaché(e) à la Learning Manager, le/la stagiaire sera pleinement intégré(e) à l'équipe et prendra en charge les missions suivantes :\nGestion et animation de la plateforme eLearning (LMS Rise Up)\nGérer les e-learnings obligatoires : inscriptions, mise à jour des contenus et émission des rapports statistiques\nMettre à jour régulièrement le catalogue de formations et assurer la curation de contenus e-learning\nCréer et actualiser des contenus digitaux de formation\nSuivre les inscriptions et analyser les statistiques apprenants\nAssurer la promotion de la plateforme et la communication auprès des collaborateurs\nSuivi du plan de formation et des demandes individuelles\nIdentifier et recenser les besoins de formation des collaborateurs\nGérer les inscriptions et mettre à jour les tableaux de bord de suivi\nAssurer le suivi budgétaire et la mise à jour du plan de formation\nOrganiser les formations récurrentes (SST, lutte anti-incendie, etc.)\nRechercher des programmes adaptés et coordonner les actions de formation intra-entreprise\nTraiter les factures liées aux formation\nMigration des données vers Training Orchestra (TMS)\nSaisir et reporter l'ensemble des données de formation dans l'outil Training Orchestra à partir des fichiers Excel existants (migration Excel → TMS)\nFiabiliser et structurer les données : sessions, participants, organismes, budgets\nContribuer à la montée en qualité de la base de données formation dans l'outil\nProfil\nÉtudiant(e) en Licence 3, Master 1 ou Master 2 en Ressources Humaines, Gestion ou équivalent\nÉcoles de commerce, universités ou Bachelor Assistant de Gestion avec spécialisation RH\nUne première expérience (stage ou alternance) d'au moins 6 mois dans un poste similaire et/ou en digital/création de contenus est appréciée\nCompétences\nRigueur, autonomie et sens de l'organisation\nCréativité et appétence pour la création de contenus digitaux\nDynamisme et curiosité intellectuelle\nExcellentes compétences rédactionnelles\nMaîtrise du Pack Office (Word, Excel, PowerPoint)\nAnglais courant indispensable (environnement international)\nIntérêt pour le secteur de la finance, un plus\nAutres informations\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%)\nTickets restaurant\nTo enhance your recruitment prospects and prepare for po",
-      "start_date": "2026-11-23",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 60,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance",
-        "Level: Undergraduate",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
     },
     {
       "id": "220cf4f2ad8b",
@@ -996,7 +878,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "f608f51d47f0",
@@ -1022,7 +904,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "7b0f5b784e66",
@@ -1080,7 +962,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "98836783533b",
@@ -1109,7 +991,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "d23c22f2c608",
@@ -1138,7 +1020,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "0a7e933c328f",
@@ -1167,7 +1049,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "3a506648372b",
@@ -1196,7 +1078,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "ba58a05065e4",
@@ -1225,7 +1107,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "54fe2bb80d15",
@@ -1254,7 +1136,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "3384a9189adf",
@@ -1283,7 +1165,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "794fad16fec1",
@@ -1312,36 +1194,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "c65abc301ee0",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 Global Corporate Banking - Mid-Cap - Off-Cycle Internship Program – Paris",
-      "location": "Paris, Paris, France",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210742431",
-      "posted_date": "2026-12-03",
-      "description": "Spend your internship alongside the top professionals in the business to come up with solutions that shape the global economy",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-12-03",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, corporate banking",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "de3e838c9593",
@@ -1368,7 +1221,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "008f6ad9ee31",
@@ -1453,7 +1306,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "4afd6bda4507",
@@ -1511,7 +1364,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "9d8391b790ba",
@@ -1539,7 +1392,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "f27c1058affc",
@@ -1596,7 +1449,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "c3aa4e0d0010",
@@ -1631,62 +1484,6 @@
       "last_seen": "2026-12-22"
     },
     {
-      "id": "678471e99275",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Data Scientist Stage - Mars 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Data-Sciencist-Stage---Mars-2027---Paris--H-F-_JR1002090",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Département :\nData Science\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Mars 2027\nLe rôle\nProjet data liés au portefeuille : Analyses et modèles appliqués aux actifs en portefeuille d’Ardian (énergies renouvelables, transport, retail, healthcare, etc.) ainsi qu’aux besoins internes de la société de gestion.\nAnalyses de churn clients : Modélisation et identification des facteurs de départ des clients.\nTraitement automatique du texte : Classification de documents, extraction d’informations, et utilisation d’IA générative pour automatiser l’analyse textuelle.\nAnalyse géospatiales : Identification de\nwhite spots\net exploitation de données spatiales pour optimiser les décisions.\nStatistiques avancées ; calcul de VaR (Value-ar-Risk), modélisation des prix de l'éléctricité, analyses quantitatives complexes.\nCe poste requiert une grande part d’autonomie qui s’accompagne également d’une supervision régulière par les autres data scientistes et managers de l’équipe. Il offre également une exposition directe au management des entreprises concernées.\nCompétences requises\nRigueur\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nCapacité à vulgariser des notions techniques complexes\nEfficacité\nLe profil\nEtudiant en 3ème année (stage de fin d’études) ou de 2ème année (2ème stage de césure) d’école d’ingénieur ou école de commerce actuellement en Master de Data Science, Statistiques, Mathématiques, Recherche Opérationnelle ou domaine assimilé\nPremière expérience en data science requise\nMaîtrise avancée de Python (pandas, scikit-learn) requise\nAnglais courant indispensable\nToute démonstration d’intérêt (ou précédente expérience) pour le secteur du private equity ou le secteur financier sera appréciée\nBonne maîtrise de Powerpoint requise\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nPrésence physique dans nos bureaux requise\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "start_date": "2026-10-19",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-19",
-      "is_new": false,
-      "match_score": 50,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: risk, equity, private equity",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
-      "id": "bb2bae55da94",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Fund-Finance-Infrastructure-Stage---Mars-2027-I-Paris--H-F-_JR1002108",
-      "posted_date": "Posted 7 Days Ago",
-      "description": "Département : Fund Finance Infrastructure\nDurée : 6 mois\nLieu : Paris\nDébut du stage : Mars 2027\nLe rôle\nL’offre de stage est à pourvoir au sein de l’équipe : le Fund Finance Infrastructure.\nLa mission consiste à assister les contrôleurs financiers des structures Infrastructures dans leur travail de contrôle, d’analyse et de suivi des fonds sous gestion.\nElle couvrira en particulier les volets suivants :\nContact avec les intervenants internes et externes de l’entreprise pour l’organisation des flux d’informations, financiers et comptables :\nFront Office avec les différents bureaux de Paris, Francfort, Milan, New York, Madrid et Londres.\nBack Office avec différents prestataires basés à Paris, Luxembourg et Jersey.\nParticipations aux flux financiers d'investissement et de cession en binôme avec le contrôleur financier (en collaboration avec l’équipe d’investissement, les services juridiques et le RCCI) ; mise en place des dossiers de contrôle ; Suivi des flux cash affectant les portefeuilles\nAnalyse des documents légaux des investissements\nCentralisation et validation de l'information financière en interne et en externe avant diffusion (en collaboration avec les relations investisseurs) ;\nReporting aux investisseurs;\nCalcul, analyse et reporting de la performance des fonds ; préparation des présentations commerciales\nParticipation aux arrêtés comptables trimestriels ; vérification des comptes\nAide à l’amélioration des outils en place\nCompétences requises\nRigueur et organisation\nMotivation\nAutonomie\nRéactivité et efficacité\nEsprit d’équipe\nProfil\nEtudiant en année de césure / fin d’étude en Ecole de Commerce ou d’Ingénieur\nUne première expérience en cabinet d’audit, contrôle financier ou finance est requise\nBonne maîtrise d’Excel souhaitée\nBonnes connaissances comptables et financières\nAnglais courant\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant impérativement d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "start_date": "2026-12-01",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 50,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, fund, audit",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
       "id": "2752d14ffd09",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1712,7 +1509,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "6452a47abd58",
@@ -1740,7 +1537,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "b86b3fdb671d",
@@ -1768,7 +1565,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "a20be1015b59",
@@ -1796,7 +1593,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "fcb2ac675a49",
@@ -1824,7 +1621,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "62891f0f8d5d",
@@ -1852,7 +1649,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "e77d0aba07dc",
@@ -1980,7 +1777,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-22",
-      "is_new": true,
+      "is_new": false,
       "match_score": 47,
       "match_reasons": [
         "Location: Madrid (preferred)",
@@ -2019,7 +1816,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "8973da24c4b9",
@@ -2046,7 +1843,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "e075559b8c63",
@@ -2130,7 +1927,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "df964aa5f672",
@@ -2158,7 +1955,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "a1d96770e86f",
@@ -2214,7 +2011,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "ea9911170369",
@@ -2273,41 +2070,13 @@
       "last_seen": "2026-12-21"
     },
     {
-      "id": "03683a24257b",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Investor Relations Syndication Stage - Mars 2027 | Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Investor-Relations-Syndication-Stage---Mars-2027---Paris--M-F-_JR1002130",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Département : Relations Investisseur\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Mars 2027\nLe rôle :\nDepuis 2020, Ardian a mis en place une équipe de syndication dédiée pour coordonner tous les processus de co-investissement au sein d'Ardian et en particulier pour :\nS'assurer que les opportunités de co-investissement et les allocations de tickets associées sont proposées aux Limited Partners conformément à la documentation juridique du fonds ;\nDiriger les processus de syndication en assurant une coordination efficace entre toutes les équipes d'Ardian et avec les Limited Partners impliqués dans ces processus ;\nConstruire une base de données complète, fournir des présentations et des rapports sur les co-investissements à travers toutes les expertises d'Ardian et faire un rapport mensuel au Comex.\nVotre mission couvrira en particulier les volets suivants :\nAide à l’organisation des différentes étapes du lancement des syndications : suivre et coordonner le processus de syndication en interne\nCollecte des documents de souscription auprès des investisseurs et examen de ces documents en collaboration avec les fonctions de soutien concernées (service juridique, service compliance, service financier, etc…)\nPréparation des documents de suivi et supervision de la bonne exécution générale des clôtures\nPréparation du rapport de syndication mensuel à envoyer au Comex\nMise à jour régulière de la base de données consolidée des syndications\nCompétences requises :\nExcellentes qualités commerciales\nRigueur, forte motivation et implication dans son travail\nAisance relationnelle\nGoût pour le travail d’équipe\nLe profil\nÉtudiant en dernière année d’École de Commerce ou d’Ingénieur ou année de césure\nUne première expérience en stage en banque d’investissement, conseil en stratégie ou fonds d’investissement est souhaitée\nMaîtrise d’Excel et de Power Point requise\nAnglais courant indispensable\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "start_date": "2026-10-28",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-28",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: compliance",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
       "id": "046259d0dd5e",
       "bank": "Barclays",
       "category": "Investment Bank",
       "title": "Banking Off Cycle Internship Programme 2027 Paris",
       "location": "Paris, 52 avenue Hoche",
       "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Paris-52-avenue-Hoche/Banking-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124856",
-      "posted_date": "Posted Today",
+      "posted_date": "Posted Yesterday",
       "description": "JR-0000124856",
       "start_date": "",
       "time_type": "",
@@ -2326,7 +2095,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "5e239f5f4dd7",
@@ -2353,7 +2122,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "50d4b188d0a3",
@@ -2380,7 +2149,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "92f20208170d",
@@ -2407,7 +2176,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2434,7 +2203,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "d3c155e49b5d",
@@ -2462,7 +2231,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "403c76429287",
@@ -2490,7 +2259,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "ae90a6b845a0",
@@ -2626,7 +2395,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "8ea868119967",
@@ -2653,7 +2422,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "966aeee2595b",
@@ -2680,7 +2449,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "e8557452bff2",
@@ -2707,7 +2476,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "977c5832be3c",
@@ -2734,7 +2503,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "8ebc0c5bae64",
@@ -2954,87 +2723,6 @@
       "last_seen": "2026-12-11"
     },
     {
-      "id": "9856e5ea3dae",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Fund Finance Co-Investment Apprentice - Septembre 2026 | Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Fund-Finance-Co-Investment-Apprentice---Septembre-2026---Paris--M-F-_JR1001819",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Rôle :\nL’ offre est à pourvoir au sein de l’équipe Fund Finance Co-Investissement, composée de 6 personnes. La mission consiste à aider les analystes à assurer le suivi des structures d’investissement dédiées à l’activité Co-investissement et en particulier les aspects suivants :\nPréparation trimestrielle des valorisations et calcul de l’actif net\nAnalyse et reporting de la performance des portefeuilles d’actifs et des fonds d’investissement\nSuivi et contrôle des flux financiers : investissements, désinvestissements, charges\nGestion de la trésorerie et calibrage des appels/distributions investisseurs\nContrôle et validation des états comptables et financiers des fonds d’investissement\nProduction de reportings règlementaires, commerciaux et internes\nImplication dans la levée et structuration de nouveaux fonds ou entités intermédiaires\nProfil :\nMaster en Finance ou équivalent\nUne première expérience en cabinet d’audit, contrôle financier ou finance est appréciée\nMaîtrise du pack office et appétence pour les outils\nBonne maitrise de l’anglais\nCompétences Requises :\nEsprit d’équipe\nDisponibilité, Réactivité\nRigueur, Curiosité\nEsprit de synthèse\nBonne communication\nSens du service client\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "start_date": "2026-03-11",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-05-05",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, fund, audit"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
-      "id": "1efc02f5e51e",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Produits Structurés - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Produits-Structurs---Janvier-2027_JR016532",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016532",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-01",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Start: Jan 2027"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
-      "id": "213f6ed513af",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Gestion de Projet / Intelligence Artificielle - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Gestion-de-Projet---Intelligence-Artificielle---Janvier-2027_JR016509",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016509",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-28",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Start: Jan 2027"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
       "id": "985927d66b60",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -3059,7 +2747,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "c5d7eb586f35",
@@ -3086,7 +2774,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "1da43e788089",
@@ -3222,7 +2910,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "d3aaf8beb0de",
@@ -3250,7 +2938,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "5a6ba218b535",
@@ -3277,34 +2965,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "897e2d7e1981",
-      "bank": "Schroders",
-      "category": "Asset Manager",
-      "title": "2027 Wealth Management (Transformation) Internship Programme",
-      "location": "London, United Kingdom",
-      "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2518",
-      "posted_date": "2026-11-23",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-11-23",
-      "is_new": false,
-      "match_score": 33,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: wealth management"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "640d21f7566f",
@@ -3488,7 +3149,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "a92510c0711e",
@@ -3515,7 +3176,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "61a8875c151c",
@@ -3541,7 +3202,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "bac21fa1e47f",
@@ -3567,7 +3228,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "ed698f6f6015",
@@ -3778,33 +3439,6 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "dc7e744df391",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "IT Business Analyst Apprentice - September 2025 | Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Business-Analyst-Apprentice---September-2025---Paris--M-F-_JR1001142",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "L'équipe\nIT Project Management est à la recherche de deux alternants pour Septembre 2025.\nRôle :\nL’équipe eFront mène des projets visant à adapter son système d’information à ses nouveaux besoins et cherche à renforcer ses équipes pour la réalisation de ses projets, ainsi que pour le support et le suivi des activités courantes. Le Business Analyst est l’interlocuteur privilégié des lignes métiers et l’interface IT des équipes de réalisation. Au sein du produit Investment and portfolio management du département IT d’Ardian, l’alternant Business Analyst contribuera à l’analyse des besoins fonctionnels et techniques soulevés par les métiers, à leur spécification, à la recette des applications sous la responsabilité du pôle ainsi que leur maintenance. Les activités dominantes sont les suivantes :\nAide à la modélisation des cash flows futurs\nTraitement des demandes de corrections et des évolutions\nRecueil des expressions des besoins des utilisateurs\nAnalyse des besoins\nImplémentation des solutions\nResponsable de la conduite du changement auprès des utilisateurs\nAssistance au product owner\nProfil :\nEcole d’ingénieur ou équivalent, spécialisation systèmes d’information / finance.\nCompétences Requises :\nConnaissances en SQL\nCompétences MS Office (Excel / VBA)\nAutonomie\nBon communicant (oral et écrit)\nEsprit de synthèse\nMaitrise de technologies Web ou langages informatiques\nConnaissance des instruments financiers simples (action, obligation, bon de souscription …) et des principales fonctions assurées par les différents départements du secteur bancaire : Front Office, Middle Office, Back Office\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "start_date": "2025-06-18",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-05-05",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Domain: finance, portfolio",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
-    },
-    {
       "id": "95aaad4ce3d0",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -3880,33 +3514,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "baffd71bede1",
-      "bank": "Schroders",
-      "category": "Asset Manager",
-      "title": "2027 Finance (within Wealth Management) Graduate Programme",
-      "location": "London, London, United Kingdom",
-      "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2521",
-      "posted_date": "2026-11-23",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-11-23",
-      "is_new": false,
-      "match_score": 23,
-      "match_reasons": [
-        "Location: London",
-        "Domain: finance, wealth management"
-      ],
-      "match_class": "minimal",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "f11738af27ea",
@@ -3934,7 +3542,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": true,
@@ -3967,7 +3575,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": true,
@@ -4000,7 +3608,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "expired": true,
@@ -4032,33 +3640,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
-    },
-    {
-      "id": "e76b03b36a19",
-      "bank": "Schroders",
-      "category": "Asset Manager",
-      "title": "2027 Wealth Management (Transformation) Graduate Programme",
-      "location": "London, United Kingdom",
-      "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2513",
-      "posted_date": "2026-11-20",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-11-20",
-      "is_new": false,
-      "match_score": 20,
-      "match_reasons": [
-        "Location: London",
-        "Domain: wealth management"
-      ],
-      "match_class": "minimal",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -4083,7 +3665,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "781dcefbbb09",
@@ -4108,7 +3690,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-22"
+      "last_seen": "2026-12-23"
     },
     {
       "id": "f6b7c3feca7f",
@@ -5384,12 +4966,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 136,
-    "new_today": 1,
-    "high_match": 8,
-    "firms_scraped": 18,
-    "firms_failed": 14,
-    "firms_empty": 9,
+    "total_jobs": 121,
+    "new_today": 0,
+    "high_match": 7,
+    "firms_scraped": 23,
+    "firms_failed": 9,
+    "firms_empty": 14,
     "firms_total": 76
   }
 }
