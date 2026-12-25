@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-25T18:01:02.633004+00:00",
+  "last_updated": "2026-12-25T21:05:40.973032+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "error",
       "error": "ScrapeError: Oracle HCM JP Morgan unreachable: HTTP 302",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "success",
+      "count": 3,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "success",
+      "count": 15,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "BBVA": {
-      "status": "error",
-      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -99,32 +99,32 @@
     },
     "Lombard Odier": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "count": 1,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -147,7 +147,7 @@
     "Vanguard": {
       "status": "error",
       "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "error",
-      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "status": "success",
+      "count": 9,
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T18:01:02.633004+00:00"
+      "timestamp": "2026-12-25T21:05:40.973032+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -467,36 +467,6 @@
       "last_seen": "2026-12-25"
     },
     {
-      "id": "916bb5fe0aa0",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries Intern - March 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
-      "posted_date": "Posted 16 Days Ago",
-      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking an Off-Cycle Intern to join the Secondaries & Primaries team in our London office for a 5.5-month internship starting in March 2027. The intern will work closely with the deal team, supporting on the monitoring of the existing portfolio and the pricing of new secondary transactions.\nJob Responsibilities:\nMonitoring of existing portfolio and pricing for new transactions\nSupporting the investment team with various transversal tasks\nSpecialised business and technical knowledge:\nStrong commercial understanding of Private Equity\nStrong proficiency in Excel, Word and PowerPoint\nThe candidate should possess a broad set of quantitative, qualitative and interpersonal skills, and be a strong team player\nIntellectual rigour and discipline; ability to organise and perform work efficiently\nEducation and Experience:\nDegree either completed or due to complete from a leading business school or UK university. Minimum 2:1 or equivalent\nA previous internship in one of the following areas would be beneficial\nPrivate Equity fund\nM&A or structured/leveraged finance team of a leading European or American bank\nTransaction Services team of a leading audit firm\nLeading strategy consulting firm\nFluent written and spoken English\nCommunic",
-      "start_date": "2026-12-09",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
-      "source": "workday",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 67,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, M&A, equity",
-        "Languages: English",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "good",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-25"
-    },
-    {
       "id": "54db5f338f2f",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -611,35 +581,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "008f6ad9ee31",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Corporate Finance Intern - January 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nThe Corporate Finance Intern will be part of the Corporate Finance team.\nThe team is responsible for all Statutory, Regulatory, and Management reporting for Ardian UK.\nReporting to the Corporate Finance Manager, the Corporate Finance Intern will be part of a small, professional team.\nJob Responsibilities:\nPrepare reconciliations of Balance sheet accounts; and Profit and Loss analysis as required.\nPrepare Cost Centre analysis and reporting\nLog invoices to the system and assisting in the preparation of payment runs\nAssisting in the preparation of accruals and prepayments schedules\nComplete regular periodic bank reconciliations, updates and analysis\nReview employees’ expenses\nPrepare recharge schedules and analysis to the Funds, and other Ardian entities\nProvide detailed analysis to support the PSA (PAYE Settlement Agreement) process/submission\nComplete quarterly ONS (Office for National Statistics) surveys for Ardian UK\nMaintain/ draft process and procedure notes for all finance tasks\nSpecialised business and technical knowledge:\nStrong academic background\nGood communication and interpersonal skills\nAdvanced Excel skills\nExcellent numeracy, accuracy, and attention to detail\nAbility to work effectively within a team and collabo",
-      "start_date": "2026-11-20",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Advanced Excel skills\nExcellent numeracy, accuracy, and attention to detail\nAbility to work effectively within a team and collaboratively across multiple departments\nShould be highly organized and motivated\nEducation and Experience:\nEducated to degree level",
-      "source": "workday",
-      "first_seen": "2026-11-20",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-25"
     },
     {
       "id": "da795d0cc990",
@@ -793,6 +734,35 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "a9d67a8088c6",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Venture Philanthropy Analyst – R&Co4Generations – Février 2025",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Venture-Philanthropy-Analyst---R-Co4Generations---Fvrier-2025_JR012488",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nContexte\nR&Co4Generations est le nouveau véhicule philanthropique créé par le groupe Rothschild and Co en mai 2021. En définissant une stratégie commune et en regroupant l’ensemble des actions menées par nos différentes implantations géographiques, nous visons à renforcer notre engagement au service d’une grande cause, la jeunesse.\nAfin de maximiser notre impact, nous privilégions une approche de financement agile, mobilisant une diversité d’outils pour soutenir des associations ou des entreprises sociales innovantes : dons, prêts ou equity via notre activité de Venture Philanthropy.\nEn accord avec la stratégie globale de R&Co4Generations, notre activité de Venture Philanthropy cible des projets intervenant dans les secteurs de l’éducation/insertion professionnelle et transition écologique.\nMissions\nLe ou la stagiaire sera rattaché(e) à la responsable de R&Co4Generations aidera notamment l’équipe à constituer un dealflow d’opportunités d’investissement en Venture Philanthropy.\nSourcing: Soutien à l’équipe pour l’identification d’opportunités investissement en venture philanthropy et veille économique du secteur (avec focus emploi/insertion et changement climatique) ; analyse du marché et compréhension du business model des cibles potentielles en lien avec la stratégie d’investissement de R&Co4Generations.\nInvestissement : participation à l’analyse des dossiers (pre-screening, collecte et analyse de données complémentaires, visite in situ, etc. ) ; participation à diverses tâches relatives à la relations avec les investisseurs.\nSuivi des in",
+      "start_date": "2024-09-10",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-18",
+      "is_new": false,
+      "match_score": 60,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, wealth management, asset management",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
       "id": "8c643efbb585",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -933,33 +903,33 @@
       "last_seen": "2026-12-25"
     },
     {
-      "id": "7b0f5b784e66",
+      "id": "a6f01e15d261",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
-      "title": "Stage Business Development - Mars 2027",
+      "title": "Stagiaire Business Intelligence - Janvier 2027",
       "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Business-Development---Mars-2027_JR016794",
-      "posted_date": "Posted 16 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nContexte\nRothschild & Co Martin Maurel recherche un(e) stagiaire pour intégrer le département Business Development de la Banque Privée. Le stage est à pourvoir à partir du mois de Mars 2027 pour une durée de 6 mois.\nMissions\nAu sein du département Business Development, au cœur de la Banque Privée, vous in",
-      "start_date": "2026-12-04",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stagiaire-Business-Intelligence---Janvier-2027_JR016589",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nVous êtes passionné(e) par l’analyse de données et curieux(se) des usages professionnels de l’intelligence artificielle ? Rejoignez notre équipe de Business Intelligence au sein de la Banque Privée Rothschild Martin Maurel.\nMissions :\n- Collecter, traiter et analyser des données internes ;\n- Enrichir et g",
+      "start_date": "2026-10-19",
       "time_type": "Full time",
-      "duration": "6 mois",
+      "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-12-08",
+      "first_seen": "2026-10-19",
       "is_new": false,
       "match_score": 57,
       "match_reasons": [
         "Location: Paris",
         "Type: Internship/Stage",
         "Domain: wealth management, asset management, advisory",
-        "Duration: 6-month / off-cycle",
+        "Start: Jan 2027",
         "Track privilégié: Corporate / Banking"
       ],
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-20"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "9dddb89ef634",
@@ -1250,6 +1220,35 @@
       "last_seen": "2026-12-25"
     },
     {
+      "id": "008f6ad9ee31",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Corporate Finance Intern - January 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-11-20",
+      "is_new": false,
+      "match_score": 53,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, corporate finance",
+        "Start: Jan 2027",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
       "id": "09b65cc29b0d",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1398,12 +1397,12 @@
       "title": "AI Innovation Intern (Private Banking) - 6 months",
       "location": "Madrid",
       "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
-      "posted_date": "Posted 17 Days Ago",
-      "description": "A career at\nLombard Odier\nmeans working for a renowned global wealth and asset manager, with a strong focus on sustainable investing. An innovative bank of choice for private and institutional clients, our independently owned Firm is one of the best-capitalised banking groups in the world, managing close to CHF 300 billion and operating from over 25 offices across 4 continents.\nWith a history spanning over 230 years,\nLombard Odier\nis an investment house providing a comprehensive offering of discretionary and advisory portfolio management, wealth services and custody. We also offer asset management services and investment strategies through\nLombard Odier Investment Managers\nand provide advanced banking technology to other financial institutions.\n“Rethink Everything” is our philosophy\n– it is at the heart of everything we do. We have grown stronger through more than 40 financial crises by rethinking the world around us to provide a fresh investment perspective for our clients.\nJoin our Private Banking Front Office and play an active role in the adoption of AI technologies. You will help bankers leverage Microsoft Copilot, identify automation opportunities, develop practical resources, and contribute to transforming the way teams work.\nAI Innovation Intern (Private Banking) - 6 months\nStarting February 2027\nYour Role\nAI Adoption & Support\nSupport bankers in the effective use of Microsoft Copilot and other approved AI tools.\nShare practical use cases, prompts, and productivity tips.\nIdentify opportunities to simplify day-to-day activities through AI.\nTraining & Knowledge Sharing\nOrganize short demonstrations and training sessions.\nCreate user guides, FAQs, and best-practice materials.\nHelp maintain a repository of prompts and AI resources.\nProcess Improvement & Automation\nAssist in automating recurring tasks, reports, presentations, and internal communications.\nDevelop templates and standardized workflows.\nSupport initiatives aimed at reducing manual and administrative work.\nInformation & Content Support\nHelp monitor relevant industry news and market developments.\nSupport the preparation of internal newsletters, summaries, and presentations.\nMaintain a centralized library of useful documents and resources.\nYour Profile\nUniversity student or recent graduate.\nStrong interest in AI, technology, and productivity tools.\nProficient in Microsoft 365.\nOrganized, proactive, and eager to learn.\nStrong communication and collaboration skills.\nSuccess Measures\nIncreased ad",
-      "start_date": "2026-12-07",
-      "time_type": "Full time",
-      "duration": "6 months",
-      "requirements": "University student or recent graduate.\nStrong interest in AI, technology, and productivity tools.\nProficient in Microsoft 365.\nOrganized, proactive, and eager to learn.\nStrong communication and collaboration skills.\nSuccess Measures",
+      "posted_date": "Posted 18 Days Ago",
+      "description": "R0007842 | Interns",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-07",
       "is_new": false,
@@ -1411,17 +1410,13 @@
       "match_reasons": [
         "Location: Madrid (preferred)",
         "Type: Internship/Stage",
-        "Domain: banking, private banking, asset management",
-        "Level: Undergraduate",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking",
-        "⚠ Niveau requis: diplôme complété / Master"
+        "Domain: banking, private banking",
+        "Duration: 6-month / off-cycle"
       ],
       "match_class": "moderate",
       "excluded": false,
-      "level_mismatch": true,
-      "last_seen": "2026-12-24"
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "2752d14ffd09",
@@ -1590,117 +1585,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-25"
-    },
-    {
-      "id": "e77d0aba07dc",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Comptabilité Fiscale - Mars 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Comptabilit-Fiscale---Mars-2027_JR016795",
-      "posted_date": "Posted 13 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions\nRattaché(e) au Pôle fiscalité de la Direction Comptable, vous interviendrez sur des sujets variés mêlant fiscalité, comptabilité et reporting groupe, notamment :\nParticipation au calcul des impôts sur les sociétés et préparation des provisions ;\nContribution à l’ élaboration des déclarations annu",
-      "start_date": "2026-12-07",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-20"
-    },
-    {
-      "id": "6e7fcb797d90",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Centre d'Excellence CRM - Février 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Centre-d-Excellence-CRM---Fvrier-2027_JR016761",
-      "posted_date": "Posted 15 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nMissions :\nCompréhension du besoin & cadrage méthodologique\n–\nComprendre les processus métier liés aux documents à générer\n–\nProposer une méthodologie de configuration de documents complexes : structuration des modèles, gestion des variantes et logique de pré-remplissage\nConfiguration complexe des documen",
-      "start_date": "2026-11-27",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-02",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
-      "id": "64bddb75001a",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Compensation & Benefits - Janvier/ Février 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Compensation---Benefits---Janvier--Fvrier-2027_JR016723",
-      "posted_date": "Posted 22 Days Ago",
-      "description": "Rothschild & Co\nRothschild & Co est un groupe international de services financiers de premier plan, contrôlé par la famille depuis sept générations et au centre des marchés financiers depuis plus de 200 ans.\nNotre expertise, notre savoir-faire et notre réseau mondial nous permettent de proposer une vision unique qui bénéficie à l’activité et la richesse de nos clients et de nos parties prenantes, en respectant notre planète.\nNos équipes de 4 200 spécialistes du conseil financier présents sur le terrain dans plus de 40 pays, apportent une vision internationale unique à travers quatre activités de premier plan – Global Advisory, Wealth Management, Asset Management et Five Arrows.\nEn notre qualité de groupe familial fondé sur les relations humaines, nous attachons une importance particulière au recrutement et au développement de carrière de nos collaborateurs afin qu'ils puissent s'épanouir dans leur parcours professionnel.\nA propos de Rothschild & Co Martin Maurel\nRothschild & Co Martin Maurel est née en 2017 du rapprochement de deux banques privées familiales et indépendantes, fondées et dirigées par la famille Rothschild et la famille Maurel, qui entretiennent des relations privilégiées depuis trois générations. Rothschild & Co Martin Maurel bénéficie d’une part de l’assise internationale du groupe Rothschild & Co, tout en disposant d’un fort ancrage régional, mais aussi de l’implication des deux familles dans la conduite stratégique du nouvel ensemble et dans les prises de décisions significatives. Nous sommes des entrepreneurs indépendants : notre modèle familial et notre esprit d’entreprise nous permettent de construire, dans la durée, une relation de confiance et de proximité avec nos clients. Notre singularité s’inscrit dans cet ADN de banque familiale. Cette qualité de relation rare conforte la confiance que nos clients nous accordent, souvent de génération en génération. Nous leur devons de veiller à la valorisation de leurs actifs et à la sécurité de leurs investissements, avec la confidentialité que ce métier exige. Professionnels expérimentés, nos banquiers tissent jour après jour des relations de confiance pérennes avec chacun de leurs clients.\nAu sein de la direction des Ressources Humaines France, vous serez impliqué(e) sur des missions diverses en lien avec les rémunérations et le reporting social. Sous la responsabilité du Responsable Compensation & Benefits, vous interviendrez notamment sur les sujets suivants :\n1/ Reporting social :\nAssist",
-      "start_date": "2026-11-20",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-21",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: wealth management, asset management, advisory",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-12"
-    },
-    {
-      "id": "d17d56d6485f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nAs part of the Ardian Secondaries & Primaries team, you will act as a support to the investment team for all IT topics and database management. In particular, you will be in charge of managing all aspects of an IT project (drafting the expression of needs, specifications, tests and delivery recipes, user support) as part of the upgrade of existing modules or the development of new ones.\nJob Responsibilities:\nProject management on the development of IT tools in response to the functional needs of the Secondaries & Primaries team\nDaily interaction with the DSI team to monitor ongoing projects and regular reports to the Secondaries & Primaries team\nReceipt of deliveries and acceptance testing\nConsistency testing and cleaning of the information present in the different databases\nSpecialised business and technical knowledge:\nRigorous and organized\nProblem-solving skills\nA Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:\nGraduate of an Engineering School or Business School, with a focus on information ",
-      "start_date": "2026-09-22",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "A Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:",
-      "source": "workday",
-      "first_seen": "2026-05-13",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-23"
     },
     {
       "id": "afd7316ed4eb",
@@ -2007,7 +1891,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "02b6c0c4f148",
@@ -2502,20 +2386,48 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "a6f01e15d261",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stagiaire Business Intelligence - Janvier 2027",
+      "id": "9da935479841",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Capital Markets - Financing & IT Stage - Mars 2027 | Paris (H/F)",
       "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stagiaire-Business-Intelligence---Janvier-2027_JR016589",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016589",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Capital-Markets---Financing---IT-Stage---Mars-2027---Paris--H-F-_JR1002396",
+      "posted_date": "Posted 3 Days Ago",
+      "description": "",
       "start_date": "",
       "time_type": "",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-10-19",
+      "first_seen": "2026-12-25",
+      "is_new": true,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: capital markets",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "c957536bb31b",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Service Clients - Janvier 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Service-Clients---Janvier-2027_JR016533",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "JR016533",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-10-01",
       "is_new": false,
       "match_score": 40,
       "match_reasons": [
@@ -2526,7 +2438,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "25de18635cbd",
@@ -2553,7 +2465,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "fe174887e18f",
@@ -2580,7 +2492,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "2389a36af212",
@@ -2607,7 +2519,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "58aa22ba4b96",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Risques de Marché - Janvier 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Risques-de-March---Janvier-2027_JR016428",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "JR016428",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-25",
+      "is_new": true,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Start: Jan 2027"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "730e6d64bd24",
@@ -2651,33 +2590,6 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-10-19",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Start: Jan 2027"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-11"
-    },
-    {
-      "id": "c957536bb31b",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Service Clients - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Service-Clients---Janvier-2027_JR016533",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016533",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-01",
       "is_new": false,
       "match_score": 40,
       "match_reasons": [
@@ -2745,40 +2657,13 @@
       "last_seen": "2026-12-25"
     },
     {
-      "id": "1da43e788089",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229",
-      "posted_date": "Posted 16 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-08",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: equity, private equity"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-17"
-    },
-    {
       "id": "92616a48b026",
       "bank": "Ardian",
       "category": "Private Equity",
       "title": "Private Equity Semiconductor Stage - Juillet ou Septembre 2027 I Paris (H/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Juillet-ou-Septembre-2027-I-Paris--H-F-_JR1002377",
-      "posted_date": "Posted 6 Days Ago",
+      "posted_date": "Posted 14 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -2796,7 +2681,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "1da43e788089",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229",
+      "posted_date": "Posted 24 Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-08",
+      "is_new": false,
+      "match_score": 37,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: equity, private equity"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "b82986319db3",
@@ -2942,7 +2854,7 @@
       "title": "Banking, Corporate Banking, Placement Analyst, Madrid - Spain, 2027 - June Start",
       "location": "Madrid  Spain",
       "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Corporate-Banking--Placement-Analyst--Madrid---Spain--2027---June-Start_26994570",
-      "posted_date": "Posted 10 Days Ago",
+      "posted_date": "Posted 11 Days Ago",
       "description": "26994570",
       "start_date": "",
       "time_type": "",
@@ -2960,7 +2872,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "cccbdabbe0e2",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Audit Interne Stage - Février 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+      "posted_date": "Posted 3 Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-25",
+      "is_new": true,
+      "match_score": 33,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: audit"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "e118228beea9",
@@ -2987,7 +2926,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "640d21f7566f",
@@ -3279,13 +3218,117 @@
       "last_seen": "2026-12-14"
     },
     {
+      "id": "95aaad4ce3d0",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Corporate Stage - Juillet 2027 I Paris (M/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Corporate-Stage---Juillet-2027-I-Paris--M-F-_JR1002372",
+      "posted_date": "Posted 15 Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-16",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "916bb5fe0aa0",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries Intern - March 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
+      "posted_date": "Posted 16 Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "e77d0aba07dc",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Comptabilité Fiscale - Mars 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Comptabilit-Fiscale---Mars-2027_JR016795",
+      "posted_date": "Posted 18 Days Ago",
+      "description": "JR016795",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "7b0f5b784e66",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Business Development - Mars 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Business-Development---Mars-2027_JR016794",
+      "posted_date": "Posted 21 Days Ago",
+      "description": "JR016794",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
       "id": "d5681db0a3b6",
       "bank": "Ardian",
       "category": "Private Equity",
       "title": "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)",
       "location": "Paris",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170",
-      "posted_date": "Posted 15 Days Ago",
+      "posted_date": "Posted 23 Days Ago",
       "description": "",
       "start_date": "",
       "time_type": "",
@@ -3302,7 +3345,33 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "6e7fcb797d90",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Centre d'Excellence CRM - Février 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Centre-d-Excellence-CRM---Fvrier-2027_JR016761",
+      "posted_date": "Posted 28 Days Ago",
+      "description": "JR016761",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-02",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "220cf4f2ad8b",
@@ -3331,6 +3400,32 @@
       "last_seen": "2026-12-24"
     },
     {
+      "id": "64bddb75001a",
+      "bank": "Rothschild & Co",
+      "category": "Investment Bank",
+      "title": "Stage Compensation & Benefits - Janvier/ Février 2027",
+      "location": "Paris",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Compensation---Benefits---Janvier--Fvrier-2027_JR016723",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "JR016723",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-11-21",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
       "id": "bc4a6f629d2d",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -3354,7 +3449,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "dd407960f54e",
@@ -3380,7 +3475,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "a36937771934",
@@ -3406,24 +3501,24 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
     },
     {
-      "id": "a9d67a8088c6",
+      "id": "d5a4298450f8",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
-      "title": "Stage Venture Philanthropy Analyst – R&Co4Generations – Février 2025",
+      "title": "Stage Controlling Support Functions – WAM division - Juin 2026",
       "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Venture-Philanthropy-Analyst---R-Co4Generations---Fvrier-2025_JR012488",
+      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Controlling-Support-Functions---WAM-division---Juin-2026_JR015374",
       "posted_date": "Posted 30+ Days Ago",
-      "description": "JR012488",
+      "description": "JR015374",
       "start_date": "",
       "time_type": "",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-12-18",
-      "is_new": false,
+      "first_seen": "2026-12-25",
+      "is_new": true,
       "match_score": 30,
       "match_reasons": [
         "Location: Paris",
@@ -3432,7 +3527,33 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-18"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "d17d56d6485f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-05-13",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "8826dc5019b5",
@@ -3449,32 +3570,6 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-09-25",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-17"
-    },
-    {
-      "id": "95aaad4ce3d0",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Legal Corporate Stage - Juillet 2027 I Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Corporate-Stage---Juillet-2027-I-Paris--M-F-_JR1002372",
-      "posted_date": "Posted 7 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-16",
       "is_new": false,
       "match_score": 30,
       "match_reasons": [
@@ -4962,12 +5057,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 121,
-    "new_today": 0,
-    "high_match": 7,
-    "firms_scraped": 16,
-    "firms_failed": 16,
-    "firms_empty": 9,
+    "total_jobs": 125,
+    "new_today": 4,
+    "high_match": 6,
+    "firms_scraped": 21,
+    "firms_failed": 11,
+    "firms_empty": 10,
     "firms_total": 76
   }
 }
