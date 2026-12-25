@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-24T20:59:58.996772+00:00",
+  "last_updated": "2026-12-25T14:38:10.274476+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "error",
       "error": "ScrapeError: Oracle HCM JP Morgan unreachable: HTTP 302",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Citi": {
       "status": "error",
       "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Santander": {
-      "status": "error",
-      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Fidelity International": {
       "status": "error",
       "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "State Street": {
-      "status": "error",
-      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Invesco": {
-      "status": "error",
-      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,16 +208,16 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "KKR": {
       "status": "link_only",
       "count": 0
     },
     "Apollo Global Management": {
-      "status": "error",
-      "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -225,13 +225,13 @@
     },
     "Ardian": {
       "status": "success",
-      "count": 2,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "count": 3,
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-24T20:59:58.996772+00:00"
+      "timestamp": "2026-12-25T14:38:10.274476+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -369,7 +369,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": false,
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": false,
@@ -432,7 +432,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": false,
@@ -464,7 +464,67 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "916bb5fe0aa0",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries Intern - March 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
+      "posted_date": "Posted 16 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking an Off-Cycle Intern to join the Secondaries & Primaries team in our London office for a 5.5-month internship starting in March 2027. The intern will work closely with the deal team, supporting on the monitoring of the existing portfolio and the pricing of new secondary transactions.\nJob Responsibilities:\nMonitoring of existing portfolio and pricing for new transactions\nSupporting the investment team with various transversal tasks\nSpecialised business and technical knowledge:\nStrong commercial understanding of Private Equity\nStrong proficiency in Excel, Word and PowerPoint\nThe candidate should possess a broad set of quantitative, qualitative and interpersonal skills, and be a strong team player\nIntellectual rigour and discipline; ability to organise and perform work efficiently\nEducation and Experience:\nDegree either completed or due to complete from a leading business school or UK university. Minimum 2:1 or equivalent\nA previous internship in one of the following areas would be beneficial\nPrivate Equity fund\nM&A or structured/leveraged finance team of a leading European or American bank\nTransaction Services team of a leading audit firm\nLeading strategy consulting firm\nFluent written and spoken English\nCommunic",
+      "start_date": "2026-12-09",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "source": "workday",
+      "first_seen": "2026-12-08",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, M&A, equity",
+        "Languages: English",
+        "Duration: 6-month / off-cycle",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
+    },
+    {
+      "id": "54db5f338f2f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Intern - July 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
+      "posted_date": "Posted 22 Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking a motivated legal intern with a strong interest in the funds sector to join our in-house team based in Mayfair, London. This is a full-time, six-month internship running from July 2027 to December 2027.\nThe successful candidate will be:\nA law student in the process of qualifying in France or England, or already qualified.\nIn possession of a strong academic record and excellent proficiency in English.\nExperienced through at least one previous internship in an in-house legal team or private practice.\nInterested in private equity, venture capital, or funds-related work.\nHighly motivated, with strong analytical skills and the ability to lean quickly, work both independently and collaboratively in a fast-paced environment.\nThis role offers a unique opportunity to gain hands-on experience in a leading private investment house, working closely with experienced legal professionals on a variety of matters across the funds space.\nJob Responsibilities:\nProviding legal support on the creation, structuring and management of funds (including Delaware and/or UK limited Partnerships and Luxembourg structures),\nParticipating in the preparation and drafting of relevant fund documentation,\nParticipating in negotiations with external investors and se",
+      "start_date": "2026-12-03",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Understand the Individual Conduct Rules set out by the UK Regulator and ensure compliance in letter and in spirit\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "source": "workday",
+      "first_seen": "2026-12-06",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Languages: English",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-25"
     },
     {
       "id": "f287bccf8815",
@@ -521,7 +581,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "53fd0a268227",
@@ -579,7 +639,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-23"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "da795d0cc990",
@@ -640,7 +700,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": false,
@@ -671,7 +731,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "ecd710d7c273",
@@ -817,7 +877,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "f608f51d47f0",
@@ -843,7 +903,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "62b9f8000b31",
@@ -870,7 +930,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "7b0f5b784e66",
@@ -928,7 +988,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "98836783533b",
@@ -957,7 +1017,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "d23c22f2c608",
@@ -986,7 +1046,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "0a7e933c328f",
@@ -1015,7 +1075,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "3a506648372b",
@@ -1044,7 +1104,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "ba58a05065e4",
@@ -1073,7 +1133,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "54fe2bb80d15",
@@ -1102,7 +1162,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "3384a9189adf",
@@ -1131,7 +1191,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "794fad16fec1",
@@ -1160,7 +1220,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "de3e838c9593",
@@ -1187,35 +1247,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "8d778afd7fcd",
-      "bank": "BlackRock",
-      "category": "Asset Manager",
-      "title": "2027 Quantitative Masters Internship Programme - Investments - Quantitative Investing - London",
-      "location": "London, Greater London",
-      "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/London-Greater-London/XMLNAME-2027-Quantitative-Masters-Internship-Programme---Investments---Quantitative-Investing---London_R266465",
-      "posted_date": "Posted 5 Days Ago",
-      "description": "About this role\nQuantitative Master’s Internship Programme\nOur Quantitative Master’s Internship Programme is an immersive eight‑week experience in the UK that offers a clear window into life as a BlackRock Associate. Designed for specialised master’s students in quantitative fields, the programme gives you hands‑on exposure to our work, our people and the impact you can make.\nEligibility:\nStudents enrolled in analytics, computer science, engineering, mathematics or another quantitative‑focused master’s programme and graduating between August 2027 and July 2028, with at least one year of relevant work experience\nWe are looking for the next generation of quantitative investors. We offer a range of opportunities, spanning quantitative research, portfolio management, product strategy and investment technology.\nBlackRock Systematic is one of the largest quantitative investment managers in the world, with over $200bn in assets under management and 35+ years of systematic investing experience. We manage hedge funds, long-only active products and outcome-focused portfolios across a wide range of asset classes, geographies and time horizons.\nWe are constantly evolving to sustain our leadership position in quantitative investing – searching to unlock new opportunities presented by emerging technologies in machine learning and artificial intelligence paired with big(ger) data. We are a pioneer in sustainable investing, a leader in cutting-edge quantitative techniques, and passionate about delivering creative investment solutions for our diverse client base.\nOur team spans 200+ professionals from an array of professional, academic and cultural backgrounds, speaks 25+ different languages and collaborates across our San Francisco, New York and London offices. The team’s curiosity, diversity and ingenuity drive innovation and insight with the goal of delivering investment returns for clients.\nTeams you may be considered for:\nFactors, Sustainability and Solutions (FS2)\nFS2 combines the research and investment expertise across the BlackRock Systematic Investment platform to drive product innovation, product research and client engagement. Products and client solutions range from systematic return-seeking to factor-based, sustainability and outcome-oriented, spanning all asset classes. We constantly identify new product opportunities and develop unique investment models to best serve our clients.\nSystematic Active Equity\nA pioneering quantitative investment team comprised o",
-      "start_date": "2026-12-04",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Ability to write efficient, effective computer code (Python)\nExperience with translating statistical models and algorithms into code\nComfort in working with large datasets\nInquisitive nature, desire to learn and critical thinking\nEffective communication and collaboration skills\nCuriosity, critical thinking, learning agility, and sound judgement in technology-enabled decision making, coupled with an enthusiasm for AI, emerging technologies, and continuous innovation",
-      "source": "workday",
-      "first_seen": "2026-12-04",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: equity, portfolio, fund",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-10"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "09b65cc29b0d",
@@ -1243,7 +1275,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "f18f0711c918",
@@ -1272,7 +1304,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "9d8391b790ba",
@@ -1300,7 +1332,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "f27c1058affc",
@@ -1417,7 +1449,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "6452a47abd58",
@@ -1445,7 +1477,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "b86b3fdb671d",
@@ -1473,7 +1505,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "a20be1015b59",
@@ -1501,7 +1533,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "fcb2ac675a49",
@@ -1529,7 +1561,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "62891f0f8d5d",
@@ -1557,7 +1589,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "e77d0aba07dc",
@@ -1724,7 +1756,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "8973da24c4b9",
@@ -1751,7 +1783,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "e075559b8c63",
@@ -1835,7 +1867,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "df964aa5f672",
@@ -1863,7 +1895,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "a1d96770e86f",
@@ -2058,7 +2090,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "50d4b188d0a3",
@@ -2085,7 +2117,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "92f20208170d",
@@ -2112,7 +2144,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2139,7 +2171,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "d3c155e49b5d",
@@ -2167,7 +2199,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "403c76429287",
@@ -2195,7 +2227,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "6c1011e407fd",
@@ -2331,7 +2363,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "8ea868119967",
@@ -2358,7 +2390,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "966aeee2595b",
@@ -2385,7 +2417,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "e8557452bff2",
@@ -2412,7 +2444,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "977c5832be3c",
@@ -2439,7 +2471,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "8ebc0c5bae64",
@@ -2683,7 +2715,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "c5d7eb586f35",
@@ -2710,7 +2742,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "1da43e788089",
@@ -2846,7 +2878,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "d3aaf8beb0de",
@@ -2874,7 +2906,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "5a6ba218b535",
@@ -3139,7 +3171,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "a92510c0711e",
@@ -3166,7 +3198,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "61a8875c151c",
@@ -3192,7 +3224,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "bac21fa1e47f",
@@ -3218,7 +3250,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "ed698f6f6015",
@@ -3247,32 +3279,6 @@
       "last_seen": "2026-12-14"
     },
     {
-      "id": "916bb5fe0aa0",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries Intern - March 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
-      "posted_date": "Posted 14 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-08",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-23"
-    },
-    {
       "id": "d5681db0a3b6",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -3297,32 +3303,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-17"
-    },
-    {
-      "id": "54db5f338f2f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Legal Intern - July 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
-      "posted_date": "Posted 21 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-06",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-24"
     },
     {
       "id": "220cf4f2ad8b",
@@ -3530,7 +3510,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "f11738af27ea",
@@ -3558,7 +3538,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": true,
@@ -3591,7 +3571,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": true,
@@ -3624,7 +3604,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "expired": true,
@@ -3656,7 +3636,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -3681,7 +3661,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "781dcefbbb09",
@@ -3706,7 +3686,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-25"
     },
     {
       "id": "f6b7c3feca7f",
@@ -4982,12 +4962,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 122,
+    "total_jobs": 121,
     "new_today": 0,
-    "high_match": 5,
-    "firms_scraped": 16,
-    "firms_failed": 16,
-    "firms_empty": 8,
+    "high_match": 7,
+    "firms_scraped": 23,
+    "firms_failed": 9,
+    "firms_empty": 15,
     "firms_total": 76
   }
 }
