@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-25T21:05:40.973032+00:00",
+  "last_updated": "2026-12-26T14:02:20.617170+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "error",
       "error": "ScrapeError: Oracle HCM JP Morgan unreachable: HTTP 302",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Citi": {
       "status": "success",
-      "count": 3,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "count": 4,
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 15,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "BBVA": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "State Street": {
-      "status": "error",
-      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "error",
-      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "success",
+      "count": 5,
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "success",
-      "count": 9,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-25T21:05:40.973032+00:00"
+      "timestamp": "2026-12-26T14:02:20.617170+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -340,6 +340,37 @@
   },
   "jobs": [
     {
+      "id": "e118228beea9",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
+      "location": "Madrid  Spain",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Citi is actively seeking talented and ambitious Off-Cycle Analysts to join its dynamic Investment Banking team in Madrid, starting in January 2027. The Investment Banking group provides essential advisory services to corporate clients, assisting them with capital market fundraising initiatives and offering strategic support for a wide array of financial transactions. As an intern, you may contribute to projects involving mergers, acquisitions, divestitures, financial restructurings, as well as the underwriting and distribution of equity, debt, and derivative securities. No prior in-depth knowledge of these terms is required; our comprehensive internship program is specifically designed to enhance your understanding and equip you with the necessary skills. Regardless of your academic background, we are committed to providing the training and support essential for your success. We provide a foundational learning experience. The 6 month Internship Analyst program is set to commence in January 2027.\nAs an Off-Cycle Intern, you will become an integral member of the team and contribute directly to ongoing client projects and transaction execution. You will receive on-the-job training, mentorship and hands-on experience in a fast-paced and collaborative environment.\nResponsibilities\nDiligently collect and meticulously analyse company-specific information to facilitate transaction execution, which includes conducting thorough industry research and organizing extensive financial data.\nPerform in-depth analysis of financial data and develop robust financial models, encompassing company valuations, discounted cash flow (DCF) analysis, financing structures, and comparative analyses.\nGenerate and refine professional new business development presentations that effectively communicate complex financial concepts.\nEffectively coordinate tasks and workflow with both internal teams and external stakeholders, ensuring seamless project progression.\nPrepare all necessary internal documentation, including adherence to control and compliance regulations, to ensure operational integrity.\nAdditional Requirements\nA strong eagerness to cultivate a profound understanding of the financial industry and its intricate mechanisms.\nExhibit intellectual curiosity, demonstrating a proactive and innovative approach to identifying and exploring new ideas and solutions.\nPossess excellent communication skills, coupled with strong planning and organizational abilities to manage multiple tasks effe",
+      "start_date": "2026-09-28",
+      "time_type": "Full time",
+      "duration": "6 month",
+      "requirements": "A strong eagerness to cultivate a profound understanding of the financial industry and its intricate mechanisms.\nExhibit intellectual curiosity, demonstrating a proactive and innovative approach to identifying and exploring new ideas and solutions.\nPossess excellent communication skills, coupled with strong planning and organizational abilities to manage multiple tasks effectively.\nA steadfast commitment to continuous personal growth and career development, including demonstrating adaptability and flexibility in a dynamic work environment.\nA fervent desire to learn, a proactive attitude, and a",
+      "source": "workday",
+      "first_seen": "2026-09-24",
+      "is_new": false,
+      "match_score": 83,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking, equity",
+        "Duration: 6-month / off-cycle",
+        "Start: Jan 2027",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "excellent",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-26"
+    },
+    {
       "expired": false,
       "deadline": "",
       "id": "2d5f32a4d4c2",
@@ -369,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": false,
@@ -400,7 +431,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": false,
@@ -432,7 +463,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": false,
@@ -464,7 +495,37 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
+    },
+    {
+      "id": "c8fcbc0ee543",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Corporate Banking, Placement Analyst Internship, Paris, France 2026",
+      "location": "Paris  France",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Corporate-Banking--Placement-Analyst-Internship--Paris--France-2026_25908794",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "You’re ready to bring your knowledge from the classroom to the boardroom, and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team, and establish a long-term career here. At Citi, we value internal mobility, and career growth is not a question of if, but when. Citi is looking for Intern Analysts to join the Corporate Banking team in Paris, France in January 2026.\nCorporate Bankers are relationship-focused finance professionals responsible for understanding the wide range of complex financial issues facing our clients around the world. Corporate Bankers drive the client dialogue on cash management, capital structure, liability management, liquidity and funding strategies, risk management, and investment solutions. Unique to Citi, Corporate Bankers are also responsible for credit allocation as well as relationship management. Corporate Bankers work in partnership with various Citi groups across the firm including Risk Management, Investment Banking, and the Capital Markets Origination. If none of these terms make sense right now, that’s ok! Our Internship is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe’re committed to teaching you the ropes. During the 6 months internship, you will be placed with a Corporate Banking team to work with for the duration of the Program. Top-performing Intern Analysts will return to Citi after graduation to work as a full-time Analyst.\nYour time here will look something like this...\nAs an Intern, main tasks involve:\nCredit Analysis: Financial and operational analysis, including historical and projected performance of the clients\nPreparation of materials for Risk and Business approval committees: credit memos for annual reviews and episodic transactions (e.g. M&A, DCM, ECM, project finance, etc.)\nBank’s credit exposure and capital management: Gather data through various Citi’s systems in order (1) to monitor bank’s exposure and profitability with its client, as well as (2) to produce concise analysis for the team\nAssistance in client relationship development and business origination: Research and presentation of potential relationship development in the field of numerous Citi’s products (e.g. IB, Capital Markets Origination, Treasury and Trade Services,",
+      "start_date": "2025-09-30",
+      "time_type": "Full time",
+      "duration": "6 months",
+      "requirements": "Who we think will be a great fit...",
+      "source": "workday",
+      "first_seen": "2026-04-17",
+      "is_new": false,
+      "match_score": 70,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, banking, investment banking",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-26"
     },
     {
       "id": "54db5f338f2f",
@@ -495,6 +556,36 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-25"
+    },
+    {
+      "id": "02b6c0c4f148",
+      "bank": "Citi",
+      "category": "Investment Bank",
+      "title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027",
+      "location": "London  United Kingdom",
+      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking--Real-Estate--Summer-Analyst--London--United-Kingdom-2027_26998422",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "You're the brains behind our work:\nYou’re ready to bring your knowledge from the classroom to the boardroom and Citi wants to help you get there. Whether it’s honing your skills or building your network, we know that success can’t come without growth. Our programs equip you with the knowledge and training you need to play a valuable role on your team and establish a long-term career here. At Citi, we value internal mobility and career growth is not a question of if, but when.\nCiti is looking for Summer Analysts to join the Investment Banking Real Estate team in London. The Investment Banking group advises corporate clients who want to raise funds in capital markets and who need strategic support in financial transactions. Initiatives you may be working on with clients include mergers, acquisitions, divestitures, financial restructurings, underwriting and distributing equity, debt and derivative securities. If none of these terms make sense right now, that’s ok! Our internship is designed to help you increase your knowledge, so whatever your degree is in we will give you the training and support you need to excel.\nWe provide you with the knowledge and skills you need to succeed:\nWe’re committed to teaching you the ropes. The 10-week summer analyst program starts in June 2027 and begins with a one-week training program in London. After which, you will join the UK, Europe and MEA Real Estate Investment Banking Team to support a growing business and be fully integrated to the team during your internship. Successful summer analysts will be considered for a full-time position after graduation.\nYour time here will look something like this:\nCollect and analyse company information to assist transactions, including conducting industry    research, revising and organizing financial data.\nAnalyse financial data and develop financial models including company valuations, discounted cash flow analysis, financing and comparative analyses.\nCreate and finalize new business development presentations.\nCoordinate tasks with internal and external working teams.\nPrepare required internal documentation e.g. control and compliance regulations.\nWe want to hear from you if:\nYou are in your penultimate/final year of university.\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nYou have an interest in business.\nYou are fluent in a 2nd language (this is desirable but not essential).\nWho we think will be a great fit:\nWe’re lookin",
+      "start_date": "2026-10-22",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Your time here will look something like this:\nCollect and analyse company information to assist transactions, including conducting industry    research, revising and organizing financial data.\nAnalyse financial data and develop financial models including company valuations, discounted cash flow analysis, financing and comparative analyses.\nCreate and finalize new business development presentations.\nCoordinate tasks with internal and external working teams.\nPrepare required internal documentation e.g. control and compliance regulations.",
+      "source": "workday",
+      "first_seen": "2026-10-01",
+      "is_new": false,
+      "match_score": 67,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking, capital markets",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-26"
     },
     {
       "id": "f287bccf8815",
@@ -551,7 +642,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "53fd0a268227",
@@ -641,7 +732,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": false,
@@ -672,7 +763,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "ecd710d7c273",
@@ -847,7 +938,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "f608f51d47f0",
@@ -873,7 +964,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "62b9f8000b31",
@@ -900,7 +991,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "a6f01e15d261",
@@ -958,7 +1049,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "98836783533b",
@@ -987,7 +1078,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "d23c22f2c608",
@@ -1016,7 +1107,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "0a7e933c328f",
@@ -1045,7 +1136,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "3a506648372b",
@@ -1074,7 +1165,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "ba58a05065e4",
@@ -1103,7 +1194,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "54fe2bb80d15",
@@ -1132,7 +1223,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "3384a9189adf",
@@ -1161,7 +1252,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "794fad16fec1",
@@ -1190,7 +1281,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "de3e838c9593",
@@ -1217,7 +1308,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "008f6ad9ee31",
@@ -1274,7 +1365,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "f18f0711c918",
@@ -1303,7 +1394,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "9d8391b790ba",
@@ -1331,7 +1422,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "f27c1058affc",
@@ -1444,7 +1535,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "6452a47abd58",
@@ -1472,7 +1563,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "b86b3fdb671d",
@@ -1500,7 +1591,34 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
+    },
+    {
+      "id": "4ddccad034f9",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Private Wealth Summer Analyst (London)",
+      "location": "Berkeley Square House London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183",
+      "posted_date": "",
+      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n202\n7\nBlackstone Private\nWealth Summer\nAnalyst\n(London)\nBlackstone Private Wealth\nBlackstone Private Wealth was\nestablished\nto answer the growing demand for Blackstone products from high-net worth investors. Partnering with many of the world’s largest private banks and wealth management firms as well as family offices, Blackstone’s Private Wealth team packages and delivers the full breadth of Blackstone’s alternative product capability to these firms and their clients and provides ongoing product and advisor support, as well as education and training around alternatives.\nProgramme\nDescription\nBlackstone's Summer Analyst Program is a\n10-week\nin-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nJob Description\nBlackstone’s Private Wealth Summer Analyst program is a unique experience among financial firms, enabling analysts to gain exposure to all aspects of\nprivate wealth\nbusiness.  The\nSummer A\nnalyst role is focused on supporting several areas of\nBlackstone\nP\nrivate Wealth\nin capacities ranging from fund development\n,\nmarketing,\ncapital raising to product management\n, client\nservicing\nand business analytics.\nSummer Analyst work may include:\nSupporting our client management teams with fund due diligence, onboarding, market\nintelligence\nand fundraising\nAnalyzing business/market trends and\nproviding\ntargeted prospecting guidance to sales and service teams\nCollaborating across various Blackstone business units to drive and support Private Wealth initiatives and activities\nPresenting projects, analys\ni\ns, and key insights to senior management\nQualifications\nBlackstone\nseeks\nto hire individuals who work well in a team-driven workin",
+      "start_date": "2026-12-01",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Blackstone\nto hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound\njudgment\nand have\ndemonstrated\nexcellence in prior endeavors.",
+      "source": "workday",
+      "first_seen": "2026-06-15",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: wealth management, sales, equity"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-26"
     },
     {
       "id": "a20be1015b59",
@@ -1528,7 +1646,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "fcb2ac675a49",
@@ -1556,7 +1674,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "62891f0f8d5d",
@@ -1584,7 +1702,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "afd7316ed4eb",
@@ -1640,7 +1758,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "8973da24c4b9",
@@ -1667,7 +1785,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "e075559b8c63",
@@ -1695,7 +1813,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "0557df9d2873",
@@ -1751,7 +1869,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "df964aa5f672",
@@ -1779,35 +1897,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
-    },
-    {
-      "id": "a1d96770e86f",
-      "bank": "Schroders",
-      "category": "Asset Manager",
-      "title": "Internship: Contrôle de Gestion & Finance Immobilière - Hôtellerie - 6 months (start Jan/Feb2027)",
-      "location": "Paris, Ile-de-France, France",
-      "url": "https://ekbq.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/1975",
-      "posted_date": "2026-09-24",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-24",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-11"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "a09c6c5db9ce",
@@ -1866,62 +1956,6 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "c8fcbc0ee543",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Corporate Banking, Placement Analyst Internship, Paris, France 2026",
-      "location": "Paris  France",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Paris--France/Banking--Corporate-Banking--Placement-Analyst-Internship--Paris--France-2026_25908794",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "25908794",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-04-17",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking, corporate banking",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-25"
-    },
-    {
-      "id": "02b6c0c4f148",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Investment Banking, Real Estate, Summer Analyst, London, United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking--Real-Estate--Summer-Analyst--London--United-Kingdom-2027_26998422",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "26998422",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-01",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-21"
-    },
-    {
       "id": "046259d0dd5e",
       "bank": "Barclays",
       "category": "Investment Bank",
@@ -1974,7 +2008,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "50d4b188d0a3",
@@ -2001,7 +2035,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "92f20208170d",
@@ -2028,7 +2062,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2055,7 +2089,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "d3c155e49b5d",
@@ -2083,7 +2117,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "403c76429287",
@@ -2111,7 +2145,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "6c1011e407fd",
@@ -2139,7 +2173,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "ae90a6b845a0",
@@ -2247,7 +2281,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "8ea868119967",
@@ -2274,7 +2308,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "966aeee2595b",
@@ -2301,7 +2335,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "e8557452bff2",
@@ -2328,7 +2362,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "977c5832be3c",
@@ -2355,7 +2389,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "8ebc0c5bae64",
@@ -2400,7 +2434,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-25",
-      "is_new": true,
+      "is_new": false,
       "match_score": 40,
       "match_reasons": [
         "Location: Paris",
@@ -2536,7 +2570,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-25",
-      "is_new": true,
+      "is_new": false,
       "match_score": 40,
       "match_reasons": [
         "Location: Paris",
@@ -2547,60 +2581,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-25"
-    },
-    {
-      "id": "730e6d64bd24",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Chargé(e) de Marketing Design - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Charg-e--de-Marketing-Design---Janvier-2027_JR016607",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016607",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-23",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Start: Jan 2027"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-11"
-    },
-    {
-      "id": "857369d486d5",
-      "bank": "Rothschild & Co",
-      "category": "Investment Bank",
-      "title": "Stage Documentation Juridique et Réglementaire - Janvier 2027",
-      "location": "Paris",
-      "url": "https://rothschildandco.wd3.myworkdayjobs.com/en-US/RothschildAndCo_Lateral/job/Paris/Stage-Documentation-Juridique-et-Rglementaire---Janvier-2027_JR016588",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "JR016588",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-10-19",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Start: Jan 2027"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-11"
     },
     {
       "id": "985927d66b60",
@@ -2627,7 +2607,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "c5d7eb586f35",
@@ -2654,7 +2634,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "92616a48b026",
@@ -2790,7 +2770,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "d3aaf8beb0de",
@@ -2818,7 +2798,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "5a6ba218b535",
@@ -2889,39 +2869,12 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-25",
-      "is_new": true,
+      "is_new": false,
       "match_score": 33,
       "match_reasons": [
         "Location: Paris",
         "Type: Internship/Stage",
         "Domain: audit"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-25"
-    },
-    {
-      "id": "e118228beea9",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Investment Banking, Placement Analyst, Madrid - Spain 2027",
-      "location": "Madrid  Spain",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Madrid--Spain/Banking--Investment-Banking--Placement-Analyst--Madrid---Spain-2027_26996278",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "26996278",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-24",
-      "is_new": false,
-      "match_score": 33,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Domain: banking, investment banking",
-        "Track privilégié: Corporate / Banking"
       ],
       "match_class": "low",
       "excluded": false,
@@ -2956,58 +2909,6 @@
       "last_seen": "2026-12-21"
     },
     {
-      "id": "4ddccad034f9",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Private Wealth Summer Analyst (London)",
-      "location": "Berkeley Square House London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183",
-      "posted_date": "",
-      "description": "43183 | Private Wealth",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-06-15",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-24"
-    },
-    {
-      "id": "afd7af9c4f3d",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Technology & Innovations - Software Engineer Summer Analyst",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358",
-      "posted_date": "",
-      "description": "45358",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-24"
-    },
-    {
       "id": "a28d9ddf3be0",
       "bank": "Blackstone",
       "category": "Private Equity",
@@ -3031,7 +2932,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-24"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "ef72728e7ab3",
@@ -3048,6 +2949,32 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-07-31",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-26"
+    },
+    {
+      "id": "afd7af9c4f3d",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Technology & Innovations - Software Engineer Summer Analyst",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358",
+      "posted_date": "",
+      "description": "45358",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-07",
       "is_new": false,
       "match_score": 30,
       "match_reasons": [
@@ -3110,7 +3037,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "a92510c0711e",
@@ -3137,7 +3064,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "61a8875c151c",
@@ -3163,7 +3090,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "bac21fa1e47f",
@@ -3189,7 +3116,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "ed698f6f6015",
@@ -3518,7 +3445,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-25",
-      "is_new": true,
+      "is_new": false,
       "match_score": 30,
       "match_reasons": [
         "Location: Paris",
@@ -3605,7 +3532,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "f11738af27ea",
@@ -3633,7 +3560,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": true,
@@ -3666,7 +3593,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": true,
@@ -3699,7 +3626,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "expired": true,
@@ -3731,7 +3658,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -3756,7 +3683,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "781dcefbbb09",
@@ -3781,7 +3708,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-25"
+      "last_seen": "2026-12-26"
     },
     {
       "id": "f6b7c3feca7f",
@@ -3809,7 +3736,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-21"
+      "last_seen": "2026-12-26"
     }
   ],
   "direct_links": [
@@ -5057,12 +4984,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 125,
-    "new_today": 4,
-    "high_match": 6,
-    "firms_scraped": 21,
-    "firms_failed": 11,
-    "firms_empty": 10,
+    "total_jobs": 122,
+    "new_today": 0,
+    "high_match": 9,
+    "firms_scraped": 20,
+    "firms_failed": 12,
+    "firms_empty": 11,
     "firms_total": 76
   }
 }
