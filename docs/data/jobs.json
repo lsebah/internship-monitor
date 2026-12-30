@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-30T14:57:35.770554+00:00",
+  "last_updated": "2026-12-30T18:49:50.448054+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Citi": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Wells Fargo": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Barclays": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Santander": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Invesco": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T14:57:35.770554+00:00"
+      "timestamp": "2026-12-30T18:49:50.448054+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -1468,7 +1468,7 @@
       "requirements": "Special Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)",
       "source": "workday",
       "first_seen": "2026-12-30",
-      "is_new": true,
+      "is_new": false,
       "match_score": 53,
       "match_reasons": [
         "Location: London",
@@ -1630,7 +1630,7 @@
       "title": "AI Innovation Intern (Private Banking) - 6 months",
       "location": "Madrid",
       "url": "https://lombardodier.wd3.myworkdayjobs.com/en-US/Lombard_Odier_Careers/job/Madrid/AI-Innovation-Intern--Private-Banking----6-months_R0007842",
-      "posted_date": "Posted 21 Days Ago",
+      "posted_date": "Posted 23 Days Ago",
       "description": "R0007842 | Interns",
       "start_date": "",
       "time_type": "",
@@ -1649,7 +1649,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "2752d14ffd09",
@@ -4838,11 +4838,11 @@
   ],
   "stats": {
     "total_jobs": 116,
-    "new_today": 1,
+    "new_today": 0,
     "high_match": 10,
-    "firms_scraped": 23,
-    "firms_failed": 9,
-    "firms_empty": 13,
+    "firms_scraped": 16,
+    "firms_failed": 16,
+    "firms_empty": 7,
     "firms_total": 76
   }
 }
