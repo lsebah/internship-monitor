@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-29T21:59:53.897972+00:00",
+  "last_updated": "2026-12-30T14:57:35.770554+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Barclays": {
-      "status": "error",
-      "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Santander": {
-      "status": "error",
-      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Invesco": {
-      "status": "error",
-      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -146,8 +146,8 @@
     },
     "Vanguard": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "count": 1,
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -208,7 +208,7 @@
     "Blackstone": {
       "status": "error",
       "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-29T21:59:53.897972+00:00"
+      "timestamp": "2026-12-30T14:57:35.770554+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": false,
@@ -431,7 +431,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": false,
@@ -463,7 +463,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": false,
@@ -495,7 +495,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "c8fcbc0ee543",
@@ -672,7 +672,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "53fd0a268227",
@@ -734,6 +734,36 @@
       "last_seen": "2026-12-16"
     },
     {
+      "id": "046259d0dd5e",
+      "bank": "Barclays",
+      "category": "Investment Bank",
+      "title": "Banking Off Cycle Internship Programme 2027 Paris",
+      "location": "Paris, 52 avenue Hoche",
+      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Paris-52-avenue-Hoche/Banking-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124856",
+      "posted_date": "Posted 8 Days Ago",
+      "description": "Job Description\nPurpose of the role\nTo participate in the day-to-day activities of the Investment Banking division. Gain broad exposure to different types of clients, transactions and focus on specialist areas.\nAccountabilities\nCollaboration on live deals, client pitches, support the team with advising on a broad range of corporate clients, delivering holistic, structured solutions to deliver on client goals.\nCollaboration with cross-functional teams to support business initiatives.\nParticipation in training and development programs to enhance skills and knowledge.\nIdentification of opportunities, development of business cases, management of the deployment and launch of new products and services for investment banking.\nManagement of client relationships and provision of customer service support to clients and customers, under steadily decreasing supervision, responding to questions about products and services, processing of transactions.\nDevelopment and implementation of financial models and strategies that support in decision making in investment banking. Understand how businesses work and learn from experts in the industry.\nAnalyst Expectations\nTo meet the needs of stakeholders/ customers through transactional processing and customer service.\nPerform routine and specific tasks as assigned, focussing on quality execution.\nNo people leadership roles at this grade.\nExecute work requirements as identified in processes and procedures, identify escalation of policy breaches as required.\nTake ownership for managing risk and strengthening controls in relation to the work you own or contribute to. Deliver your work and areas of responsibility in line with relevant rules, regulation and codes of conduct.\nGain and maintain an understanding of how assigned duties contribute to the activities of the team alongside knowledge of job activities and operational procedures within own role.\nFollow detailed and defined rules/ instructions and make simple judgements in straightforward situations typically having to select from defined and documented alternatives.\nDemonstrate a good knowledge and understanding of procedures.\nEvaluate and select the correct solution to problems to complete the tasks.\nPerform first line customer service related activities, interact with stakeholders on matters of customer service or administrative tasks, sometimes engaging with difficult contacts, networking with other employees where appropriate.\nAll colleagues will be expected to demonstrate ",
+      "start_date": "2026-12-22",
+      "time_type": "Full time",
+      "duration": "6 months",
+      "requirements": "Identification of opportunities, development of business cases, management of the deployment and launch of new products and services for investment banking.\nDevelopment and implementation of financial models and strategies that support in decision making in investment banking. Understand how businesses work and learn from experts in the industry.\nAnalyst Expectations\nTo meet the needs of stakeholders/ customers through transactional processing and customer service.\nPerform routine and specific tasks as assigned, focussing on quality execution.\nNo people leadership roles at this grade.",
+      "source": "workday",
+      "first_seen": "2026-12-22",
+      "is_new": false,
+      "match_score": 63,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: banking, investment banking, risk",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-30"
+    },
+    {
       "expired": false,
       "deadline": "",
       "id": "508fe019a909",
@@ -762,7 +792,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": false,
@@ -793,7 +823,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "03c12d616be0",
@@ -912,35 +942,6 @@
       "last_seen": "2026-12-18"
     },
     {
-      "id": "a2a4db87ddcf",
-      "bank": "Deutsche Bank",
-      "category": "Investment Bank",
-      "title": "Graduate Programme Wealth Management 2027 - Madrid (f/m/x)",
-      "location": "Madrid Paseo Castellana 18",
-      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Madrid-Paseo-Castellana-18/Graduate-Programme-Wealth-Management-2027---Madrid--f-m-x-_R0459473",
-      "posted_date": "Posted 5 Days Ago",
-      "description": "Job Description:\nFor over 150 years, our dedication to being the\nGlobal Hausbank\nfor our clients has been driven by our people – in around 60 countries and across more than 150 nationalities.\nTheir deep understanding, insights, expertise, and passion help our clients navigate an increasingly complex world – be it in our Corporate Bank, our Private Bank, our Investment Bank or our Asset Management division.\nTogether we can make a great impact for our clients home and abroad, securing their lasting success and financial security.\nAt Deutsche Bank, we are committed to fostering an inclusive and accessible work environment where everyone can thrive. In our commitment to diversity and in accordance with the Spanish General Disability Law (LGD), we especially welcome applications from qualified candidates with a recognized degree of disability.\nAbout the Graduate Programme:\nThe Deutsche Bank Graduate Programme is a comprehensive programme designed to provide you with exposure to a range of fascinating projects and ongoing professional and technical training to develop the skills you need to grow your career. You’ll feel supported by a network of peers and mentors and benefit from our global wellbeing programme.\nAbout the division:\nThe Private Bank combines Deutsche Bank’s private clients business in Spain and its international business with private and commercial clients together with Wealth Management in a single division.\nIn both the domestic Spain market and worldwide the Private Bank provides high-quality advice to over 20 million clients and a broad range of financial services in 19 countries – ranging from day-to-day banking services right through to advisory services for sophisticated Private Banking and Wealth Management clients.\nAbout the role:\nOur 12-months Graduate Programme is characterized by a focus on our product areas for private and wealth customers. You will benefit from structured learning opportunities and clear career planning whist rotating through different areas in Private Bank.\nYou will get to know our bank's products and support us in further developing our offerings. Immerse yourself in different product teams that are substantial for helping our customers achieve their financial goals and optimize their opportunities. This gives you a broad overview of all facets of private bank, including wealth management.\nBy developing individual solutions, you will expand your analytical and advisory skills and gain extensive experience in dealing",
-      "start_date": "2026-12-10",
-      "time_type": "Full time",
-      "duration": "12 months",
-      "requirements": "Possess no more than 12 months full-time, relevant work experience (excluding internships).",
-      "source": "workday",
-      "first_seen": "2026-12-12",
-      "is_new": false,
-      "match_score": 60,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
-        "Domain: banking, wealth management, private banking",
-        "Languages: Spanish",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
-    },
-    {
       "id": "4d36980e648e",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -967,7 +968,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "f608f51d47f0",
@@ -993,7 +994,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "62b9f8000b31",
@@ -1020,7 +1021,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "a6f01e15d261",
@@ -1162,7 +1163,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "98836783533b",
@@ -1191,7 +1192,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "d23c22f2c608",
@@ -1220,7 +1221,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "0a7e933c328f",
@@ -1249,7 +1250,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "3a506648372b",
@@ -1278,7 +1279,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "ba58a05065e4",
@@ -1307,7 +1308,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "54fe2bb80d15",
@@ -1336,7 +1337,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "3384a9189adf",
@@ -1365,7 +1366,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "794fad16fec1",
@@ -1394,7 +1395,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "de3e838c9593",
@@ -1421,7 +1422,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "008f6ad9ee31",
@@ -1453,6 +1454,35 @@
       "last_seen": "2026-12-26"
     },
     {
+      "id": "7775530559dd",
+      "bank": "Vanguard",
+      "category": "Asset Manager",
+      "title": "ISG Economics & Markets Internship - 12-Month Contractor",
+      "location": "London, United Kingdom",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/ISG-Economics---Markets-Internship---12-Month-Contractor_184876-1",
+      "posted_date": "Posted Today",
+      "description": "Project Contractor\nBuild your career and the future of investing!\nAt Vanguard, we make success accessible to everyone. That includes you.\nAs an intern in our Investment Strategy Group you’ll conduct research and analysis that inform strategic decisions, while learning one-on-one from world-class investment professionals. Working as part of the European Economics team, you’ll encounter vast learning opportunities, making it count for your career and for our investors.\nThis position is available for 12 months on a contractor basis.\nIn this role, you will\nKeep up to date with the latest European economic & financial market developments and summarise the main takeaways for both internal and external stakeholders\nMaintain, update and improve existing macroeconomic databases, slide decks and proprietary models\nConduct relevant and rigorous economic analysis to generate insight on topics relating to the macroeconomy and financial markets\nContribute to the thought leadership effort at Vanguard by being part of a key thematic research project, with the guidance of a supervisor\nGrow your skills through first-hand experience and exposure, mentorship from senior analysts and presentation opportunities\nInvest in your success\nWe’re looking for a team-oriented self-starter with a passion for economics and financial markets. This role will challenge your judgement and critical thinking skills in a fast-paced, dynamic environment. You’re excited to research and develop innovative ideas that are applicable to the business.\nAt Vanguard you’ll quickly hone your strong analytical and problem-solving skills, which will be the key to developing useful insights and making a real impact in the investing world.\nWhat it takes\nYou should have completed, or be actively pursuing, a bachelor’s degree in Economics, or a related field with a Master’s degree preferred\nProficiency in using Microsoft Office; and comfortable extracting data from various sources including Bloomberg and/or Macrobond\nStrong econometric knowledge is desired. Knowledge of Eviews, Python and/or R preferred\nEffective written & verbal communication skills; and a willingness to be a team-player\nSpecial Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)\nPlease note that we review applications on a rolling basis and may close this role early if there is a high level of interest. To avoid",
+      "start_date": "2026-12-30",
+      "time_type": "Full time",
+      "duration": "12 months",
+      "requirements": "Special Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)",
+      "source": "workday",
+      "first_seen": "2026-12-30",
+      "is_new": true,
+      "match_score": 53,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: strategy, research, economics",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-30"
+    },
+    {
       "id": "09b65cc29b0d",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1478,7 +1508,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "ef72728e7ab3",
@@ -1535,7 +1565,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "9d8391b790ba",
@@ -1563,36 +1593,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
-    },
-    {
-      "id": "f27c1058affc",
-      "bank": "JP Morgan",
-      "category": "Investment Bank",
-      "title": "2027 Quantitative Research Markets Associate Program – Off-Cycle Internship – London",
-      "location": "LONDON, LONDON, United Kingdom",
-      "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210775780",
-      "posted_date": "2026-11-13",
-      "description": "Join us to deliver innovative quant solutions for global markets. Solve complex problems and grow through hands-on learning. ",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-09-01",
-      "is_new": false,
-      "match_score": 50,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: research",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "599126b42145",
@@ -1676,7 +1677,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "6452a47abd58",
@@ -1704,7 +1705,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "b86b3fdb671d",
@@ -1732,7 +1733,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "4ddccad034f9",
@@ -1814,7 +1815,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "fcb2ac675a49",
@@ -1842,7 +1843,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "62891f0f8d5d",
@@ -1870,7 +1871,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "e77d0aba07dc",
@@ -2038,7 +2039,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "8973da24c4b9",
@@ -2065,35 +2066,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
-    },
-    {
-      "id": "0557df9d2873",
-      "bank": "Morgan Stanley",
-      "category": "Investment Bank",
-      "title": "2027 Investment Management Off-Cycle Internship - UK Institutional Sales (London)",
-      "location": "London",
-      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/22192-2027-Investment-Management-Off-Cycle-Internship-UK-Institutional-Sales-London/en-GB",
-      "posted_date": "",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oleeo",
-      "first_seen": "2026-11-20",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: sales",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "595620feb852",
@@ -2121,7 +2094,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "df964aa5f672",
@@ -2149,7 +2122,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "a09c6c5db9ce",
@@ -2177,7 +2150,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "ea9911170369",
@@ -2208,34 +2181,6 @@
       "last_seen": "2026-12-17"
     },
     {
-      "id": "046259d0dd5e",
-      "bank": "Barclays",
-      "category": "Investment Bank",
-      "title": "Banking Off Cycle Internship Programme 2027 Paris",
-      "location": "Paris, 52 avenue Hoche",
-      "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Paris-52-avenue-Hoche/Banking-Off-Cycle-Internship-Programme-2027-Paris_JR-0000124856",
-      "posted_date": "Posted Yesterday",
-      "description": "JR-0000124856",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-22",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: banking",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-23"
-    },
-    {
       "id": "5e239f5f4dd7",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -2260,7 +2205,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "50d4b188d0a3",
@@ -2287,7 +2232,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "92f20208170d",
@@ -2314,7 +2259,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2341,7 +2286,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "d3c155e49b5d",
@@ -2369,7 +2314,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "403c76429287",
@@ -2397,7 +2342,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "ae90a6b845a0",
@@ -2505,7 +2450,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "8ea868119967",
@@ -2532,7 +2477,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "966aeee2595b",
@@ -2559,7 +2504,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "e8557452bff2",
@@ -2586,7 +2531,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "977c5832be3c",
@@ -2613,7 +2558,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "8ebc0c5bae64",
@@ -2831,7 +2776,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "c5d7eb586f35",
@@ -2858,7 +2803,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "92616a48b026",
@@ -2915,33 +2860,6 @@
       "last_seen": "2026-12-25"
     },
     {
-      "id": "b82986319db3",
-      "bank": "Goldman Sachs",
-      "category": "Investment Bank",
-      "title": "2027 | EMEA | London | Internal Audit | Summer Analyst",
-      "location": "London, Greater London, England, United Kingdom",
-      "url": "https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CampusHiring/job/181882",
-      "posted_date": "2026-08-15",
-      "description": " ",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "oracle_hcm",
-      "first_seen": "2026-08-15",
-      "is_new": false,
-      "match_score": 33,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: audit"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-15"
-    },
-    {
       "id": "eaec3716841c",
       "bank": "Permira",
       "category": "Private Equity",
@@ -2967,7 +2885,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "d3aaf8beb0de",
@@ -2995,7 +2913,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "5a6ba218b535",
@@ -3022,7 +2940,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "4f56bb27834a",
@@ -3156,7 +3074,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "a92510c0711e",
@@ -3183,7 +3101,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "61a8875c151c",
@@ -3209,7 +3127,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "bac21fa1e47f",
@@ -3235,7 +3153,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "95aaad4ce3d0",
@@ -3523,7 +3441,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": true,
@@ -3556,7 +3474,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": true,
@@ -3589,7 +3507,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "expired": true,
@@ -3621,7 +3539,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -3646,7 +3564,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     },
     {
       "id": "781dcefbbb09",
@@ -3671,7 +3589,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2026-12-30"
     }
   ],
   "direct_links": [
@@ -4919,12 +4837,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 119,
-    "new_today": 0,
+    "total_jobs": 116,
+    "new_today": 1,
     "high_match": 10,
-    "firms_scraped": 18,
-    "firms_failed": 14,
-    "firms_empty": 10,
+    "firms_scraped": 23,
+    "firms_failed": 9,
+    "firms_empty": 13,
     "firms_total": 76
   }
 }
