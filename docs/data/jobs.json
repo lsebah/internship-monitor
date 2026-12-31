@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-31T15:11:27.598945+00:00",
+  "last_updated": "2026-12-31T19:12:04.937318+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Citi": {
       "status": "error",
       "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Wells Fargo": {
       "status": "error",
       "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Deutsche Bank": {
-      "status": "error",
-      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "status": "success",
+      "count": 1,
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "BBVA": {
-      "status": "error",
-      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "status": "success",
+      "count": 2,
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "error",
       "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -207,8 +207,8 @@
     },
     "Blackstone": {
       "status": "success",
-      "count": 3,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "count": 6,
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T15:11:27.598945+00:00"
+      "timestamp": "2026-12-31T19:12:04.937318+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -796,6 +796,35 @@
       "last_seen": "2026-12-31"
     },
     {
+      "id": "a2a4db87ddcf",
+      "bank": "Deutsche Bank",
+      "category": "Investment Bank",
+      "title": "Graduate Programme Wealth Management 2027 - Madrid (f/m/x)",
+      "location": "Madrid Paseo Castellana 18",
+      "url": "https://db.wd3.myworkdayjobs.com/en-US/DBWebsite/job/Madrid-Paseo-Castellana-18/Graduate-Programme-Wealth-Management-2027---Madrid--f-m-x-_R0459473",
+      "posted_date": "Posted 21 Days Ago",
+      "description": "Job Description:\nFor over 150 years, our dedication to being the\nGlobal Hausbank\nfor our clients has been driven by our people – in around 60 countries and across more than 150 nationalities.\nTheir deep understanding, insights, expertise, and passion help our clients navigate an increasingly complex world – be it in our Corporate Bank, our Private Bank, our Investment Bank or our Asset Management division.\nTogether we can make a great impact for our clients home and abroad, securing their lasting success and financial security.\nAt Deutsche Bank, we are committed to fostering an inclusive and accessible work environment where everyone can thrive. In our commitment to diversity and in accordance with the Spanish General Disability Law (LGD), we especially welcome applications from qualified candidates with a recognized degree of disability.\nAbout the Graduate Programme:\nThe Deutsche Bank Graduate Programme is a comprehensive programme designed to provide you with exposure to a range of fascinating projects and ongoing professional and technical training to develop the skills you need to grow your career. You’ll feel supported by a network of peers and mentors and benefit from our global wellbeing programme.\nAbout the division:\nThe Private Bank combines Deutsche Bank’s private clients business in Spain and its international business with private and commercial clients together with Wealth Management in a single division.\nIn both the domestic Spain market and worldwide the Private Bank provides high-quality advice to over 20 million clients and a broad range of financial services in 19 countries – ranging from day-to-day banking services right through to advisory services for sophisticated Private Banking and Wealth Management clients.\nAbout the role:\nOur 12-months Graduate Programme is characterized by a focus on our product areas for private and wealth customers. You will benefit from structured learning opportunities and clear career planning whist rotating through different areas in Private Bank.\nYou will get to know our bank's products and support us in further developing our offerings. Immerse yourself in different product teams that are substantial for helping our customers achieve their financial goals and optimize their opportunities. This gives you a broad overview of all facets of private bank, including wealth management.\nBy developing individual solutions, you will expand your analytical and advisory skills and gain extensive experience in dealing",
+      "start_date": "2026-12-10",
+      "time_type": "Full time",
+      "duration": "12 months",
+      "requirements": "Possess no more than 12 months full-time, relevant work experience (excluding internships).",
+      "source": "workday",
+      "first_seen": "2026-12-31",
+      "is_new": true,
+      "match_score": 60,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Domain: banking, wealth management, private banking",
+        "Languages: Spanish",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
+    },
+    {
       "id": "220cf4f2ad8b",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -994,46 +1023,18 @@
       "last_seen": "2026-12-25"
     },
     {
-      "id": "a28d9ddf3be0",
+      "id": "6c1011e407fd",
       "bank": "Blackstone",
       "category": "Private Equity",
-      "title": "2027 Blackstone Credit and Insurance, Infrastructure and Asset Based Credit Summer Analyst (London)",
+      "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
       "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Credit-and-Insurance--Infrastructure-and-Asset-Based-Credit-Summer-Analyst--London-_43862",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
       "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n2027 Blackstone Credit and Insurance, Infrastructure and Asset Based Credit Summer Analyst (London)\nBlackstone\nBlackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s nearly $1.2 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\nBlackstone Credit & Insurance\nBlackstone Credit & Insurance (“BXCI”) is one of the world’s leading credit investors. Our investments span the credit markets, including private investment grade, asset based lending, public investment grade and high yield, sustainable resources, infrastructure debt, collateralized loan obligations, direct lending and opportunistic credit. We seek to generate attractive risk-adjusted returns for institutional and individual investors by offering companies capital needed to strengthen and grow their businesses. BXCI is also a leading provider of investment management services for insurers, helping those companies better deliver for policyholders through our world-class capabilities in investment grade private credit.\nInfrastructure & Asset-Based Credit Group\nBXCI’s Infrastructure & Asset-Based Credit Group (“IABC”) manages $90 billion of assets under management and includes ~70 investment professionals across North America, Europe, and Asia. The global platform invests in a broad range of credit assets secured by physical or financial collateral, with deep expertise in commercial finance, consumer finance, leasing, and infrastructure, among other sectors. IABC benefits from Blackstone’s vast insights and consistent investment approach to inv",
-      "start_date": "2026-08-10",
+      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n202\n7\nBlackstone Real Estate Debt Strategies\nSummer Analyst -\nPrivate Investments\n&\nCapital Markets\n(London)\nBlackstone Real Estate\nBlackstone is a global leader in real estate investing. Blackstone’s real estate business was founded in 1991 and has US\n$319\nbillion\nof\ninvestor capital under management. Blackstone is the largest owner of commercial real estate globally,\nowning\nand operating assets across every major geography and sector, including\nlogistics\n, data centers, residential, office and hospitality. Our opportunistic funds\nseek\nto\nacquire\nundermanaged, well-located assets across the world. Blackstone’s Core+ business invests in\nsubstantially stabilized\nreal estate assets globally, through both institutional strategies and strategies tailored for income-focused individual investors including Blackstone Real Estate Income Trust, Inc. (BREIT). Blackstone Real Estate also\noperates\none of the leading global real estate debt businesses, providing comprehensive financing solutions across the capital structure and risk spectrum, including management of Blackstone Mortgage Trust (NYSE: BXMT).\nProgramme\nDescription\nBlackstone's Summer Analyst Program is a\n10 week\nin-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nReal Estate Debt Strategies\nBlackstone’s Real Estate Debt Strategies Group (“BREDS”) provides capital solutions across the commercial real estate capital structure, focusing on the origination, acquisition, and active management of real estate debt investments globally. Summer Analysts in BREDS gain hands on exposure to the evaluation and execution of European real estate debt investments, working alongside investme",
+      "start_date": "2026-11-10",
       "time_type": "Full time",
       "duration": "10 week",
-      "requirements": "Blackstone seeks to hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have demonstrated excellence in prior endeavors.\nThe successful candidate must possess:\nStrong verbal and written communication skills\nA desire to work in a team environment with dynamic roles\nA basic knowledge of accounting and finance\nSelf-motivation to find solutions independently, and humility to acknowledge limits and uncertainties",
-      "source": "workday",
-      "first_seen": "2026-08-10",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, risk, equity",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-28"
-    },
-    {
-      "id": "e075559b8c63",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Real Estate Partners Summer Analyst – Acquisitions, Asset Management, Capital Markets and Core+ (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Partners-Summer-Analyst---Acquisitions--Asset-Management--Capital-Markets-and-Core---London-_43155",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n202\n7\nBlackstone Real Estate\nPartners\nSummer Analyst – Acquisitions, Asset Management, Capital Markets and Core+ (London)\nBlackstone Real Estate\nBlackstone is a global leader in real estate investing. Blackstone’s real estate business was founded in 1991 and has US\n$319\nbillion\nof\ninvestor capital under management. Blackstone is the largest owner of commercial real estate globally,\nowning\nand operating assets across every major geography and sector, including\nlogistics\n, data centers, residential, office and hospitality. Our opportunistic funds\nseek\nto\nacquire\nundermanaged, well-located assets across the world. Blackstone’s Core+ business invests in\nsubstantially stabilized\nreal estate assets globally, through both institutional strategies and strategies tailored for income-focused individual investors including Blackstone Real Estate Income Trust, Inc. (BREIT). Blackstone Real Estate also\noperates\none of the leading global real estate debt businesses, providing comprehensive financing solutions across the capital structure and risk spectrum, including management of Blackstone Mortgage Trust (NYSE: BXMT).\nProgramme\nDescription\nBlackstone's Summer Analyst Program is a\n10 week\nin-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nBlackstone Real Estate Partners is seeking 202\n7\nSummer Analysts to join the following groups:\nReal Estate Acquisitions\nReal Estate Asset Management\nReal Estate Capital Markets\nReal Estate Core+\nPlease see information\nregarding\ngroups\nbelow:\nReal Estate Acquisitions\nBlackstone’s Real Estate Acquisitions Group focuses on originating,\nunderwriting\nand executing real estate investment opportunities. As a S",
-      "start_date": "2026-07-13",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Blackstone\nto hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have\ndemonstrated\nexcellence in prior endeavours\nThe successful candidate must\nStrong verbal and written communication skills",
+      "requirements": "Blackstone\nto hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound\njudgment\nand have\ndemonstrated\nexcellence in prior endeavors.",
       "source": "workday",
       "first_seen": "2026-06-15",
       "is_new": false,
@@ -1041,13 +1042,13 @@
       "match_reasons": [
         "Location: London",
         "Type: Internship/Stage",
-        "Domain: asset management, capital markets, risk",
+        "Domain: capital markets, risk, equity",
         "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "9dddb89ef634",
@@ -1424,34 +1425,6 @@
       "last_seen": "2026-12-31"
     },
     {
-      "id": "ef72728e7ab3",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Strategic Partners Real Estate Secondaries Summer Analyst (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Real-Estate-Secondaries-Summer-Analyst--London-_43623",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n2027 Blackstone Strategic Partners,\nReal Estate\nSecondaries Summer Analyst\n(London)\nStrategic Partners\nBlackstone Strategic Partners is a global capital solutions provider, with $\n100\nB of investor capital under management. We offer a range of liquidity opportunities to both limited and general partners, including secondaries, GP Stakes and co-investments across private markets. Founded in 2000, we are one of the world’s largest and most established secondaries platforms.\nProgramme Description:\nBlackstone's Summer Analyst Program is a 10 week in-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nJob Description\nBlackstone’s Summer Analyst program offers a unique experience among financial firms, enabling participants to enhance their perspective on business and investing. Strategic Partners provides the opportunity to join one of the most active and long-tenured investment teams in the\nreal estate\nsecondaries industry.\nSummer Analyst work may include:\nThe real estate vertical is a dedicated group of individuals within Strategic Partners focused exclusively on real estate secondaries investing. The Strategic Partners Real Estate Secondaries Summer Analyst will be involved in extensive valuation analysis and financial modeling of real estate funds and properties across all geographies and asset classes, including multifamily, industrial and logistics, hospitality, retail and niche sectors such as cold storage and data centers. The Strategic Partners Real Estate Secondaries Summer Analyst will gain valuable experience by working on secondary transactions, fund and asset-level recapitalizations, co-investments, primary commitments",
-      "start_date": "2026-07-31",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Blackstone seeks to hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound judgment and have demonstrated excellence in prior endeavors.\nThe successful candidate must possess:\nStrong verbal and written communication skills\nA desire to work in a team environment with dynamic roles\nA basic knowledge of accounting and finance\nSelf-motivation to find solutions independently, and humility to acknowledge limits and uncertainties",
-      "source": "workday",
-      "first_seen": "2026-07-31",
-      "is_new": false,
-      "match_score": 50,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-28"
-    },
-    {
       "id": "f18f0711c918",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -1760,6 +1733,34 @@
       "last_seen": "2026-12-31"
     },
     {
+      "id": "afd7316ed4eb",
+      "bank": "BBVA",
+      "category": "Bank",
+      "title": "🚀 Prácticas Educativas BBVA Área de Auditoría Interna. Madrid. Enero 2027",
+      "location": "28050, MADRID, Madrid",
+      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/28050-MADRID-Madrid/XMLNAME----Prcticas-Educativas-BBVA-rea-de-Auditora-Interna-Madrid-Enero-2027_JR00123121",
+      "posted_date": "Posted 10 Days Ago",
+      "description": "JR00123121",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-22",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage",
+        "Domain: audit",
+        "Start: Jan 2027"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
+    },
+    {
       "id": "e77d0aba07dc",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -1844,34 +1845,6 @@
       "last_seen": "2026-12-26"
     },
     {
-      "id": "afd7316ed4eb",
-      "bank": "BBVA",
-      "category": "Bank",
-      "title": "🚀 Prácticas Educativas BBVA Área de Auditoría Interna. Madrid. Enero 2027",
-      "location": "28050, MADRID, Madrid",
-      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/28050-MADRID-Madrid/XMLNAME----Prcticas-Educativas-BBVA-rea-de-Auditora-Interna-Madrid-Enero-2027_JR00123121",
-      "posted_date": "Posted Yesterday",
-      "description": "JR00123121",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-22",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: Madrid (preferred)",
-        "Type: Internship/Stage",
-        "Domain: audit",
-        "Start: Jan 2027"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-22"
-    },
-    {
       "id": "d9c92a5f606a",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1920,6 +1893,34 @@
         "Location: Madrid (preferred)",
         "Type: Internship/Stage",
         "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
+    },
+    {
+      "id": "e075559b8c63",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Real Estate Partners Summer Analyst – Acquisitions, Asset Management, Capital Markets and Core+ (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Partners-Summer-Analyst---Acquisitions--Asset-Management--Capital-Markets-and-Core---London-_43155",
+      "posted_date": "",
+      "description": "43155 | Real Estate",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-06-15",
+      "is_new": false,
+      "match_score": 43,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: asset management, capital markets",
+        "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "low",
       "excluded": false,
@@ -2196,34 +2197,6 @@
         "Domain: banking, investment banking",
         "Duration: 6-month / off-cycle",
         "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "6c1011e407fd",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
-      "posted_date": "",
-      "description": "43199 | Real Estate",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-06-15",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: capital markets",
-        "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "low",
       "excluded": false,
@@ -2910,6 +2883,32 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "9f6c0cb5da17",
+      "bank": "BBVA",
+      "category": "Bank",
+      "title": "Prácticas en Supervisión | Depositaría de Fondos de Inversión y Pensiones (Madrid)",
+      "location": "28050, MADRID, Madrid",
+      "url": "https://bbva.wd3.myworkdayjobs.com/en-US/BBVA/job/28050-MADRID-Madrid/Prcticas-en-Supervisin---Depositara-de-Fondos-de-Inversin-y-Pensiones--Madrid-_JR00123531",
+      "posted_date": "Posted 8 Days Ago",
+      "description": "JR00123531",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-31",
+      "is_new": true,
+      "match_score": 33,
+      "match_reasons": [
+        "Location: Madrid (preferred)",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
+    },
+    {
       "id": "cccbdabbe0e2",
       "bank": "Ardian",
       "category": "Private Equity",
@@ -2951,6 +2950,58 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-09-07",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
+    },
+    {
+      "id": "a28d9ddf3be0",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Credit and Insurance, Infrastructure and Asset Based Credit Summer Analyst (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Credit-and-Insurance--Infrastructure-and-Asset-Based-Credit-Summer-Analyst--London-_43862",
+      "posted_date": "",
+      "description": "43862 | Credit",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-08-10",
+      "is_new": false,
+      "match_score": 30,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
+    },
+    {
+      "id": "ef72728e7ab3",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Strategic Partners Real Estate Secondaries Summer Analyst (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Real-Estate-Secondaries-Summer-Analyst--London-_43623",
+      "posted_date": "",
+      "description": "43623 | Strategic Partners",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-07-31",
       "is_new": false,
       "match_score": 30,
       "match_reasons": [
@@ -4802,12 +4853,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 115,
-    "new_today": 0,
+    "total_jobs": 117,
+    "new_today": 2,
     "high_match": 10,
-    "firms_scraped": 17,
-    "firms_failed": 15,
-    "firms_empty": 8,
+    "firms_scraped": 20,
+    "firms_failed": 12,
+    "firms_empty": 9,
     "firms_total": 76
   }
 }
