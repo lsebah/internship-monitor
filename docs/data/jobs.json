@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-30T23:24:14.851171+00:00",
+  "last_updated": "2026-12-31T15:11:27.598945+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Citi": {
       "status": "error",
       "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Wells Fargo": {
       "status": "error",
       "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Santander": {
       "status": "error",
       "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,12 +100,12 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Julius Baer": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
@@ -114,17 +114,17 @@
     "BlackRock": {
       "status": "error",
       "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Fidelity International": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "State Street": {
-      "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 1,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "error",
-      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "success",
+      "count": 3,
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "success",
-      "count": 12,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-30T23:24:14.851171+00:00"
+      "timestamp": "2026-12-31T15:11:27.598945+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": false,
@@ -431,7 +431,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": false,
@@ -463,7 +463,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": false,
@@ -495,7 +495,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "c8fcbc0ee543",
@@ -672,7 +672,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "53fd0a268227",
@@ -702,36 +702,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-21"
-    },
-    {
-      "id": "da795d0cc990",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Investment Banking – Healthcare, Placement Analyst, London – United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking---Healthcare--Placement-Analyst--London---United-Kingdom-2027_261003080",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Citi is looking for placement analysts to join the Investment Banking Healthcare team in London, from February 2027.\nWe provide you with the knowledge and skills you need to succeed:\nWe’re committed to teaching you the ropes. During our 3-6 month placement analyst program, which starts in February 2027, you will be assigned to the IB Healthcare team. Successful placement analysts will be considered for a full time position after graduation.\nYour time here will look something like this:\nKeeping up to date on the latest news, developments and trends that are driving equity markets by using the intelligence of Citi’s global equities platform, communicating that information to your clients.\nDevelop an understanding of how companies are viewed and valued by institutional investors through speaking to some of the most important mutual fund and hedge fund managers.\nBuild financial models, assess valuation, and explore transaction opportunities for your clients\nConduct research and analyse industry trends.\nHelp to strengthen your clients’ shareholder base by conducting analysis on potential new investors.\nParticipate in client development by having an active role in building new and existing client relationships, and assisting in the presentation of new ideas to clients.\nWe want to hear from you if:\nYou are studying for a degree that allows for a 3-6-month industrial placement or have graduated.\nExpected to achieve or have achieved a 2:1 (or equivalent) at undergraduate level in any degree discipline.\nYou have an interest in business.\nYou are available to start in February 2027.\nWho we think will be a great fit:\nWe’re looking for motivated individuals, who are eager to grow their careers in Investment Banking. Successful candidates take pride in all aspects of their work and recognize that it is a reflection not just of the firm, but of themselves. We value diversity and so do you. We’ll also be looking for the following:\nCommitment to personal growth and career development including mobility and flexibility. You also have a strong desire to learn, are proactive, building rapport and relationships in team environments.\nDesire to develop a deep understanding of the financial industry.\nIntellectual curiosity and proactive approach to searching for new and creative ideas.\nStrong communication, planning, and organizational skills.\nUnquestioned commitment to integrity and ethical decision-making.\nInterest in business.\nWe will be recruiting on a rolling basis therefore ",
-      "start_date": "2026-10-27",
-      "time_type": "Full time",
-      "duration": "6 month",
-      "requirements": "Your time here will look something like this:\nKeeping up to date on the latest news, developments and trends that are driving equity markets by using the intelligence of Citi’s global equities platform, communicating that information to your clients.\nDevelop an understanding of how companies are viewed and valued by institutional investors through speaking to some of the most important mutual fund and hedge fund managers.\nBuild financial models, assess valuation, and explore transaction opportunities for your clients\nConduct research and analyse industry trends.\nHelp to strengthen your clients",
-      "source": "workday",
-      "first_seen": "2026-10-27",
-      "is_new": false,
-      "match_score": 63,
-      "match_reasons": [
-        "Location: London",
-        "Domain: banking, investment banking, equity",
-        "Level: Undergraduate",
-        "Duration: 6-month / off-cycle",
-        "Markets (Equities / FICC / Structuration)",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-16"
     },
     {
       "id": "046259d0dd5e",
@@ -792,7 +762,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": false,
@@ -823,36 +793,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
-      "id": "03c12d616be0",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Equity-Co-investment Stage - Juillet 2027 | Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Co-investment-Stage---Juillet-2027---Paris--M-F-_JR1002339",
-      "posted_date": "Posted 29 Days Ago",
-      "description": "Département : Co-Investment\nDurée : 6 mois\nLocalisation: Paris\nDate de début de stage: Juillet 2027\nLe rôle\nVous rejoindrez l’équipe de Co-investissement d'Ardian en tant que Private Equity Junior Analyst, et participerez à l'exécution de transactions minoritaires dans notre bureau de Paris. Vous participerez à chaque étape du processus d’investissement :\nDue Diligence\n– analyser et évaluer de manière critique les dossiers d’investissement de fonds de Private Equity Tier-1, les DD des conseils, les présentations du management, et participer à des réunions avec les fonds, les équipes dirigeantes et des experts sectoriels afin de développer une opinion d’investissement indépendante.\nRédaction des Investment Committee Memos (IC Memo)\n– exploiter les rapports des conseils et les recherches internes pour rédiger des sections complètes des mémos destinés au Comité d’Investissement, réaliser des analyses de valorisation et contribuer activement aux discussions d’équipe et aux Comités d’Investissement.\nAnalyse financière\n– construire des modèles LBO, challenger les hypothèses et tester la robustesse des scénarios, réaliser des analyses financières pour étayer les recommandations d’investissement.\nSuivi de portefeuille\n– suivre la performance des sociétés en portefeuille, identifier les principaux leviers de création de valeur et signaler les risques potentiels.\nVous serez pleinement intégré(e) à la deal team sur une grande variété de transactions – généralement entre 3 et 6 deals finalisés au cours de votre stage – chacune apportant un nouveau secteur, une nouvelle géographie et un nouveau fonds de Private Equity de premier plan, avec sa propre culture et approche d’investissement. Vous développerez dès le premier jour une culture business transversale, des compétences analytiques solides et un véritable jugement d’investissement.\nLe profil\nExcellents résultats académiques au sein d’une grande école de commerce, d’ingénieurs ou d’une université de premier plan\nUne expérience préalable en finance (M&A, conseil en stratégie, ou Private Equity)\nMaîtrise avancée d’Excel et des modèles LBO, ainsi qu’une bonne aisance avec les outils d’IA\nAu‑delà des compétences techniques, nous recherchons de la curiosité intellectuelle, un esprit critique et la capacité à travailler de manière autonome au sein d’une équipe\nUne maîtrise de l’anglais, notamment à l’écrit, est indispensable\nA propos de l’équipe\nArdian est l’un des principaux gestionnaires d’actifs sur les marchés privés ",
-      "start_date": "2026-11-16",
-      "time_type": "Full time",
-      "duration": "6 mois",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-17",
-      "is_new": false,
-      "match_score": 60,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, M&A, equity",
-        "Duration: 6-month / off-cycle",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "220cf4f2ad8b",
@@ -968,7 +909,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "f608f51d47f0",
@@ -994,7 +935,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "62b9f8000b31",
@@ -1021,7 +962,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "a6f01e15d261",
@@ -1051,34 +992,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-25"
-    },
-    {
-      "id": "6c1011e407fd",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n202\n7\nBlackstone Real Estate Debt Strategies\nSummer Analyst -\nPrivate Investments\n&\nCapital Markets\n(London)\nBlackstone Real Estate\nBlackstone is a global leader in real estate investing. Blackstone’s real estate business was founded in 1991 and has US\n$319\nbillion\nof\ninvestor capital under management. Blackstone is the largest owner of commercial real estate globally,\nowning\nand operating assets across every major geography and sector, including\nlogistics\n, data centers, residential, office and hospitality. Our opportunistic funds\nseek\nto\nacquire\nundermanaged, well-located assets across the world. Blackstone’s Core+ business invests in\nsubstantially stabilized\nreal estate assets globally, through both institutional strategies and strategies tailored for income-focused individual investors including Blackstone Real Estate Income Trust, Inc. (BREIT). Blackstone Real Estate also\noperates\none of the leading global real estate debt businesses, providing comprehensive financing solutions across the capital structure and risk spectrum, including management of Blackstone Mortgage Trust (NYSE: BXMT).\nProgramme\nDescription\nBlackstone's Summer Analyst Program is a\n10 week\nin-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nReal Estate Debt Strategies\nBlackstone’s Real Estate Debt Strategies Group (“BREDS”) provides capital solutions across the commercial real estate capital structure, focusing on the origination, acquisition, and active management of real estate debt investments globally. Summer Analysts in BREDS gain hands on exposure to the evaluation and execution of European real estate debt investments, working alongside investme",
-      "start_date": "2026-11-10",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Blackstone\nto hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound\njudgment\nand have\ndemonstrated\nexcellence in prior endeavors.",
-      "source": "workday",
-      "first_seen": "2026-06-15",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: capital markets, risk, equity",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-28"
     },
     {
       "id": "a28d9ddf3be0",
@@ -1163,7 +1076,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "98836783533b",
@@ -1192,7 +1105,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "d23c22f2c608",
@@ -1221,7 +1134,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "0a7e933c328f",
@@ -1250,7 +1163,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "3a506648372b",
@@ -1279,7 +1192,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "ba58a05065e4",
@@ -1308,7 +1221,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "54fe2bb80d15",
@@ -1337,7 +1250,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "3384a9189adf",
@@ -1366,7 +1279,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "794fad16fec1",
@@ -1395,7 +1308,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "de3e838c9593",
@@ -1422,7 +1335,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "008f6ad9ee31",
@@ -1508,7 +1421,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "ef72728e7ab3",
@@ -1565,7 +1478,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "9d8391b790ba",
@@ -1593,7 +1506,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "599126b42145",
@@ -1677,7 +1590,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "6452a47abd58",
@@ -1705,7 +1618,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "b86b3fdb671d",
@@ -1733,7 +1646,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "4ddccad034f9",
@@ -1760,34 +1673,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-28"
-    },
-    {
-      "id": "afd7af9c4f3d",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Technology & Innovations - Software Engineer Summer Analyst",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n2027 Blackstone Technology and Innovations (BXTI), Software Engineer Summer Analyst\nBlackstone Real Estate\nBlackstone Technology & Innovations (BXTI) is the technology organization that powers one of the world's leading alternative asset managers. We build platforms, applications, data systems, and automation capabilities that help Blackstone operate at scale, make investment decisions, manage risk, and deliver value to investors and portfolio companies.\nAt BXTI, engineers work directly on business-critical systems that support Blackstone's global operations. Our teams are highly collaborative, entrepreneurial, and focused on solving complex problems with technology. Interns are treated as engineers from day one and are given opportunities to contribute meaningful work alongside experienced developers, architects, and product teams.\nProgramme Description\nBlackstone's Summer Analyst Program is a 10 week in-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nJob Description\nAs a Summer Analyst in Software Engineering, you will help design, build, and support technology solutions used across Blackstone's businesses. Depending on team placement, you may work on software applications, cloud platforms, data systems, infrastructure automation, AI-enabled solutions, or internal developer platforms.\nYou will collaborate with engineers, product managers, data practitioners, and business stakeholders to solve real-world problems and deliver solutions that are scalable, resilient, and impactful.\nOur teams leverage modern software engineering practices, cloud technologies, automation, and data platforms, including AI-assisted development to",
-      "start_date": "2026-09-07",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Blackstone seeks individuals who are highly motivated, intellectually curious, and excited by solving challenging problems through technology.\nSuccessful candidates will demonstrate:\nStrong programming fundamentals in any modern programming language\nAnalytical thinking and problem-solving skills\nInterest in software engineering, cloud computing, data systems, or platform technologies\nAbility to work effectively within collaborative teams",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: risk, equity, private equity"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-28"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "a20be1015b59",
@@ -1815,7 +1701,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "fcb2ac675a49",
@@ -1843,7 +1729,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "62891f0f8d5d",
@@ -1871,7 +1757,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "e77d0aba07dc",
@@ -2011,7 +1897,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "8973da24c4b9",
@@ -2038,7 +1924,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "595620feb852",
@@ -2066,7 +1952,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "df964aa5f672",
@@ -2094,7 +1980,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "a09c6c5db9ce",
@@ -2122,7 +2008,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "ea9911170369",
@@ -2177,7 +2063,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "50d4b188d0a3",
@@ -2204,7 +2090,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "92f20208170d",
@@ -2231,7 +2117,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2258,7 +2144,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "d3c155e49b5d",
@@ -2286,7 +2172,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "403c76429287",
@@ -2314,7 +2200,35 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
+    },
+    {
+      "id": "6c1011e407fd",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
+      "posted_date": "",
+      "description": "43199 | Real Estate",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-06-15",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: capital markets",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2026-12-31"
     },
     {
       "id": "ae90a6b845a0",
@@ -2371,33 +2285,6 @@
       "last_seen": "2026-12-20"
     },
     {
-      "id": "0a0f022350d9",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Strategic Partners Off Cycle Intern (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Strategic-Partners-Off-Cycle-Intern--London-_45297",
-      "posted_date": "",
-      "description": "45297 | Strategic Partners",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-04",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-16"
-    },
-    {
       "id": "e61171cbfd9e",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -2422,7 +2309,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "8ea868119967",
@@ -2449,7 +2336,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "966aeee2595b",
@@ -2476,7 +2363,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "e8557452bff2",
@@ -2503,7 +2390,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "977c5832be3c",
@@ -2530,7 +2417,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "8ebc0c5bae64",
@@ -2748,7 +2635,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "c5d7eb586f35",
@@ -2775,7 +2662,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "92616a48b026",
@@ -2819,7 +2706,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-30",
-      "is_new": true,
+      "is_new": false,
       "match_score": 37,
       "match_reasons": [
         "Location: Paris",
@@ -2873,7 +2760,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-30",
-      "is_new": true,
+      "is_new": false,
       "match_score": 37,
       "match_reasons": [
         "Location: Paris",
@@ -2911,7 +2798,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "d3aaf8beb0de",
@@ -2939,7 +2826,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "5a6ba218b535",
@@ -2966,7 +2853,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "4f56bb27834a",
@@ -3050,20 +2937,20 @@
       "last_seen": "2026-12-30"
     },
     {
-      "id": "743cd0164b30",
+      "id": "afd7af9c4f3d",
       "bank": "Blackstone",
       "category": "Private Equity",
-      "title": "2027 Blackstone Credit and Insurance, Private Credit Strategies Summer Analyst (London)",
+      "title": "2027 Blackstone Technology & Innovations - Software Engineer Summer Analyst",
       "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Credit-and-Insurance--Private-Credit-Strategies-Summer-Analyst--London-_43864",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Technology---Innovations---Software-Engineer-Summer-Analyst_45358",
       "posted_date": "",
-      "description": "43864 | Credit",
+      "description": "45358",
       "start_date": "",
       "time_type": "",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-08-21",
+      "first_seen": "2026-09-07",
       "is_new": false,
       "match_score": 30,
       "match_reasons": [
@@ -3073,7 +2960,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "2694e9555222",
@@ -3100,7 +2987,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "a92510c0711e",
@@ -3127,7 +3014,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "61a8875c151c",
@@ -3153,7 +3040,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "bac21fa1e47f",
@@ -3179,7 +3066,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "76895c0c3ef9",
@@ -3196,7 +3083,7 @@
       "requirements": "",
       "source": "workday",
       "first_seen": "2026-12-30",
-      "is_new": true,
+      "is_new": false,
       "match_score": 30,
       "match_reasons": [
         "Location: Paris",
@@ -3519,7 +3406,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": true,
@@ -3552,7 +3439,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": true,
@@ -3585,7 +3472,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "expired": true,
@@ -3617,7 +3504,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -3642,7 +3529,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     },
     {
       "id": "781dcefbbb09",
@@ -3667,7 +3554,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2026-12-31"
     }
   ],
   "direct_links": [
@@ -4915,12 +4802,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 119,
-    "new_today": 3,
+    "total_jobs": 115,
+    "new_today": 0,
     "high_match": 10,
-    "firms_scraped": 20,
-    "firms_failed": 12,
-    "firms_empty": 10,
+    "firms_scraped": 17,
+    "firms_failed": 15,
+    "firms_empty": 8,
     "firms_total": 76
   }
 }
