@@ -1,45 +1,45 @@
 {
-  "last_updated": "2026-12-31T21:42:25.522700+00:00",
+  "last_updated": "2027-01-01T15:42:19.812696+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "status": "success",
+      "count": 2,
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Wells Fargo": {
-      "status": "error",
-      "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Deutsche Bank": {
       "status": "error",
       "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -68,22 +68,22 @@
     "Rothschild & Co": {
       "status": "error",
       "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "BBVA": {
       "status": "error",
       "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Santander": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -100,31 +100,31 @@
     "Lombard Odier": {
       "status": "error",
       "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Julius Baer": {
       "status": "error",
       "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Fidelity International": {
-      "status": "error",
-      "error": "ScrapeError: Workday Fidelity International unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "State Street": {
       "status": "error",
       "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,12 +133,12 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Invesco": {
       "status": "error",
       "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "PIMCO": {
       "status": "link_only",
@@ -146,8 +146,8 @@
     },
     "Vanguard": {
       "status": "success",
-      "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "count": 1,
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Man Group": {
       "status": "success",
-      "count": 1,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "count": 0,
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "success",
-      "count": 6,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "status": "error",
+      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,7 +217,7 @@
     "Apollo Global Management": {
       "status": "error",
       "error": "ScrapeError: Workday Apollo Global Management unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
@@ -226,12 +226,12 @@
     "Ardian": {
       "status": "error",
       "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2026-12-31T21:42:25.522700+00:00"
+      "timestamp": "2027-01-01T15:42:19.812696+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -400,7 +400,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "expired": false,
@@ -431,7 +431,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "expired": false,
@@ -463,7 +463,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "expired": false,
@@ -495,7 +495,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "c8fcbc0ee543",
@@ -525,7 +525,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "916bb5fe0aa0",
@@ -615,7 +615,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-29"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "f287bccf8815",
@@ -672,7 +672,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "53fd0a268227",
@@ -762,38 +762,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
-    },
-    {
-      "expired": false,
-      "deadline": "",
-      "id": "8d1fc50ef910",
-      "bank": "Avolta Partners",
-      "category": "Investment Bank",
-      "title": "Stage M&A – Levée de fonds (Janvier 2027)",
-      "location": "Paris, France",
-      "url": "https://www.welcometothejungle.com/fr/companies/avolta-partners/jobs/stage-m-a-levee-de-fonds-janvier-2027_paris",
-      "posted_date": "",
-      "description": "Stage M&A et levée de fonds tech, démarrage fin décembre 2026 / janvier 2027, 6 mois.",
-      "start_date": "2026-12",
-      "duration": "6-month internship",
-      "requirements": "",
-      "source": "curated",
-      "first_seen": "2026-07-19",
-      "is_new": false,
-      "match_score": 60,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: M&A",
-        "Duration: 6-month / off-cycle",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "a2a4db87ddcf",
@@ -938,7 +907,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "f608f51d47f0",
@@ -964,7 +933,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "62b9f8000b31",
@@ -991,7 +960,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "a6f01e15d261",
@@ -1077,7 +1046,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "98836783533b",
@@ -1106,7 +1075,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "d23c22f2c608",
@@ -1135,7 +1104,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "0a7e933c328f",
@@ -1164,7 +1133,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "3a506648372b",
@@ -1193,7 +1162,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "ba58a05065e4",
@@ -1222,7 +1191,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "54fe2bb80d15",
@@ -1251,7 +1220,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "3384a9189adf",
@@ -1280,7 +1249,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "794fad16fec1",
@@ -1309,7 +1278,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "de3e838c9593",
@@ -1336,7 +1305,36 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "7775530559dd",
+      "bank": "Vanguard",
+      "category": "Asset Manager",
+      "title": "ISG Economics & Markets Internship - 12-Month Contractor",
+      "location": "London, United Kingdom",
+      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/ISG-Economics---Markets-Internship---12-Month-Contractor_184876-1",
+      "posted_date": "Posted 2 Days Ago",
+      "description": "Project Contractor\nBuild your career and the future of investing!\nAt Vanguard, we make success accessible to everyone. That includes you.\nAs an intern in our Investment Strategy Group you’ll conduct research and analysis that inform strategic decisions, while learning one-on-one from world-class investment professionals. Working as part of the European Economics team, you’ll encounter vast learning opportunities, making it count for your career and for our investors.\nThis position is available for 12 months on a contractor basis.\nIn this role, you will\nKeep up to date with the latest European economic & financial market developments and summarise the main takeaways for both internal and external stakeholders\nMaintain, update and improve existing macroeconomic databases, slide decks and proprietary models\nConduct relevant and rigorous economic analysis to generate insight on topics relating to the macroeconomy and financial markets\nContribute to the thought leadership effort at Vanguard by being part of a key thematic research project, with the guidance of a supervisor\nGrow your skills through first-hand experience and exposure, mentorship from senior analysts and presentation opportunities\nInvest in your success\nWe’re looking for a team-oriented self-starter with a passion for economics and financial markets. This role will challenge your judgement and critical thinking skills in a fast-paced, dynamic environment. You’re excited to research and develop innovative ideas that are applicable to the business.\nAt Vanguard you’ll quickly hone your strong analytical and problem-solving skills, which will be the key to developing useful insights and making a real impact in the investing world.\nWhat it takes\nYou should have completed, or be actively pursuing, a bachelor’s degree in Economics, or a related field with a Master’s degree preferred\nProficiency in using Microsoft Office; and comfortable extracting data from various sources including Bloomberg and/or Macrobond\nStrong econometric knowledge is desired. Knowledge of Eviews, Python and/or R preferred\nEffective written & verbal communication skills; and a willingness to be a team-player\nSpecial Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)\nPlease note that we review applications on a rolling basis and may close this role early if there is a high level of interest. To avoid",
+      "start_date": "2026-12-30",
+      "time_type": "Full time",
+      "duration": "12 months",
+      "requirements": "Special Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)",
+      "source": "workday",
+      "first_seen": "2026-12-30",
+      "is_new": false,
+      "match_score": 53,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: strategy, research, economics",
+        "Level: Undergraduate",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
     },
     {
       "id": "008f6ad9ee31",
@@ -1368,35 +1366,6 @@
       "last_seen": "2026-12-26"
     },
     {
-      "id": "7775530559dd",
-      "bank": "Vanguard",
-      "category": "Asset Manager",
-      "title": "ISG Economics & Markets Internship - 12-Month Contractor",
-      "location": "London, United Kingdom",
-      "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/London-United-Kingdom/ISG-Economics---Markets-Internship---12-Month-Contractor_184876-1",
-      "posted_date": "Posted Today",
-      "description": "Project Contractor\nBuild your career and the future of investing!\nAt Vanguard, we make success accessible to everyone. That includes you.\nAs an intern in our Investment Strategy Group you’ll conduct research and analysis that inform strategic decisions, while learning one-on-one from world-class investment professionals. Working as part of the European Economics team, you’ll encounter vast learning opportunities, making it count for your career and for our investors.\nThis position is available for 12 months on a contractor basis.\nIn this role, you will\nKeep up to date with the latest European economic & financial market developments and summarise the main takeaways for both internal and external stakeholders\nMaintain, update and improve existing macroeconomic databases, slide decks and proprietary models\nConduct relevant and rigorous economic analysis to generate insight on topics relating to the macroeconomy and financial markets\nContribute to the thought leadership effort at Vanguard by being part of a key thematic research project, with the guidance of a supervisor\nGrow your skills through first-hand experience and exposure, mentorship from senior analysts and presentation opportunities\nInvest in your success\nWe’re looking for a team-oriented self-starter with a passion for economics and financial markets. This role will challenge your judgement and critical thinking skills in a fast-paced, dynamic environment. You’re excited to research and develop innovative ideas that are applicable to the business.\nAt Vanguard you’ll quickly hone your strong analytical and problem-solving skills, which will be the key to developing useful insights and making a real impact in the investing world.\nWhat it takes\nYou should have completed, or be actively pursuing, a bachelor’s degree in Economics, or a related field with a Master’s degree preferred\nProficiency in using Microsoft Office; and comfortable extracting data from various sources including Bloomberg and/or Macrobond\nStrong econometric knowledge is desired. Knowledge of Eviews, Python and/or R preferred\nEffective written & verbal communication skills; and a willingness to be a team-player\nSpecial Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)\nPlease note that we review applications on a rolling basis and may close this role early if there is a high level of interest. To avoid",
-      "start_date": "2026-12-30",
-      "time_type": "Full time",
-      "duration": "12 months",
-      "requirements": "Special Factors\nVanguard is not offering visa sponsorship for this position\nThis is a hybrid position and would require you to work in the office 3 days per week (Tuesday, Wednesday & Thursday)",
-      "source": "workday",
-      "first_seen": "2026-12-30",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: strategy, research, economics",
-        "Level: Undergraduate",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
       "id": "09b65cc29b0d",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1422,7 +1391,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "f18f0711c918",
@@ -1451,7 +1420,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "9d8391b790ba",
@@ -1479,7 +1448,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "599126b42145",
@@ -1563,7 +1532,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "6452a47abd58",
@@ -1591,7 +1560,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "b86b3fdb671d",
@@ -1701,7 +1670,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "fcb2ac675a49",
@@ -1729,7 +1698,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "62891f0f8d5d",
@@ -1757,7 +1726,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "afd7316ed4eb",
@@ -1897,7 +1866,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "8973da24c4b9",
@@ -1924,7 +1893,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "e075559b8c63",
@@ -1980,7 +1949,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "df964aa5f672",
@@ -2008,7 +1977,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "a09c6c5db9ce",
@@ -2036,35 +2005,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "ea9911170369",
-      "bank": "Citi",
-      "category": "Investment Bank",
-      "title": "Banking, Investment Banking - Financial Institution Group (FIG), Summer Analyst, London, United Kingdom 2027",
-      "location": "London  United Kingdom",
-      "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/London--United-Kingdom/Banking--Investment-Banking---Financial-Institution-Group--FIG---Summer-Analyst--London--United-Kingdom-2027_26998415",
-      "posted_date": "Posted 30 Days Ago",
-      "description": "26998415",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-05",
-      "is_new": false,
-      "match_score": 43,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: banking, investment banking",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-17"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "5e239f5f4dd7",
@@ -2091,7 +2032,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "50d4b188d0a3",
@@ -2118,7 +2059,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "92f20208170d",
@@ -2145,7 +2086,34 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "39b21940bd87",
+      "bank": "Morgan Stanley",
+      "category": "Investment Bank",
+      "title": "2027 Investment Management Off-Cycle Internship – Parametric EMEA (Paris)",
+      "location": "Paris",
+      "url": "https://morganstanley.tal.net/vx/lang-en-GB/mobile-0/brand-2/candidate/so/pm/1/pl/1/opp/21763-2027-Investment-Management-Off-Cycle-Internship-Parametric-EMEA-Paris/en-GB",
+      "posted_date": "",
+      "description": "",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "oleeo",
+      "first_seen": "2027-01-01",
+      "is_new": true,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
     },
     {
       "id": "9f9a06b3ba40",
@@ -2172,7 +2140,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "d3c155e49b5d",
@@ -2200,7 +2168,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "403c76429287",
@@ -2228,7 +2196,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "ae90a6b845a0",
@@ -2309,7 +2277,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "8ea868119967",
@@ -2336,7 +2304,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "966aeee2595b",
@@ -2363,7 +2331,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "e8557452bff2",
@@ -2390,7 +2358,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "977c5832be3c",
@@ -2417,35 +2385,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "8ebc0c5bae64",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Capital Markets Stage - Mars 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Capital-Markets-Stage---Mars-2027---Paris--H-F-_JR1002111",
-      "posted_date": "Posted 16 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-07",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: capital markets",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-17"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "c957536bb31b",
@@ -2635,7 +2575,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "c5d7eb586f35",
@@ -2662,7 +2602,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "92616a48b026",
@@ -2798,7 +2738,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": true,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "d3aaf8beb0de",
@@ -2826,7 +2766,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "5a6ba218b535",
@@ -2853,7 +2793,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "4f56bb27834a",
@@ -3039,7 +2979,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "a92510c0711e",
@@ -3066,7 +3006,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "61a8875c151c",
@@ -3092,7 +3032,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "bac21fa1e47f",
@@ -3118,7 +3058,7 @@
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "76895c0c3ef9",
@@ -3381,32 +3321,6 @@
       "last_seen": "2026-12-29"
     },
     {
-      "id": "8826dc5019b5",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Affaires Publiques et Gouvernementales Stage - Mars 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Affaires-Publiques-et-Gouvernementales-Stage---Mars-2027---Paris--H-F-_JR1002137",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-25",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-17"
-    },
-    {
       "id": "9e06fed0a621",
       "bank": "Schroders",
       "category": "Asset Manager",
@@ -3491,7 +3405,39 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
+    },
+    {
+      "expired": true,
+      "deadline": "",
+      "id": "8d1fc50ef910",
+      "bank": "Avolta Partners",
+      "category": "Investment Bank",
+      "title": "Stage M&A – Levée de fonds (Janvier 2027)",
+      "location": "Paris, France",
+      "url": "https://www.welcometothejungle.com/fr/companies/avolta-partners/jobs/stage-m-a-levee-de-fonds-janvier-2027_paris",
+      "posted_date": "",
+      "description": "Stage M&A et levée de fonds tech, démarrage fin décembre 2026 / janvier 2027, 6 mois.",
+      "start_date": "2026-12",
+      "duration": "6-month internship",
+      "requirements": "",
+      "source": "curated",
+      "first_seen": "2026-07-19",
+      "is_new": false,
+      "match_score": 20,
+      "match_reasons": [
+        "⚠ Offre expirée (deadline dépassée)",
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: M&A",
+        "Duration: 6-month / off-cycle",
+        "Start: Jan 2027",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "minimal",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
     },
     {
       "expired": true,
@@ -3524,7 +3470,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "expired": true,
@@ -3556,7 +3502,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "e8fe2d2f5d62",
@@ -3581,7 +3527,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "781dcefbbb09",
@@ -3606,7 +3552,7 @@
       "match_class": "minimal",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-31"
+      "last_seen": "2027-01-01"
     }
   ],
   "direct_links": [
@@ -4854,12 +4800,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 117,
-    "new_today": 0,
+    "total_jobs": 115,
+    "new_today": 1,
     "high_match": 10,
-    "firms_scraped": 18,
-    "firms_failed": 14,
-    "firms_empty": 9,
+    "firms_scraped": 21,
+    "firms_failed": 11,
+    "firms_empty": 12,
     "firms_total": 76
   }
 }
