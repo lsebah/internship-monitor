@@ -1,45 +1,45 @@
 {
-  "last_updated": "2027-01-01T19:11:23.016605+00:00",
+  "last_updated": "2027-01-01T21:56:43.048791+00:00",
   "scrape_status": {
     "JP Morgan": {
       "status": "success",
       "count": 2,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Goldman Sachs": {
       "status": "success",
       "count": 28,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Morgan Stanley": {
       "status": "success",
       "count": 10,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Citi": {
-      "status": "error",
-      "error": "ScrapeError: Workday Citi unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Bank of America": {
       "status": "success",
       "count": 3,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Wells Fargo": {
       "status": "error",
       "error": "ScrapeError: Workday Wells Fargo unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Deutsche Bank": {
-      "status": "error",
-      "error": "ScrapeError: Workday Deutsche Bank unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Barclays": {
       "status": "error",
       "error": "ScrapeError: Workday Barclays unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "HSBC": {
       "status": "link_only",
@@ -66,24 +66,24 @@
       "count": 0
     },
     "Rothschild & Co": {
-      "status": "error",
-      "error": "ScrapeError: Workday Rothschild & Co unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Lazard": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "BBVA": {
-      "status": "error",
-      "error": "ScrapeError: Workday BBVA unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Santander": {
-      "status": "error",
-      "error": "ScrapeError: Workday Santander unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "CaixaBank": {
       "status": "link_only",
@@ -98,33 +98,33 @@
       "count": 0
     },
     "Lombard Odier": {
-      "status": "error",
-      "error": "ScrapeError: Workday Lombard Odier unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Julius Baer": {
-      "status": "error",
-      "error": "ScrapeError: Workday Julius Baer unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Edmond de Rothschild": {
       "status": "link_only",
       "count": 0
     },
     "BlackRock": {
-      "status": "error",
-      "error": "ScrapeError: Workday BlackRock unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Fidelity International": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "State Street": {
-      "status": "error",
-      "error": "ScrapeError: Workday State Street unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Amundi": {
       "status": "link_only",
@@ -133,21 +133,21 @@
     "Schroders": {
       "status": "success",
       "count": 2,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Invesco": {
-      "status": "error",
-      "error": "ScrapeError: Workday Invesco unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "PIMCO": {
       "status": "link_only",
       "count": 0
     },
     "Vanguard": {
-      "status": "error",
-      "error": "ScrapeError: Workday Vanguard unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 0,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Tikehau Capital": {
       "status": "link_only",
@@ -164,7 +164,7 @@
     "Point72": {
       "status": "success",
       "count": 3,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "LMR Partners": {
       "status": "link_only",
@@ -181,17 +181,17 @@
     "Bridgewater Associates": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Man Group": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Marshall Wace": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Brevan Howard": {
       "status": "link_only",
@@ -206,9 +206,9 @@
       "count": 0
     },
     "Blackstone": {
-      "status": "error",
-      "error": "ScrapeError: Workday Blackstone unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 2,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "KKR": {
       "status": "link_only",
@@ -217,21 +217,21 @@
     "Apollo Global Management": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Carlyle Group": {
       "status": "link_only",
       "count": 0
     },
     "Ardian": {
-      "status": "error",
-      "error": "ScrapeError: Workday Ardian unreachable: HTTP 429",
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "status": "success",
+      "count": 16,
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Apax Partners": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Thoma Bravo": {
       "status": "link_only",
@@ -244,12 +244,12 @@
     "Permira": {
       "status": "success",
       "count": 2,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "EQT": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Eurazeo": {
       "status": "link_only",
@@ -266,7 +266,7 @@
     "TPG": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Cinven": {
       "status": "link_only",
@@ -275,7 +275,7 @@
     "Evercore": {
       "status": "success",
       "count": 0,
-      "timestamp": "2027-01-01T19:11:23.016605+00:00"
+      "timestamp": "2027-01-01T21:56:43.048791+00:00"
     },
     "Houlihan Lokey": {
       "status": "link_only",
@@ -498,6 +498,66 @@
       "last_seen": "2027-01-01"
     },
     {
+      "id": "92616a48b026",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Equity Semiconductor Stage - Juillet ou Septembre 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Juillet-ou-Septembre-2027-I-Paris--H-F-_JR1002377",
+      "posted_date": "Posted 21 Days Ago",
+      "description": "Département : Semiconductor - Buyout\nDurée : 6 mois\nLieu : Paris\nDébut du stage : Juillet ou Septembre 2027\nL'équipe\nARDIAN Semiconductor, plateforme d'investissement hybride et pionnière dédiée à l'industrie des semiconducteurs, propose un stage de 6 mois au sein de son bureau parisien, à partir de juillet ou septembre 2027. Au sein d’une équipe au positionnement hybride et thématique, le stagiaire bénéficiera d’une large exposition et d’une couverture européenne.\nLe rôle\nAu sein de l’équipe ARDIAN Semiconductor, les missions seront les suivantes :\nAssister l’équipe d’investissement dans l’analyse financière et la valorisation des projets ainsi que la préparation des documents internes\nSuivre le dealflow et effectuer les reportings sur l’outil CRM\nEffectuer des revues de segment de marché et suivre quotidiennement les tendances de l’industrie\nAssister l’équipe sur des besoins ad-hoc dans le cadre du fundraising\nParticiper au suivi des sociétés en portefeuille\nUn stage dans l’équipe ARDIAN Semiconductor offre une vue globale sur l’industrie du Private Equity, et permet d’être confronté à une multitude de sujets incluant le processus d’origination et d’exécution de transactions, ainsi qu'une vue d'ensemble sur la gestion opérationnelle des sociétés en portefeuille, en collaboration avec l’équipe Silian Partners aux côtés de l'équipe d'investissement d'Ardian.\nCompétences requises\nRigueur et sens du détail\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nEfficacité\nOrganisation\nLe profil\n:\nDiplôme\nGrande école d'ingénieur, avec une spécialisation dans le domaine de la finance (obtenu ou en dernière année d'études)\nOu grande école de commerce, avec une spécialisation dans le domaine de la finance (obtenu ou en dernière année d'études)\nUne première expérience dans les domaines suivants est un prérequis : private equity, M&A ou transaction services dans une société financière ou de conseil en stratégie de premier plan\nAppétence pour l’industrie des semiconducteurs\nBonne connaissance des modèles financiers, de la comptabilité et de la Corporate Finance\nAnglais courant obligatoire, la pratique de l’Allemand est un plus\nMaitrise d’Excel, Word et Power Point\nA propos d’ARDIAN Semiconductor\n:\nArdian Semiconductor est une plateforme d’investissement pionnière dans l’industrie des semiconducteurs opérée via un partenariat stratégique exclusif avec l’équipe Silian Partners, lancée en 2023. Le fonds vise une taille totale de 1 milliar",
+      "start_date": "2026-12-11",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-16",
+      "is_new": false,
+      "match_score": 70,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, M&A, equity",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "1da43e788089",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Département : Semiconductor - Buyout\nDurée : 6 mois\nLieu : Paris\nDébut du stage : Mars 2027\nL'équipe\nARDIAN Semiconductor, plateforme d'investissement hybride et pionnière dédiée à l'industrie des semiconducteurs, propose un stage de 6 mois au sein de son bureau parisien, à partir de juillet 2026. Au sein d’une équipe au positionnement hybride et thématique, le stagiaire bénéficiera d’une large exposition et d’une couverture européenne.\nLe rôle\nAu sein de l’équipe ARDIAN Semiconductor, les missions seront les suivantes :\nAssister l’équipe d’investissement dans l’analyse financière et la valorisation des projets ainsi que la préparation des documents internes\nSuivre le dealflow et effectuer les reportings sur l’outil CRM\nEffectuer des revues de segment de marché et suivre quotidiennement les tendances de l’industrie\nAssister l’équipe sur des besoins ad-hoc dans le cadre du fundraising\nParticiper au suivi des sociétés en portefeuille\nUn stage dans l’équipe ARDIAN Semiconductor offre une vue globale sur l’industrie du Private Equity, et permet d’être confronté à une multitude de sujets incluant le processus d’origination et d’exécution de transactions, ainsi qu'une vue d'ensemble sur la gestion opérationnelle des sociétés en portefeuille, en collaboration avec l’équipe Silian Partners aux côtés de l'équipe d'investissement d'Ardian.\nCompétences requises\nRigueur et sens du détail\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nEfficacité\nOrganisation\nLe profil\n:\nDiplôme\nGrande école d'ingénieur ou grande école de commerce, avec une spécialisation dans le domaine de la finance (obtenu ou en dernière année d'études)\nUne première expérience dans les domaines suivants est un prérequis : private equity, M&A ou transaction services dans une société financière ou de conseil en stratégie de premier plan\nAppétence pour l’industrie des semiconducteurs\nBonne connaissance des modèles financiers, de la comptabilité et de la Corporate Finance\nAnglais courant obligatoire, la pratique de l’Allemand est un plus\nMaitrise d’Excel, Word et Power Point\nA propos d’ARDIAN Semiconductor\n:\nArdian Semiconductor est une plateforme d’investissement pionnière dans l’industrie des semiconducteurs opérée via un partenariat stratégique exclusif avec l’équipe Silian Partners, lancée en 2023. Le fonds vise une taille totale de 1 milliard d'euros, afin d’investir dans 10 à 15 entreprises. La plateforme s’appuie sur une équipe de hauts dirigeants de l'industr",
+      "start_date": "2026-12-01",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-09-08",
+      "is_new": false,
+      "match_score": 70,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, M&A, equity",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "good",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "c8fcbc0ee543",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -534,7 +594,7 @@
       "title": "Secondaries & Primaries Intern - March 2027 | London",
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-Intern---March-2027---London_JR1002365",
-      "posted_date": "Posted 21 Days Ago",
+      "posted_date": "Posted 23 Days Ago",
       "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking an Off-Cycle Intern to join the Secondaries & Primaries team in our London office for a 5.5-month internship starting in March 2027. The intern will work closely with the deal team, supporting on the monitoring of the existing portfolio and the pricing of new secondary transactions.\nJob Responsibilities:\nMonitoring of existing portfolio and pricing for new transactions\nSupporting the investment team with various transversal tasks\nSpecialised business and technical knowledge:\nStrong commercial understanding of Private Equity\nStrong proficiency in Excel, Word and PowerPoint\nThe candidate should possess a broad set of quantitative, qualitative and interpersonal skills, and be a strong team player\nIntellectual rigour and discipline; ability to organise and perform work efficiently\nEducation and Experience:\nDegree either completed or due to complete from a leading business school or UK university. Minimum 2:1 or equivalent\nA previous internship in one of the following areas would be beneficial\nPrivate Equity fund\nM&A or structured/leveraged finance team of a leading European or American bank\nTransaction Services team of a leading audit firm\nLeading strategy consulting firm\nFluent written and spoken English\nCommunic",
       "start_date": "2026-12-09",
       "time_type": "Full time",
@@ -555,7 +615,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "54db5f338f2f",
@@ -564,7 +624,7 @@
       "title": "Legal Intern - July 2027 | London",
       "location": "London",
       "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Legal-Intern---July-2027---London_JR1002364",
-      "posted_date": "Posted 27 Days Ago",
+      "posted_date": "Posted 29 Days Ago",
       "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nWe are seeking a motivated legal intern with a strong interest in the funds sector to join our in-house team based in Mayfair, London. This is a full-time, six-month internship running from July 2027 to December 2027.\nThe successful candidate will be:\nA law student in the process of qualifying in France or England, or already qualified.\nIn possession of a strong academic record and excellent proficiency in English.\nExperienced through at least one previous internship in an in-house legal team or private practice.\nInterested in private equity, venture capital, or funds-related work.\nHighly motivated, with strong analytical skills and the ability to lean quickly, work both independently and collaboratively in a fast-paced environment.\nThis role offers a unique opportunity to gain hands-on experience in a leading private investment house, working closely with experienced legal professionals on a variety of matters across the funds space.\nJob Responsibilities:\nProviding legal support on the creation, structuring and management of funds (including Delaware and/or UK limited Partnerships and Luxembourg structures),\nParticipating in the preparation and drafting of relevant fund documentation,\nParticipating in negotiations with external investors and se",
       "start_date": "2026-12-03",
       "time_type": "Full time",
@@ -585,7 +645,7 @@
       "match_class": "good",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "02b6c0c4f148",
@@ -704,6 +764,64 @@
       "last_seen": "2026-12-21"
     },
     {
+      "id": "008f6ad9ee31",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Corporate Finance Intern - January 2027 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nThe Corporate Finance Intern will be part of the Corporate Finance team.\nThe team is responsible for all Statutory, Regulatory, and Management reporting for Ardian UK.\nReporting to the Corporate Finance Manager, the Corporate Finance Intern will be part of a small, professional team.\nJob Responsibilities:\nPrepare reconciliations of Balance sheet accounts; and Profit and Loss analysis as required.\nPrepare Cost Centre analysis and reporting\nLog invoices to the system and assisting in the preparation of payment runs\nAssisting in the preparation of accruals and prepayments schedules\nComplete regular periodic bank reconciliations, updates and analysis\nReview employees’ expenses\nPrepare recharge schedules and analysis to the Funds, and other Ardian entities\nProvide detailed analysis to support the PSA (PAYE Settlement Agreement) process/submission\nComplete quarterly ONS (Office for National Statistics) surveys for Ardian UK\nMaintain/ draft process and procedure notes for all finance tasks\nSpecialised business and technical knowledge:\nStrong academic background\nGood communication and interpersonal skills\nAdvanced Excel skills\nExcellent numeracy, accuracy, and attention to detail\nAbility to work effectively within a team and collabo",
+      "start_date": "2026-11-20",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "Advanced Excel skills\nExcellent numeracy, accuracy, and attention to detail\nAbility to work effectively within a team and collaboratively across multiple departments\nShould be highly organized and motivated\nEducation and Experience:\nEducated to degree level",
+      "source": "workday",
+      "first_seen": "2026-11-20",
+      "is_new": false,
+      "match_score": 63,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity",
+        "Start: Jan 2027",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "cddb50970453",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Infrastructure-Stage---Juillet-ou-Septembre-2027---Paris--H-F-_JR1002323",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Département : Infrastructure\nDurée : 6 mois\nLieu : Paris\nDébut du stage :Juillet ou Septembre 2027\nLe rôle\nLa mission couvrira toutes les activités propres à un fonds d’investissement Infrastructure :\nInvestissement :\nAssistance aux directeurs d’investissement lors de nouvelles transactions (acquisitions de sociétés)\nConstruction de modèles financiers de valorisation d’entreprises (sous Excel) : prévisions, optimisation de la structure financière, études de sensibilité par actif ou sur portefeuille,\nPréparation de synthèses de valorisation présentées à l’ensemble de l’équipe\nParticipation aux processus de Due Diligence (aspects financiers principalement)\nAsset Management / Gestion d‘actifs :\nSupport aux analystes dans le suivi des sociétés dans lesquelles le fonds a déjà investi\nMissions transverses :\nAnalyse de nouveaux périmètres d’investissement (nouveaux pays ou secteurs)\nAnalyse des principales transactions réalisées dans différents secteurs au cours des derniers mois\nCompétences requises\nRigueur\nMotivation\nAutonomie\nRéactivité\nEsprit d’équipe et grandes qualités de communication\nEfficacité\nLe profil\n3ème année (stage de fin d’études) ou 2ème année (2ème stage de césure)\nGrande école d’ingénieur ou de commerce\nAnglais courant indispensable\nUne première expérience en stage en private equity fund, M&A ou Structure/Leveraged Finance team est appréciée\nBonne connaissance des modèles financiers\nBonne maîtrise d’Excel exigée\nA propos de l’équipe\nArdian Infrastructure est un leader mondial dans le domaine des infrastructures essentielles. Forte de\n21 milliards de dollars d’actifs gérés ou conseillés\n, Ardian Infrastructure investit dans un ensemble complet d’actifs indispensables aux populations, notamment dans les secteurs de l’énergie, des transports et des télécommunications.\nBasée à Paris, Londres, Luxembourg, Milan, Madrid, New York et Santiago, l’équipe a établi des relations de confiance et développé une compréhension approfondie de la manière dont la numérisation et le changement climatique transforment le secteur. À cet égard, les\n50 professionnels de l’investissement\ns’engagent à encourager l’innovation et à anticiper l’avenir des infrastructures.\nLa stratégie d’Ardian Infrastructure consiste à développer un portefeuille significatif d’énergies renouvelables et à déployer des politiques d’efficacité énergétique dans l’ensemble des entreprises du portefeuille.\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de tra",
+      "start_date": "2026-11-09",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-30",
+      "is_new": false,
+      "match_score": 63,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, asset management, M&A",
+        "Duration: 6-month / off-cycle",
+        "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "046259d0dd5e",
       "bank": "Barclays",
       "category": "Investment Bank",
@@ -758,6 +876,35 @@
         "Duration: 6-month / off-cycle",
         "Start: Jan 2027",
         "Track privilégié: Corporate / Banking"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "9da935479841",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Capital Markets - Financing & IT Stage - Mars 2027 | Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Capital-Markets---Financing---IT-Stage---Mars-2027---Paris--H-F-_JR1002396",
+      "posted_date": "Posted 10 Days Ago",
+      "description": "Département : Capital Markets - Financing & IT\nDurée du Stage : 6 mois\nLieu : Paris\nDate de début : Mars 2027\nLe rôle\nAu sein d’une équipe de 9 personnes, le/la stagiaire est rattaché(e) aux Co-Head de l’équipe Capital Markets. Le/la stagiaire sera en support de l’équipe pour les financements des stratégies Expansion (fonds LBO mid-cap), Buyout (fonds LBO large cap), Real Estate et Fund Financing. Il/elle accompagnera aussi particulièrement l’équipe de Capital Markets dans le déploiement d’outils IA propres à l’équipe en lien régulier avec les équipes IT d’Ardian. Les principales missions seront les suivantes :\nDéveloppement d’outils IT\nCollaborer avec l’équipe Capital Markets pour développer et participer au déploiement d’outils IA au sein de l’équipe, en lien avec les équipes IT d’Ardian\n; principalement autour de Claude, par la création de skills & de reporting à automatiser au sein de l’équipe\nAssister sur la connectivité d’outils IA pour l’équipe Capital Markets avec les bases de données internes et externes Ardian\nEntretien et amélioration des outils IT de l’équipe Capital Markets en lien avec les process de financements\nSupport sur les activités financements\nLBO (fonds Expansion et Buyout) :\nEn relation avec les équipes d’investissement de Paris, Londres, New York, Francfort, Madrid et Milan, il/elle prendra part à l’origination, la structuration et la mise en place des financements LBO auprès des banques et des fonds de dette (négociation et préparation des term sheets, commitment letters et documentation de financement, et exécution des closings)\nReal Estate\nEn relation avec les équipes d’investissement de Paris, Francfort, Milan et Madrid, il/elle prendra part à l’origination, la structuration et la mise en place des financements Real Estate auprès des banques et des fonds de dette (négociation et préparation des term sheets, commitment letters et documentation de financement, et exécution des closings)\nIntégration des hypothèses de financements dans les modèles financiers, optimisation de la structure d’endettement, analyses de sensibilité, production de teaser à destination des prêteurs\nFund Financing\nPréparation, mise en place et suivi des financements au niveau des fonds (Equity Bridge Facilities, NAV facilities, Continuation Fund financing etc.) pour toutes les activités d’Ardian\n: production de RFP, suivi des négociations…\nSoutien à l’équipe lors des process de closings\n: onboarding KYC, levée des conditions préalables, suivi des Q&As avec ",
+      "start_date": "2026-12-22",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "Assister sur la connectivité d’outils IA pour l’équipe Capital Markets avec les bases de données internes et externes Ardian\nEntretien et amélioration des outils IT de l’équipe Capital Markets en lien avec les process de financements\nSupport sur les activités financements\nLBO (fonds Expansion et Buyout) :\nReal Estate\nIntégration des hypothèses de financements dans les modèles financiers, optimisation de la structure d’endettement, analyses de sensibilité, production de teaser à destination des prêteurs",
+      "source": "workday",
+      "first_seen": "2026-12-25",
+      "is_new": false,
+      "match_score": 60,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, capital markets, equity",
+        "Duration: 6-month / off-cycle",
+        "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "moderate",
       "excluded": false,
@@ -820,7 +967,7 @@
       "match_class": "moderate",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "a9d67a8088c6",
@@ -990,34 +1137,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-25"
-    },
-    {
-      "id": "6c1011e407fd",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
-      "location": "London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n202\n7\nBlackstone Real Estate Debt Strategies\nSummer Analyst -\nPrivate Investments\n&\nCapital Markets\n(London)\nBlackstone Real Estate\nBlackstone is a global leader in real estate investing. Blackstone’s real estate business was founded in 1991 and has US\n$319\nbillion\nof\ninvestor capital under management. Blackstone is the largest owner of commercial real estate globally,\nowning\nand operating assets across every major geography and sector, including\nlogistics\n, data centers, residential, office and hospitality. Our opportunistic funds\nseek\nto\nacquire\nundermanaged, well-located assets across the world. Blackstone’s Core+ business invests in\nsubstantially stabilized\nreal estate assets globally, through both institutional strategies and strategies tailored for income-focused individual investors including Blackstone Real Estate Income Trust, Inc. (BREIT). Blackstone Real Estate also\noperates\none of the leading global real estate debt businesses, providing comprehensive financing solutions across the capital structure and risk spectrum, including management of Blackstone Mortgage Trust (NYSE: BXMT).\nProgramme\nDescription\nBlackstone's Summer Analyst Program is a\n10 week\nin-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nReal Estate Debt Strategies\nBlackstone’s Real Estate Debt Strategies Group (“BREDS”) provides capital solutions across the commercial real estate capital structure, focusing on the origination, acquisition, and active management of real estate debt investments globally. Summer Analysts in BREDS gain hands on exposure to the evaluation and execution of European real estate debt investments, working alongside investme",
-      "start_date": "2026-11-10",
-      "time_type": "Full time",
-      "duration": "10 week",
-      "requirements": "Blackstone\nto hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound\njudgment\nand have\ndemonstrated\nexcellence in prior endeavors.",
-      "source": "workday",
-      "first_seen": "2026-06-15",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: capital markets, risk, equity",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-31"
     },
     {
       "id": "9dddb89ef634",
@@ -1337,35 +1456,6 @@
       "last_seen": "2027-01-01"
     },
     {
-      "id": "008f6ad9ee31",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Corporate Finance Intern - January 2027 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Corporate-Finance-Intern---January-2027---London_JR1002346",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-11-20",
-      "is_new": false,
-      "match_score": 53,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, corporate finance",
-        "Start: Jan 2027",
-        "Track privilégié: Corporate / Banking"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-26"
-    },
-    {
       "id": "09b65cc29b0d",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1507,6 +1597,34 @@
       "last_seen": "2026-12-30"
     },
     {
+      "id": "bb2bae55da94",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Fund-Finance-Infrastructure-Stage---Mars-2027-I-Paris--H-F-_JR1002108",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Département : Fund Finance Infrastructure\nDurée : 6 mois\nLieu : Paris\nDébut du stage : Mars 2027\nLe rôle\nL’offre de stage est à pourvoir au sein de l’équipe : le Fund Finance Infrastructure.\nLa mission consiste à assister les contrôleurs financiers des structures Infrastructures dans leur travail de contrôle, d’analyse et de suivi des fonds sous gestion.\nElle couvrira en particulier les volets suivants :\nContact avec les intervenants internes et externes de l’entreprise pour l’organisation des flux d’informations, financiers et comptables :\nFront Office avec les différents bureaux de Paris, Francfort, Milan, New York, Madrid et Londres.\nBack Office avec différents prestataires basés à Paris, Luxembourg et Jersey.\nParticipations aux flux financiers d'investissement et de cession en binôme avec le contrôleur financier (en collaboration avec l’équipe d’investissement, les services juridiques et le RCCI) ; mise en place des dossiers de contrôle ; Suivi des flux cash affectant les portefeuilles\nAnalyse des documents légaux des investissements\nCentralisation et validation de l'information financière en interne et en externe avant diffusion (en collaboration avec les relations investisseurs) ;\nReporting aux investisseurs;\nCalcul, analyse et reporting de la performance des fonds ; préparation des présentations commerciales\nParticipation aux arrêtés comptables trimestriels ; vérification des comptes\nAide à l’amélioration des outils en place\nCompétences requises\nRigueur et organisation\nMotivation\nAutonomie\nRéactivité et efficacité\nEsprit d’équipe\nProfil\nEtudiant en année de césure / fin d’étude en Ecole de Commerce ou d’Ingénieur\nUne première expérience en cabinet d’audit, contrôle financier ou finance est requise\nBonne maîtrise d’Excel souhaitée\nBonnes connaissances comptables et financières\nAnglais courant\nAutres informations\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant impérativement d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "start_date": "2026-12-01",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-30",
+      "is_new": false,
+      "match_score": 50,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, fund, audit",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "2752d14ffd09",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -1584,33 +1702,6 @@
         "Type: Internship/Stage",
         "Domain: equity, research",
         "Duration: 6-month / off-cycle"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-31"
-    },
-    {
-      "id": "4ddccad034f9",
-      "bank": "Blackstone",
-      "category": "Private Equity",
-      "title": "2027 Blackstone Private Wealth Summer Analyst (London)",
-      "location": "Berkeley Square House London",
-      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183",
-      "posted_date": "",
-      "description": "Blackstone is the world’s largest alternative asset manager. Blackstone seeks to deliver compelling returns for institutional and individual investors by strengthening the companies in which the firm invests. Blackstone’s over $1.3 trillion in assets under management include global investment strategies focused on real estate, private equity, credit, infrastructure, life sciences, growth equity, secondaries and hedge funds. Further information is available at\nwww.blackstone.com\n. Follow @blackstone on\nLinkedIn\n,\nX (Twitter)\n, and\nInstagram\n.\n202\n7\nBlackstone Private\nWealth Summer\nAnalyst\n(London)\nBlackstone Private Wealth\nBlackstone Private Wealth was\nestablished\nto answer the growing demand for Blackstone products from high-net worth investors. Partnering with many of the world’s largest private banks and wealth management firms as well as family offices, Blackstone’s Private Wealth team packages and delivers the full breadth of Blackstone’s alternative product capability to these firms and their clients and provides ongoing product and advisor support, as well as education and training around alternatives.\nProgramme\nDescription\nBlackstone's Summer Analyst Program is a\n10-week\nin-person experience, offering participants extensive exposure across the firm. This program provides Summer Analysts with valuable guidance through mentorship, continuous feedback, technical and soft skill training, networking opportunities with professionals across the firm and the unique chance to fully immerse themselves in Blackstone's culture.\nJob Description\nBlackstone’s Private Wealth Summer Analyst program is a unique experience among financial firms, enabling analysts to gain exposure to all aspects of\nprivate wealth\nbusiness.  The\nSummer A\nnalyst role is focused on supporting several areas of\nBlackstone\nP\nrivate Wealth\nin capacities ranging from fund development\n,\nmarketing,\ncapital raising to product management\n, client\nservicing\nand business analytics.\nSummer Analyst work may include:\nSupporting our client management teams with fund due diligence, onboarding, market\nintelligence\nand fundraising\nAnalyzing business/market trends and\nproviding\ntargeted prospecting guidance to sales and service teams\nCollaborating across various Blackstone business units to drive and support Private Wealth initiatives and activities\nPresenting projects, analys\ni\ns, and key insights to senior management\nQualifications\nBlackstone\nseeks\nto hire individuals who work well in a team-driven workin",
-      "start_date": "2026-12-01",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "Blackstone\nto hire individuals who work well in a team-driven working group, are highly motivated, intelligent, have sound\njudgment\nand have\ndemonstrated\nexcellence in prior endeavors.",
-      "source": "workday",
-      "first_seen": "2026-06-15",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: wealth management, sales, equity"
       ],
       "match_class": "moderate",
       "excluded": false,
@@ -1729,6 +1820,34 @@
       "last_seen": "2027-01-01"
     },
     {
+      "id": "cccbdabbe0e2",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Audit Interne Stage - Février 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
+      "posted_date": "Posted 10 Days Ago",
+      "description": "Département : Audit Interne\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Février 2027\nLe rôle :\nL’équipe Audit Interne d'Ardian a pour objectif de fournir une assurance indépendante, objective et des services de conseil conçus pour ajouter de la valeur et améliorer les opérations d'Ardian. L'équipe d'Audit Interne d'Ardian recherche un stagiaire pour contribuer à l'évaluation et à l'amélioration de l'efficacité des processus de gestion des risques, de contrôle interne et de gouvernance au sein du groupe Ardian.\nL'équipe est composée de 3 professionnels d'horizons divers (2 membres basés à Paris et 1 à Jersey).\nL'Auditeur Interne stagiaire devra :\nParticiper à divers audits internes afin d'évaluer l'adéquation, l'efficacité et l'efficience des contrôles et procédures internes établis\nDévelopper progressivement des connaissances et des compétences élargies en rapport avec tout le groupe Ardian\nParticiper et/ou mener des entretiens et préparer les comptes rendus\nParticiper aux discussions sur les conclusions et les recommandations de l'audit avec les responsables hiérarchiques\nContribuer à la préparation des rapports d'audit interne conformément au plan validé\nContrôler et suivre la mise en œuvre, en temps voulu, des actions recommandées dans les rapports d'audit\nParticiper au suivi des évolutions législatives et réglementaires et les partager au sein de l'équipe.\nCompétences requises :\nEngagement\nDiscipline\nCuriosité intellectuelle et esprit critique\nCapacité de synthèse et de présentation des idées\nIntelligence relationnelle et esprit d'équipe\nSouci du détail et volonté de trouver des améliorations et des gains d'efficacité dans les processus\nAutonomie dans le travail, fortes capacités d'organisation et flexibilité pour respecter les délais.\nLe profil :\nFormation : master en Finance, Management ou Economie (université, école de commerce ou d’ingénieur)\nUne première expérience pertinente d’un an requise à un poste d’Auditeur Externe ou Interne\nIdéalement une expérience complémentaire en gestion d’actifs ou en lien avec cette activité\nTrès bonne communication tant à l’oral qu’à l’écrit en anglais et en français\nBonne maîtrise des outils informatiques (pack Office, notamment Excel, Word et PowerPoint).\nAutres informations :\nGratification selon profil\nEnveloppe CSE\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepa",
+      "start_date": "2026-12-22",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-25",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, audit",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "afd7316ed4eb",
       "bank": "BBVA",
       "category": "Bank",
@@ -1755,6 +1874,34 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-31"
+    },
+    {
+      "id": "76895c0c3ef9",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Sustainability Real Assets Stage - Mars 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Sustainability-Real-Assets-Stage---Janvier-2027-I-Paris--H-F-_JR1002141",
+      "posted_date": "Posted 21 Days Ago",
+      "description": "Département : Sustainability\nDurée du Stage : 6 mois\nLieu : Paris\nDate de début : Mars 2027\nLe rôle\nAu sein de l'\néquipe Sustainability\nd'Ardian, vous interviendrez en support des collaborateurs dédiés à nos activités\nReal Assets — Infrastructure et Real Estate\n— et travaillerez en étroite collaboration avec les équipes d'investissement et d'asset management concernées.\nCe stage vous permettra de participer directement aux projets de transformation d’Ardian et de développer vos compétences au sein d’une entreprise leader sur les enjeux ESG. Vous approfondirez votre compréhension des marchés privés et de leur rôle dans le développement d’une économie résiliente et d’une croissance durable.\nVous contribuerez principalement aux activités d’engagement avec les sociétés du portefeuille Infrastructure, coordonnées entre l’équipe Sustainability et l’équipe Asset Management, notamment :\nRevue de la documentation ESG des sociétés du portefeuille Infrastructure, évaluation des progrès et soutien aux initiatives d’engagement thématiques ;\nPréparation de fiches synthétiques pour appuyer les échanges avec les équipes de direction et d’investissement, résumant les avancées sur les initiatives clés, les tendances et les objectifs de durabilité ;\nContribution à la création de questionnaires pour collecter des informations ESG auprès des sociétés du portefeuille et participation aux échanges avec ces sociétés ;\nSuivi de l’avancement de la campagne de collecte de données, analyse et revue des données afin d’identifier les principales tendances ESG et alimenter la stratégie d’engagement ESG d’Ardian ;\nPréparation de rapports synthétiques en coordination avec l’équipe Asset Management pour partager les principaux enseignements avec les sociétés du portefeuille.\nAutres missions indicatives :\nSoutien au développement des stratégies climat et biodiversité sur l’ensemble du portefeuille\nRéponse aux questionnaires de due diligence et de reporting ESG, préparer les decks de réunions avec les clients et des supports marketing pour les activités Real Assets\nContribution à la production de notes thématiques\nCompétences requises\nIntérêt démontré pour la durabilité et la finance durable ; la connaissance des concepts et réglementations ESG est un atout.\nExpérience préalable en stage dans le domaine des infrastructures (fonds d’investissement, conseil, bureaux d’ingénierie…) et compréhension des principaux enjeux de ce secteur.\nSolides compétences analytiques et en gestion de données, ma",
+      "start_date": "2026-12-11",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-30",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, asset management",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
     },
     {
       "id": "e77d0aba07dc",
@@ -1785,6 +1932,61 @@
       "last_seen": "2026-12-29"
     },
     {
+      "id": "d5681db0a3b6",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170",
+      "posted_date": "Posted 30 Days Ago",
+      "description": "Département : Legal - Structuration\nDurée du stage : 6 mois\nLieu : Paris\nDébut : Juillet 2027\nLe rôle\nAu sein d’une équipe de juristes réparties principalement entre Paris, Londres et Abu Dhabi, le stagiaire sera rattaché au bureau parisien du pôle structuration de fonds, composé de 20 personnes.\nCette équipe est en charge de la structuration et du suivi de la vie des fonds Ardian investis en Private Equity (Buy-out, Expansion et Growth), Real Assets (Real Estate et Infrastructure), Private Credit (Private Debt, Real Estate Debt, Infrastructure Debt) et des fonds dédiés (Customized Solutions).\nIl aura pour missions principales :\nCréation des fonds d’investissements : rédaction de la documentation légale (notamment LPA, PPM), suivi des étapes de création des véhicules ;\nNégociation et la rédaction de Side Letters ;\nSuivi de la vie des fonds d’investissement : mise en œuvre et modification de la documentation légale, consultation des investisseurs, réponse aux questions des équipes opérationnelles ;\nAssister aux comités d’investissement et rédiger les minutes ;\nRevue de contrats (contrat de délégation de gestion financière, convention de confidentialité, etc.) ; et\nVeille et analyse de l’actualité juridique.\nCompétences requises\nRigueur\nCuriosité\nEsprit d’équipe\nCapacité d’adaptation\nEfficacité\nLe profil\n3ème cycle en droit des affaires avec connaissances solides en droit des sociétés (magistère, Master II…) ou en cours d’obtention du CRFPA/CAPA ou en cours d’obtention d’un Master Ecole de commerce\nUne première expérience significative en stage dans un cabinet ou une entreprise est requise (que cette expérience ait ou non eu trait à la structuration de fonds d’investissements est d’importance moindre)\nBon niveau d’anglais impératif\nBonne maîtrise des outils informatiques\nAutres informations\nGratification selon profil\nRemboursement du titre de transport (66%) et tickets restaurant\nEnveloppe CSE\n5 jours de congés offerts\nConvention de stage obligatoire – provenant impérativement d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "start_date": "2026-12-02",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-07-10",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: equity, private equity",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "d17d56d6485f",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
+      "location": "London",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nAs part of the Ardian Secondaries & Primaries team, you will act as a support to the investment team for all IT topics and database management. In particular, you will be in charge of managing all aspects of an IT project (drafting the expression of needs, specifications, tests and delivery recipes, user support) as part of the upgrade of existing modules or the development of new ones.\nJob Responsibilities:\nProject management on the development of IT tools in response to the functional needs of the Secondaries & Primaries team\nDaily interaction with the DSI team to monitor ongoing projects and regular reports to the Secondaries & Primaries team\nReceipt of deliveries and acceptance testing\nConsistency testing and cleaning of the information present in the different databases\nSpecialised business and technical knowledge:\nRigorous and organized\nProblem-solving skills\nA Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:\nGraduate of an Engineering School or Business School, with a focus on information ",
+      "start_date": "2026-09-22",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "A Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:",
+      "source": "workday",
+      "first_seen": "2026-05-13",
+      "is_new": false,
+      "match_score": 47,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: finance, equity, private equity"
+      ],
+      "match_class": "moderate",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "640d21f7566f",
       "bank": "Citi",
       "category": "Investment Bank",
@@ -1812,33 +2014,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2026-12-29"
-    },
-    {
-      "id": "d17d56d6485f",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Secondaries & Primaries IT Project Management Intern - September 2026 | London",
-      "location": "London",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/London/Secondaries---Primaries-IT-Project-Management-Intern---September-2026---London_JR1001984",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "Company Overview:\nArdian is a world leading private investment house, managing or advising $200bn of assets on behalf of more than 1,920 clients globally. Our broad expertise, spanning Private Equity, Real Assets and Credit, enables us to offer a wide range of investment opportunities and respond flexibly to our clients’ differing needs. Through Ardian Customized Solutions we create bespoke portfolios that allow institutional clients to specify the precise mix of assets they require and to gain access to funds managed by leading third-party sponsors.\nWe also provide a specialist service for private clients through Ardian Private Wealth Solutions. Ardian is majority-owned by its employees and places great emphasis on developing its people and fostering a collaborative culture based on collective intelligence. Over 1,120 employees, spread across 22 offices in Europe, the Americas and Asia, and the Middle East, are strongly committed to the principles of Responsible Investment and are determined to make finance a force for good in society. Our goal is to deliver excellent investment performance combined with high ethical standards and social responsibility.\nAt Ardian we invest all of ourselves in building companies that last.\nJob Purpose:\nAs part of the Ardian Secondaries & Primaries team, you will act as a support to the investment team for all IT topics and database management. In particular, you will be in charge of managing all aspects of an IT project (drafting the expression of needs, specifications, tests and delivery recipes, user support) as part of the upgrade of existing modules or the development of new ones.\nJob Responsibilities:\nProject management on the development of IT tools in response to the functional needs of the Secondaries & Primaries team\nDaily interaction with the DSI team to monitor ongoing projects and regular reports to the Secondaries & Primaries team\nReceipt of deliveries and acceptance testing\nConsistency testing and cleaning of the information present in the different databases\nSpecialised business and technical knowledge:\nRigorous and organized\nProblem-solving skills\nA Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:\nGraduate of an Engineering School or Business School, with a focus on information ",
-      "start_date": "2026-09-22",
-      "time_type": "Full time",
-      "duration": "",
-      "requirements": "A Broad set of quantitative and qualitative skills\nStrong Team player\nVery good command of Excel, PowerPoint, VBA\nStrong interest and/or prior relevant experience in IT project management\nInterest and notion of bases in the field of finance / Private Equity\nEducation and Experience:",
-      "source": "workday",
-      "first_seen": "2026-05-13",
-      "is_new": false,
-      "match_score": 47,
-      "match_reasons": [
-        "Location: London",
-        "Type: Internship/Stage",
-        "Domain: finance, equity, private equity"
-      ],
-      "match_class": "moderate",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-26"
     },
     {
       "id": "d9c92a5f606a",
@@ -2199,6 +2374,34 @@
       "last_seen": "2027-01-01"
     },
     {
+      "id": "6c1011e407fd",
+      "bank": "Blackstone",
+      "category": "Private Equity",
+      "title": "2027 Blackstone Real Estate Debt Strategies Summer Analyst - Private Investments & Capital Markets (London)",
+      "location": "London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/London/XMLNAME-2027-Blackstone-Real-Estate-Debt-Strategies-Summer-Analyst---Private-Investments---Capital-Markets--London-_43199",
+      "posted_date": "",
+      "description": "43199 | Real Estate",
+      "start_date": "",
+      "time_type": "",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-06-15",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: London",
+        "Type: Internship/Stage",
+        "Domain: capital markets",
+        "Markets (Equities / FICC / Structuration)"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "ae90a6b845a0",
       "bank": "Morgan Stanley",
       "category": "Investment Bank",
@@ -2388,6 +2591,60 @@
       "last_seen": "2027-01-01"
     },
     {
+      "id": "95aaad4ce3d0",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Legal Corporate Stage - Juillet 2027 I Paris (M/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Corporate-Stage---Juillet-2027-I-Paris--M-F-_JR1002372",
+      "posted_date": "Posted 22 Days Ago",
+      "description": "Département : Juridique Corporate\nDurée du stage : 6 mois (peut être aménagée)\nLieu : Paris\nDébut : Juillet 2027\nLe rôle\nLe stagiaire intègrera le pôle corporate du département Juridique d’ARDIAN composé d’une équipe jeune et dynamique de 7 personnes. Le stagiaire évoluera ainsi au sein d’une société d’investissement de premier plan. Il aura pour missions principales :\nLa préparation de la documentation corporate dans le cadre de la vie juridique des sociétés du groupe ARDIAN et de leurs organes de gouvernance (opérations sur le capital le cas échéant, cession d’actions ; arrêtés des comptes etc.)\nLa participation et la préparation de la documentation juridique dans le cadre de la vie juridique des véhicules d’investissement structurés sous forme de sociétés (décision d’investissement, opérations sur capital, arrêtés de comptes, dividendes, etc.)\nLa participation au suivi juridique des sociétés en portefeuille (ex : revue de procès-verbaux, conformité aux statuts, pactes d’actionnaires, etc.)\nLa participation à la négociation des contrats mis en place au sein du groupe et avec des tiers (ex : contrats de prestation de services, baux, convention de confidentialité, etc.)\nLe suivi et la présentation de l’actualité législative, règlementaire et jurisprudentielle en droit des affaires, particulièrement en droit des sociétés et droit des contrats\nRecherches juridiques\nCompétences requises\nRigueur\nEsprit d’équipe et capacité d’adaptation\nAutonomie\nDynamisme\nEfficacité\nLe profil\n3ème cycle en droit des affaires avec connaissances solides en droit des sociétés (magistère, Master II…) ou en cours d’obtention du CRFPA/CAPA ou en cours d’obtention d’un Master Ecole de commerce\nUne première expérience significative en stage dans un cabinet ou une entreprise est requise\nBon niveau d’anglais impératif\nBonne maîtrise des outils informatiques\nAutres informations\nGratification selon profil\nRemboursement du titre de transport (66%) et tickets restaurant\nConvention de stage obligatoire – provenant impérativement d’un établissement d’enseignement supérieur\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "start_date": "2026-12-10",
+      "time_type": "Full time",
+      "duration": "6 mois",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2026-12-16",
+      "is_new": false,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Duration: 6-month / off-cycle"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
+      "id": "9856e5ea3dae",
+      "bank": "Ardian",
+      "category": "Private Equity",
+      "title": "Fund Finance Co-Investment Apprentice - Septembre 2026 | Paris (M/F)",
+      "location": "Paris",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Fund-Finance-Co-Investment-Apprentice---Septembre-2026---Paris--M-F-_JR1001819",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "Rôle :\nL’ offre est à pourvoir au sein de l’équipe Fund Finance Co-Investissement, composée de 6 personnes. La mission consiste à aider les analystes à assurer le suivi des structures d’investissement dédiées à l’activité Co-investissement et en particulier les aspects suivants :\nPréparation trimestrielle des valorisations et calcul de l’actif net\nAnalyse et reporting de la performance des portefeuilles d’actifs et des fonds d’investissement\nSuivi et contrôle des flux financiers : investissements, désinvestissements, charges\nGestion de la trésorerie et calibrage des appels/distributions investisseurs\nContrôle et validation des états comptables et financiers des fonds d’investissement\nProduction de reportings règlementaires, commerciaux et internes\nImplication dans la levée et structuration de nouveaux fonds ou entités intermédiaires\nProfil :\nMaster en Finance ou équivalent\nUne première expérience en cabinet d’audit, contrôle financier ou finance est appréciée\nMaîtrise du pack office et appétence pour les outils\nBonne maitrise de l’anglais\nCompétences Requises :\nEsprit d’équipe\nDisponibilité, Réactivité\nRigueur, Curiosité\nEsprit de synthèse\nBonne communication\nSens du service client\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "start_date": "2026-03-11",
+      "time_type": "Full time",
+      "duration": "",
+      "requirements": "",
+      "source": "workday",
+      "first_seen": "2027-01-01",
+      "is_new": true,
+      "match_score": 40,
+      "match_reasons": [
+        "Location: Paris",
+        "Type: Internship/Stage",
+        "Domain: finance, fund, audit"
+      ],
+      "match_class": "low",
+      "excluded": false,
+      "level_mismatch": false,
+      "last_seen": "2027-01-01"
+    },
+    {
       "id": "c957536bb31b",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -2523,34 +2780,6 @@
       "last_seen": "2026-12-29"
     },
     {
-      "id": "9da935479841",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Capital Markets - Financing & IT Stage - Mars 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Capital-Markets---Financing---IT-Stage---Mars-2027---Paris--H-F-_JR1002396",
-      "posted_date": "Posted 8 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-25",
-      "is_new": false,
-      "match_score": 40,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: capital markets",
-        "Markets (Equities / FICC / Structuration)"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
       "id": "985927d66b60",
       "bank": "Goldman Sachs",
       "category": "Investment Bank",
@@ -2603,114 +2832,6 @@
       "excluded": false,
       "level_mismatch": false,
       "last_seen": "2027-01-01"
-    },
-    {
-      "id": "92616a48b026",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Equity Semiconductor Stage - Juillet ou Septembre 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Juillet-ou-Septembre-2027-I-Paris--H-F-_JR1002377",
-      "posted_date": "Posted 19 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-16",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: equity, private equity"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
-      "id": "bb2bae55da94",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Fund Finance Infrastructure Stage - Mars 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Fund-Finance-Infrastructure-Stage---Mars-2027-I-Paris--H-F-_JR1002108",
-      "posted_date": "Posted 29 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-30",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: finance, fund"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
-      "id": "1da43e788089",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Equity Semiconductor Stage - Mars 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Semiconductor-Stage---Mars-2027-I-Paris--H-F-_JR1002229",
-      "posted_date": "Posted 29 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-09-08",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: equity, private equity"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
-      "id": "cddb50970453",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Private Equity Infrastructure Stage - Juillet ou Septembre 2027 | Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Private-Equity-Infrastructure-Stage---Juillet-ou-Septembre-2027---Paris--H-F-_JR1002323",
-      "posted_date": "Posted 30+ Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-30",
-      "is_new": false,
-      "match_score": 37,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: equity, private equity"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
     },
     {
       "id": "eaec3716841c",
@@ -2876,31 +2997,30 @@
       "last_seen": "2026-12-31"
     },
     {
-      "id": "cccbdabbe0e2",
-      "bank": "Ardian",
+      "id": "4ddccad034f9",
+      "bank": "Blackstone",
       "category": "Private Equity",
-      "title": "Audit Interne Stage - Février 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Audit-Interne-Stage---Fvrier-2027-I-Paris--H-F-_JR1002143",
-      "posted_date": "Posted 8 Days Ago",
-      "description": "",
+      "title": "2027 Blackstone Private Wealth Summer Analyst (London)",
+      "location": "Berkeley Square House London",
+      "url": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/Berkeley-Square-House-London/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183",
+      "posted_date": "",
+      "description": "43183 | Private Wealth",
       "start_date": "",
       "time_type": "",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-12-25",
+      "first_seen": "2026-06-15",
       "is_new": false,
-      "match_score": 33,
+      "match_score": 30,
       "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage",
-        "Domain: audit"
+        "Location: London",
+        "Type: Internship/Stage"
       ],
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "a28d9ddf3be0",
@@ -3061,58 +3181,6 @@
       "last_seen": "2027-01-01"
     },
     {
-      "id": "76895c0c3ef9",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Sustainability Real Assets Stage - Mars 2027 I Paris (H/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Sustainability-Real-Assets-Stage---Janvier-2027-I-Paris--H-F-_JR1002141",
-      "posted_date": "Posted 19 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-30",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
-      "id": "95aaad4ce3d0",
-      "bank": "Ardian",
-      "category": "Private Equity",
-      "title": "Legal Corporate Stage - Juillet 2027 I Paris (M/F)",
-      "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Corporate-Stage---Juillet-2027-I-Paris--M-F-_JR1002372",
-      "posted_date": "Posted 20 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
-      "duration": "",
-      "requirements": "",
-      "source": "workday",
-      "first_seen": "2026-12-16",
-      "is_new": false,
-      "match_score": 30,
-      "match_reasons": [
-        "Location: Paris",
-        "Type: Internship/Stage"
-      ],
-      "match_class": "low",
-      "excluded": false,
-      "level_mismatch": false,
-      "last_seen": "2026-12-30"
-    },
-    {
       "id": "7b0f5b784e66",
       "bank": "Rothschild & Co",
       "category": "Investment Bank",
@@ -3139,30 +3207,31 @@
       "last_seen": "2026-12-29"
     },
     {
-      "id": "d5681db0a3b6",
+      "id": "dc7e744df391",
       "bank": "Ardian",
       "category": "Private Equity",
-      "title": "Legal-Structuration Stage - Juillet 2027 I Paris (H/F)",
+      "title": "IT Business Analyst Apprentice - September 2025 | Paris (M/F)",
       "location": "Paris",
-      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Legal-Structuration-Stage---Juillet-2027-I-Paris--H-F-_JR1002170",
-      "posted_date": "Posted 28 Days Ago",
-      "description": "",
-      "start_date": "",
-      "time_type": "",
+      "url": "https://ardian.wd103.myworkdayjobs.com/en-US/ArdianCareers/job/Paris/Business-Analyst-Apprentice---September-2025---Paris--M-F-_JR1001142",
+      "posted_date": "Posted 30+ Days Ago",
+      "description": "L'équipe\nIT Project Management est à la recherche de deux alternants pour Septembre 2025.\nRôle :\nL’équipe eFront mène des projets visant à adapter son système d’information à ses nouveaux besoins et cherche à renforcer ses équipes pour la réalisation de ses projets, ainsi que pour le support et le suivi des activités courantes. Le Business Analyst est l’interlocuteur privilégié des lignes métiers et l’interface IT des équipes de réalisation. Au sein du produit Investment and portfolio management du département IT d’Ardian, l’alternant Business Analyst contribuera à l’analyse des besoins fonctionnels et techniques soulevés par les métiers, à leur spécification, à la recette des applications sous la responsabilité du pôle ainsi que leur maintenance. Les activités dominantes sont les suivantes :\nAide à la modélisation des cash flows futurs\nTraitement des demandes de corrections et des évolutions\nRecueil des expressions des besoins des utilisateurs\nAnalyse des besoins\nImplémentation des solutions\nResponsable de la conduite du changement auprès des utilisateurs\nAssistance au product owner\nProfil :\nEcole d’ingénieur ou équivalent, spécialisation systèmes d’information / finance.\nCompétences Requises :\nConnaissances en SQL\nCompétences MS Office (Excel / VBA)\nAutonomie\nBon communicant (oral et écrit)\nEsprit de synthèse\nMaitrise de technologies Web ou langages informatiques\nConnaissance des instruments financiers simples (action, obligation, bon de souscription …) et des principales fonctions assurées par les différents départements du secteur bancaire : Front Office, Middle Office, Back Office\nTo enhance your recruitment prospects and prepare for potential interviews, please consult our\nResource Center\n. There, you will gain access to a wide range of advice, preparatory materials, and testimonials.",
+      "start_date": "2025-06-18",
+      "time_type": "Full time",
       "duration": "",
       "requirements": "",
       "source": "workday",
-      "first_seen": "2026-07-10",
-      "is_new": false,
+      "first_seen": "2027-01-01",
+      "is_new": true,
       "match_score": 30,
       "match_reasons": [
         "Location: Paris",
-        "Type: Internship/Stage"
+        "Domain: finance, portfolio",
+        "Markets (Equities / FICC / Structuration)"
       ],
       "match_class": "low",
       "excluded": false,
       "level_mismatch": false,
-      "last_seen": "2026-12-30"
+      "last_seen": "2027-01-01"
     },
     {
       "id": "6e7fcb797d90",
@@ -4800,12 +4869,12 @@
     }
   ],
   "stats": {
-    "total_jobs": 115,
-    "new_today": 0,
-    "high_match": 10,
-    "firms_scraped": 17,
-    "firms_failed": 15,
-    "firms_empty": 10,
+    "total_jobs": 117,
+    "new_today": 2,
+    "high_match": 12,
+    "firms_scraped": 30,
+    "firms_failed": 2,
+    "firms_empty": 21,
     "firms_total": 76
   }
 }
